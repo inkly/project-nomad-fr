@@ -1,0 +1,8 @@
+{
+  "Unable to load logs for this container.": "Impossible de charger les journaux de ce conteneur.",
+  "Logs — {0}": "Journaux — {0}",
+  "Close": "Fermer",
+  "Refresh": "Actualiser",
+  "Loading…": "Chargement…",
+  "No log output.": "Aucune sortie dans les journaux."
+}

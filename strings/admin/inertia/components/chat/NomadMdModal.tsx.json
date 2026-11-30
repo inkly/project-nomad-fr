@@ -1,0 +1,13 @@
+{
+  "# NOMAD.md <!-- This file holds custom instructions for your AI assistant. Everything here is sent to the assistant as a system prompt on every chat — use it to set persona, tone, priorities, and standing rules. It is also stored on disk at storage/NOMAD.md, so you can edit it directly. Replace this template with your own instructions, then click Save. --> ## About me - (e.g. I'm setting up an off-grid homestead in a cold climate.) ## How the assistant should respond - Be concise and practical. - Prioritize safety and proven methods.": "# NOMAD.md\\n\\n<!--\\nCe fichier contient les consignes personnalisées de votre assistant IA.\\nTout son contenu est envoyé à l'assistant comme prompt système à chaque conversation —\\nservez-vous-en pour définir sa personnalité, son ton, ses priorités et ses règles permanentes.\\n\\nIl est aussi enregistré sur le disque dans storage/NOMAD.md, vous pouvez donc le modifier directement.\\nRemplacez ce modèle par vos propres consignes, puis cliquez sur Enregistrer.\\n-->\\n\\n## À propos de moi\\n\\n- (par ex. J'installe une ferme autonome hors réseau sous un climat froid.)\\n\\n## Comment l'assistant doit répondre\\n\\n- Sois concis et pratique.\\n- Privilégie la sécurité et les méthodes éprouvées.\\n- Réponds toujours en français.\\n",
+  "Failed to save NOMAD.md.": "Impossible d'enregistrer NOMAD.md.",
+  "NOMAD.md saved. It applies to new messages.": "NOMAD.md enregistré. Il s'applique aux nouveaux messages.",
+  "your AI assistant": "votre assistant IA",
+  "Custom instructions passed to": "Consignes personnalisées transmises à",
+  "as a system prompt on every chat.": "comme prompt système à chaque conversation.",
+  "Loading…": "Chargement…",
+  "Tip: this file is also stored on disk at": "Astuce : ce fichier est aussi enregistré sur le disque dans",
+  "and can be edited directly.": "et peut être modifié directement.",
+  "Cancel": "Annuler",
+  "Save": "Enregistrer"
+}

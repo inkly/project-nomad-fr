@@ -1,0 +1,15 @@
+{
+  "Download started successfully": "Téléchargement démarré",
+  "ZIM file with key {0} not found": "Fichier ZIM « {0} » introuvable",
+  "Only .zim files are accepted": "Seuls les fichiers .zim sont acceptés",
+  "A ZIM file with that name already exists": "Un fichier ZIM portant ce nom existe déjà",
+  "Kiwix library rescanned": "Bibliothèque Kiwix réanalysée",
+  "ZIM file deleted successfully": "Fichier ZIM supprimé",
+  "Invalid filename": "Nom de fichier invalide",
+  "No file received": "Aucun fichier reçu",
+  "ZIM file uploaded and registered successfully": "Fichier ZIM téléversé et enregistré",
+  "Upload failed": "Échec du téléversement",
+  "Custom library added": "Bibliothèque personnalisée ajoutée",
+  "Custom library removed": "Bibliothèque personnalisée supprimée",
+  "Could not fetch directory listing from the provided URL": "Impossible de récupérer la liste du dossier à l'URL fournie"
+}

@@ -1,0 +1,11 @@
+{
+  "A benchmark is already running": "Un benchmark est déjà en cours",
+  "An internal error occurred while running the benchmark.": "Une erreur interne est survenue pendant le benchmark.",
+  "Benchmark job already exists": "Une tâche de benchmark existe déjà",
+  "System benchmark started": "Benchmark système lancé",
+  "AI benchmark started": "Benchmark IA lancé",
+  "Benchmark result not found": "Résultat de benchmark introuvable",
+  "You can only submit one benchmark per hour. Please wait a bit and try again.": "Vous ne pouvez envoyer qu'un benchmark par heure. Patientez un peu et réessayez.",
+  "Failed to submit benchmark results.": "Impossible d'envoyer les résultats du benchmark.",
+  "Invalid builder tag format. Expected: Word-Word-0000": "Format de tag de constructeur invalide. Attendu : Mot-Mot-0000"
+}

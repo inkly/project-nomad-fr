@@ -1,0 +1,11 @@
+{
+  "Cancel Download?": "Annuler le téléchargement ?",
+  "Cancel Download": "Annuler le téléchargement",
+  "Keep Downloading": "Poursuivre le téléchargement",
+  "Stop downloading": "Arrêter le téléchargement de",
+  "Any data already downloaded will remain on disk. If you re-download this model later, it will resume from where it left off rather than starting over.": "Les données déjà téléchargées restent sur le disque. Si vous retéléchargez ce modèle plus tard, il reprendra là où il s'était arrêté au lieu de repartir de zéro.",
+  "Active Model Downloads": "Téléchargements de modèles en cours",
+  "Cancel download": "Annuler le téléchargement",
+  "Downloading...": "Téléchargement...",
+  "No active model downloads": "Aucun téléchargement de modèle en cours"
+}

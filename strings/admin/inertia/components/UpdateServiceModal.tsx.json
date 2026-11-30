@@ -1,0 +1,18 @@
+{
+  "Failed to load available versions": "Impossible de charger les versions disponibles",
+  "Update Service": "Mettre à jour le service",
+  "Update": "Mettre à jour",
+  "Cancel": "Annuler",
+  "from": "de",
+  "to": "vers",
+  "Your data and configuration will be preserved during the update.": "Vos données et votre configuration seront conservées pendant la mise à jour.",
+  "View release notes": "Voir les notes de version",
+  "Hide": "Masquer",
+  "Show": "Afficher",
+  "available versions": "les versions disponibles",
+  "Loading versions...": "Chargement des versions...",
+  "No other versions available": "Aucune autre version disponible",
+  "Latest": "Dernière",
+  "Release notes": "Notes de version",
+  "It's not recommended to upgrade to a new major version (e.g. 1.8.2 &rarr; 2.0.0) unless you have verified compatibility with your current configuration. Always review the release notes and test in a staging environment if possible.": "Il est déconseillé de passer à une nouvelle version majeure (par ex. 1.8.2 &rarr; 2.0.0) sans avoir vérifié la compatibilité avec votre configuration actuelle. Lisez toujours les notes de version et testez si possible dans un environnement de préproduction."
+}

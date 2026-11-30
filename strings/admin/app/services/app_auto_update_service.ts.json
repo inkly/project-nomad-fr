@@ -1,0 +1,11 @@
+{
+  "Auto-update disabled after repeated failures": "Mise à jour automatique désactivée après des échecs répétés",
+  "Pinned to :latest — cannot version-check": "Épinglée sur :latest — impossible de comparer les versions",
+  "Major version — manual update required": "Version majeure — mise à jour manuelle requise",
+  "Cool-off pending": "Délai d'attente en cours",
+  "App has an operation in progress (status: {0})": "L'application a une opération en cours (état : {0})",
+  "App auto-update is disabled": "La mise à jour automatique des applications est désactivée",
+  "Outside update window ({0}-{1})": "Hors de la fenêtre de mise à jour ({0}-{1})",
+  "No eligible app updates (all current, in cool-off, or major-only)": "Aucune mise à jour d'application éligible (toutes à jour, en délai d'attente ou version majeure uniquement)",
+  "Pre-flight blocked: {0}": "Bloqué par la vérification préalable : {0}"
+}

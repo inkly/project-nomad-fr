@@ -1,0 +1,18 @@
+{
+  "Collection renamed.": "Collection renommée.",
+  "Failed to rename collection.": "Impossible de renommer la collection.",
+  "Collection removed.": "Collection supprimée.",
+  "Failed to remove collection.": "Impossible de supprimer la collection.",
+  "Manage Collections": "Gérer les collections",
+  "Close": "Fermer",
+  "Rename or remove collections. Removing a collection doesn't delete any files — they're simply moved back to Uncategorized so you can re-sort them.": "Renommez ou supprimez des collections. Supprimer une collection n'efface aucun fichier — ils retournent simplement dans Sans catégorie pour que vous puissiez les reclasser.",
+  "Loading…": "Chargement…",
+  "No collections yet. Assign a file to a collection from the Knowledge Base table to create one.": "Aucune collection pour l'instant. Affectez un fichier à une collection depuis le tableau de la Base de connaissances pour en créer une.",
+  "Save": "Enregistrer",
+  "Cancel": "Annuler",
+  "Remove \"": "Supprimer \"",
+  "\"? Files move to Uncategorized.": "\" ? Les fichiers passent dans Sans catégorie.",
+  "Confirm": "Confirmer",
+  "Rename": "Renommer",
+  "Remove": "Supprimer"
+}

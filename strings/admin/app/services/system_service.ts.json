@@ -1,0 +1,7 @@
+{
+  "Failed to check latest version: {0}": "Impossible de vérifier la dernière version : {0}",
+  "Successfully subscribed to release notes": "Abonnement aux notes de version enregistré",
+  "Failed to subscribe: {0}": "Échec de l'abonnement : {0}",
+  "Low memory: {0} MB available, this app recommends at least {1} MB free.": "Mémoire faible : {0} Mo disponibles, cette application recommande au moins {1} Mo libres.",
+  "Low disk space: {0} MB available on {1}, this app recommends at least {2} MB free.": "Espace disque faible : {0} Mo disponibles sur {1}, cette application recommande au moins {2} Mo libres."
+}

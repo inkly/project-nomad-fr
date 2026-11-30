@@ -1,0 +1,12 @@
+{
+  "Waiting": "En attente",
+  "Job is queued and waiting to start": "La tâche est en file et attend de démarrer",
+  "Active": "Active",
+  "Job is embedding at a normal rate": "La tâche vectorise à un rythme normal",
+  "Slow": "Lente",
+  "Job has not made progress for at least 2 minutes": "La tâche n'a pas progressé depuis au moins 2 minutes",
+  "Stalled": "Bloquée",
+  "Job has not made progress for at least 5 minutes": "La tâche n'a pas progressé depuis au moins 5 minutes",
+  "Failed": "Échec",
+  "Job failed": "La tâche a échoué"
+}

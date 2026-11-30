@@ -1,0 +1,20 @@
+{
+  "Started installing \"{0}\"": "Installation de \"{0}\" démarrée",
+  "An error occurred while starting the install.": "Une erreur est survenue au lancement de l'installation.",
+  "An error occurred while uninstalling.": "Une erreur est survenue pendant la désinstallation.",
+  "Creator Packs": "Packs créateurs",
+  "Branded video collections from creators, for offline viewing": "Collections vidéo de créateurs, à regarder hors ligne",
+  "No creator packs available.": "Aucun pack créateur disponible.",
+  "Install Creator Pack": "Installer le pack créateur",
+  "Update pack": "Mettre à jour le pack",
+  "Install pack": "Installer le pack",
+  "videos from": "vidéos de",
+  ", about": ", environ",
+  ". It will download in the background and appear in Kiwix when ready.": ". Le téléchargement se fera en arrière-plan et le pack apparaîtra dans Kiwix une fois prêt.",
+  "Licensed content — personal use, not for redistribution.": "Contenu sous licence — usage personnel, redistribution interdite.",
+  "View license": "Voir la licence",
+  "Uninstall Creator Pack": "Désinstaller le pack créateur",
+  "Uninstall pack": "Désinstaller le pack",
+  "This removes the downloaded videos (": "Cette action supprime les vidéos téléchargées (",
+  ") from this NOMAD. You can reinstall the pack anytime.": ") de ce NOMAD. Vous pouvez réinstaller le pack à tout moment."
+}

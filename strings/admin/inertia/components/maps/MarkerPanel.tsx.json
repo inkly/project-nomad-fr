@@ -1,0 +1,22 @@
+{
+  "Hidden first": "Masqués d'abord",
+  "Visible first": "Visibles d'abord",
+  "Hide pin": "Masquer le repère",
+  "Show pin": "Afficher le repère",
+  "Delete": "Supprimer",
+  "Cancel": "Annuler",
+  "Delete pin": "Supprimer le repère",
+  "Show saved locations": "Afficher les lieux enregistrés",
+  "Pins": "Repères",
+  "Close panel": "Fermer le panneau",
+  "Saved Locations": "Lieux enregistrés",
+  "Search pins...": "Rechercher un repère...",
+  "Sort by name": "Trier par nom",
+  "Sort by hue": "Trier par teinte",
+  "Sort by icon": "Trier par icône",
+  "Sort by visibility": "Trier par visibilité",
+  "Hide all": "Tout masquer",
+  "Show all": "Tout afficher",
+  "Click anywhere on the map to drop a pin": "Cliquez n'importe où sur la carte pour poser un repère",
+  "No pins match your search.": "Aucun repère ne correspond à votre recherche."
+}

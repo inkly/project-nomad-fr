@@ -1,0 +1,11 @@
+{
+  "Could not download the base map. Please connect this NOMAD to the internet and try again.": "Impossible de télécharger la carte de base. Connectez ce NOMAD à Internet et réessayez.",
+  "Download started successfully": "Téléchargement lancé",
+  "Collection download started successfully": "Téléchargement de la collection lancé",
+  "Extract started successfully": "Extraction lancée",
+  "Base map assets are missing and could not be downloaded. Please check your connection and try again.": "Les ressources de la carte de base sont absentes et n'ont pas pu être téléchargées. Vérifiez votre connexion et réessayez.",
+  "Map file with key {0} not found": "Fichier de carte « {0} » introuvable",
+  "Map file deleted successfully": "Fichier de carte supprimé",
+  "Marker not found": "Repère introuvable",
+  "Marker deleted": "Repère supprimé"
+}

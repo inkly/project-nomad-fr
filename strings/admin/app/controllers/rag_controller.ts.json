@@ -1,0 +1,11 @@
+{
+  "No file uploaded": "Aucun fichier téléversé",
+  "Job not found for this file": "Tâche introuvable pour ce fichier",
+  "Error scanning and syncing storage": "Erreur lors de l'analyse et de la synchronisation du stockage",
+  "Error during re-embed all": "Erreur pendant la revectorisation complète",
+  "Error during reset and rebuild": "Erreur pendant la réinitialisation et la reconstruction",
+  "File not found or not viewable": "Fichier introuvable ou non affichable",
+  "File not found": "Fichier introuvable",
+  "Cleaned up {0} failed job{1}{2}.": "{0} tâche(s) en échec nettoyée(s){2}.",
+  ", deleted {0} file{1}": ", {0} fichier(s) supprimé(s)"
+}

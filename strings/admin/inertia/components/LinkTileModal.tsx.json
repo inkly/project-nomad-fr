@@ -1,0 +1,16 @@
+{
+  "Failed to save this link.": "Impossible d'enregistrer ce lien.",
+  "Failed to add this link. A link with that name may already exist.": "Impossible d'ajouter ce lien. Un lien portant ce nom existe peut-être déjà.",
+  "Edit Link": "Modifier le lien",
+  "Cancel": "Annuler",
+  "Save": "Enregistrer",
+  "Add a shortcut to something you already run, on this machine or anywhere else on your network. NOMAD does not manage it, it just puts a button on your dashboard.": "Ajoutez un raccourci vers un service que vous faites déjà tourner, sur cette machine ou ailleurs sur votre réseau. NOMAD ne le gère pas, il ajoute simplement un bouton à votre tableau de bord.",
+  "Name": "Nom",
+  "Living room NAS": "NAS du salon",
+  "Enter a valid URL, for example 192.168.1.50:8080 or https://nas.local.": "Saisissez une URL valide, par exemple 192.168.1.50:8080 ou https://nas.local.",
+  "Opens as:": "S'ouvre à l'adresse :",
+  "Photos and backups": "Photos et sauvegardes",
+  "Icon": "Icône",
+  "Color": "Couleur",
+  "Links stay outlined rather than filled whichever color you pick, so they are distinguishable from apps NOMAD manages.": "Quelle que soit la couleur choisie, les liens restent en contour plutôt que pleins, pour les distinguer des applications gérées par NOMAD."
+}

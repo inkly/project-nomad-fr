@@ -1,0 +1,16 @@
+{
+  "Time window values must be in 24-hour HH:MM format (e.g. \"20:00\").": "Les heures de la fenêtre doivent être au format 24 h HH:MM (par ex. \"20:00\").",
+  "Cool-off must be a whole number of hours between 0 and 8760.": "Le délai d'attente doit être un nombre entier d'heures entre 0 et 8760.",
+  "Test URL must be a string.": "L'URL de test doit être une chaîne de caractères.",
+  "Test URL must use http or https.": "L'URL de test doit utiliser http ou https.",
+  "Test URL must be a valid URL (e.g. \"https://example.com\").": "L'URL de test doit être une URL valide (par ex. \"https://example.com\").",
+  "Service logs URL must be a string.": "L'URL des journaux de services doit être une chaîne de caractères.",
+  "Service logs URL must use http or https.": "L'URL des journaux de services doit utiliser http ou https.",
+  "Service logs URL must be a valid URL (e.g. \"https://logs.example.com\").": "L'URL des journaux de services doit être une URL valide (par ex. \"https://logs.example.com\").",
+  "The per-window data cap must be a whole number of bytes (0 = unlimited).": "Le plafond de données par fenêtre doit être un nombre entier d'octets (0 = illimité).",
+  "Context window must be \"auto\" or one of: {0}.": "La fenêtre de contexte doit être \"auto\" ou l'une des valeurs : {0}.",
+  "Relevance threshold must be a number between 0 and 1, or empty to use the recommended default.": "Le seuil de pertinence doit être un nombre entre 0 et 1, ou vide pour utiliser la valeur recommandée.",
+  "Response style must be one of: {0}.": "Le style de réponse doit être l'une des valeurs : {0}.",
+  "Keep-alive must be a duration like \"10m\", \"1h\", or \"-1\" to keep the model loaded indefinitely.": "La durée de maintien doit être du type \"10m\", \"1h\", ou \"-1\" pour garder le modèle chargé indéfiniment.",
+  "GFX override must be a version like \"11.0.0\", \"none\", or empty to use the detected default.": "Le forçage GFX doit être une version du type \"11.0.0\", \"none\", ou vide pour utiliser la valeur détectée."
+}

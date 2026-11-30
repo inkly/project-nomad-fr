@@ -1,0 +1,12 @@
+{
+  "Wikipedia": "Wikipédia",
+  "Select your preferred Wikipedia package": "Choisissez votre paquet Wikipédia",
+  "Downloading Wikipedia... This may take a while for larger packages.": "Téléchargement de Wikipédia... Cela peut prendre du temps pour les gros paquets.",
+  "Wikipedia download failed. Select a package and try again.": "Échec du téléchargement de Wikipédia. Choisissez un paquet et réessayez.",
+  "Installed": "Installé",
+  "Selected": "Sélectionné",
+  "Downloading": "Téléchargement",
+  "Failed": "Échec",
+  "Remove Wikipedia": "Supprimer Wikipédia",
+  "Download Selected": "Télécharger la sélection"
+}

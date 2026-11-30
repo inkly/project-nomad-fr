@@ -1,0 +1,5 @@
+{
+  "HTTP error: {0}": "Erreur HTTP : {0}",
+  "This benchmark has already been submitted to the repository": "Ce benchmark a déjà été envoyé au dépôt",
+  "Failed to submit benchmark": "Impossible d'envoyer le benchmark"
+}

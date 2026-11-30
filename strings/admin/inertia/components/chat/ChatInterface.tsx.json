@@ -1,0 +1,16 @@
+{
+  "Continue exactly where you left off. Do not repeat what you already wrote.": "Continue exactement là où tu t'es arrêté. Ne répète pas ce que tu as déjà écrit.",
+  "Describe the attached image.": "Décris l'image jointe.",
+  "You can attach up to {0} images.": "Vous pouvez joindre jusqu'à {0} images.",
+  "{0} is not supported. Use JPEG, PNG, or WebP.": "{0} n'est pas pris en charge. Utilisez JPEG, PNG ou WebP.",
+  "{0} exceeds the 8 MB per-image limit.": "{0} dépasse la limite de 8 Mo par image.",
+  "Only the first {0} selected image(s) were attached.": "Seules les {0} premières images sélectionnées ont été jointes.",
+  "Start a conversation": "Démarrer une conversation",
+  "Interact with your installed language models directly in the Command Center.": "Dialoguez avec vos modèles de langage installés, directement dans le Centre de commande.",
+  "Suggestions:": "Suggestions :",
+  "Thinking": "Réflexion",
+  "Need some inspiration? Enable chat suggestions in settings to get started with example prompts.": "En manque d'inspiration ? Activez les suggestions de chat dans les réglages pour démarrer avec des exemples de requêtes.",
+  "Attached images": "Images jointes",
+  "Attach images": "Joindre des images",
+  "Type your message to {0}... (Shift+Enter for new line)": "Écrivez votre message à {0}... (Maj+Entrée pour un saut de ligne)"
+}

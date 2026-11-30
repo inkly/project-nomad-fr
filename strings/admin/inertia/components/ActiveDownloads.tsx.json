@@ -1,0 +1,17 @@
+{
+  "Active Downloads": "Téléchargements en cours",
+  "Download failed": "Échec du téléchargement",
+  "Dismiss failed download": "Ignorer le téléchargement échoué",
+  "Retry download": "Relancer le téléchargement",
+  "Retrying...": "Nouvelle tentative...",
+  "Retry": "Réessayer",
+  "Open resource download page": "Ouvrir la page de téléchargement de la ressource",
+  "Download page": "Page de téléchargement",
+  "Confirm": "Confirmer",
+  "Keep": "Conserver",
+  "Cancel download": "Annuler le téléchargement",
+  "Waiting...": "En attente...",
+  "Downloading...": "Téléchargement...",
+  "No data received for": "Aucune donnée reçue depuis",
+  "No active downloads": "Aucun téléchargement en cours"
+}

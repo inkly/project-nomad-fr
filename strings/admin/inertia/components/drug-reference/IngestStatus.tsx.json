@@ -1,0 +1,22 @@
+{
+  "The download failed — it retries automatically; if it stays failed, press \"Download FDA data\" to restart. Finished parts are kept and resume where they left off.": "Le téléchargement a échoué — il est relancé automatiquement ; s'il reste en échec, appuyez sur \"Télécharger les données FDA\" pour le redémarrer. Les parties terminées sont conservées et reprennent là où elles s'étaient arrêtées.",
+  "All parts are on disk. Indexing them into search next.": "Toutes les parties sont sur le disque. Indexation dans la recherche à suivre.",
+  "Pulling part {0} of {1} — ~1.7 GB total across all parts.": "Récupération de la partie {0} sur {1} — ~1,7 Go au total pour l'ensemble des parties.",
+  "Reading the openFDA download manifest…": "Lecture du manifeste de téléchargement openFDA…",
+  "Not started.": "Non démarré.",
+  "Indexing failed — press \"Ingest into search\" to retry from the downloaded files (no re-download). Already-indexed labels are kept (the refresh is idempotent).": "L'indexation a échoué — appuyez sur \"Indexer dans la recherche\" pour réessayer à partir des fichiers téléchargés (sans nouveau téléchargement). Les notices déjà indexées sont conservées (l'actualisation est idempotente).",
+  "{0} labels are now searchable offline.": "{0} notices sont désormais consultables hors ligne.",
+  "Writing part {0} of {1} into the offline database.": "Écriture de la partie {0} sur {1} dans la base hors ligne.",
+  "Writing labels into the offline database.": "Écriture des notices dans la base hors ligne.",
+  "Waiting for downloaded data.": "En attente des données téléchargées.",
+  "Elapsed": "Écoulé",
+  "this part": "cette partie",
+  "left": "restant",
+  "(estimate)": "(estimation)",
+  "Download FDA data": "Télécharger les données FDA",
+  "Ingest into search": "Indexer dans la recherche",
+  "of ~": "sur ~",
+  "labels": "notices",
+  "Runs in the background — you can leave this page and it keeps going. Search turns on automatically when ingest finishes.": "L'opération tourne en arrière-plan — vous pouvez quitter cette page, elle continue. La recherche s'active automatiquement à la fin de l'indexation.",
+  "FDA data version": "Version des données FDA"
+}

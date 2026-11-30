@@ -1,0 +1,7 @@
+{
+  "Preflight check failed. Please verify the URL is valid and accessible.": "Échec de la vérification préalable. Vérifiez que l'URL est valide et accessible.",
+  "Size estimate cancelled before it started": "Estimation de la taille annulée avant son démarrage",
+  "Size estimate cancelled by the caller": "Estimation de la taille annulée par l'appelant",
+  "Estimating the size of this selection took longer than {0} minutes": "L'estimation de la taille de cette sélection a pris plus de {0} minutes",
+  "and was stopped. Try fewer countries or a lower max zoom.": "et a été arrêtée. Essayez avec moins de pays ou un zoom maximal plus faible."
+}

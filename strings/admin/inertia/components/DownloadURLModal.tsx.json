@@ -1,0 +1,10 @@
+{
+  "Running preflight check for URL: {0}": "Vérification préalable de l'URL : {0}",
+  "An unknown error occurred during the preflight check.": "Une erreur inconnue est survenue pendant la vérification préalable.",
+  "Preflight check passed. Filename: {0}, Size: {1} MB": "Vérification préalable réussie. Fichier : {0}, taille : {1} Mo",
+  "Preflight check failed: {0}": "Échec de la vérification préalable : {0}",
+  "Download": "Télécharger",
+  "Cancel": "Annuler",
+  "Enter the URL of the map region file you wish to download. The URL must be publicly reachable and end with .pmtiles. A preflight check will be run to verify the file's availability, type, and approximate size.": "Saisissez l'URL du fichier de région cartographique à télécharger. L'URL doit être accessible publiquement et se terminer par .pmtiles. Une vérification préalable contrôlera la disponibilité, le type et la taille approximative du fichier.",
+  "Enter download URL...": "Saisissez l'URL de téléchargement..."
+}

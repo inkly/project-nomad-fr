@@ -1,0 +1,19 @@
+{
+  "Detecting system hardware...": "Détection du matériel...",
+  "Starting benchmark...": "Démarrage du benchmark...",
+  "Calculating NOMAD score...": "Calcul du score NOMAD...",
+  "Benchmark completed successfully": "Benchmark terminé",
+  "Benchmark failed: {0}": "Échec du benchmark : {0}",
+  "Running CPU benchmark (single-thread)...": "Benchmark CPU en cours (mono-thread)...",
+  "Running CPU benchmark ({0}-thread)...": "Benchmark CPU en cours ({0} threads)...",
+  "Running memory benchmark...": "Benchmark mémoire en cours...",
+  "Memory": "Mémoire",
+  "Running disk read benchmark...": "Benchmark de lecture disque en cours...",
+  "Read": "Lecture",
+  "Running disk write benchmark...": "Benchmark d'écriture disque en cours...",
+  "Write": "Écriture",
+  "Running AI benchmark...": "Benchmark IA en cours...",
+  "Warming up AI model...": "Préchauffage du modèle d'IA...",
+  "Running AI benchmark ({0}/{1})...": "Benchmark IA en cours ({0}/{1})...",
+  "Pulling sysbench image...": "Récupération de l'image sysbench..."
+}

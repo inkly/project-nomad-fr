@@ -1,0 +1,8 @@
+{
+  "Update already in progress (stage: {0})": "Mise à jour déjà en cours (étape : {0})",
+  "System update initiated. The admin container will restart during the process.": "Mise à jour du système lancée. Le conteneur d'administration redémarrera pendant l'opération.",
+  "Failed to request system update. Check server logs for details.": "Impossible de demander la mise à jour du système. Consultez les journaux du serveur pour plus de détails.",
+  "No update in progress": "Aucune mise à jour en cours",
+  "No update logs available": "Aucun journal de mise à jour disponible",
+  "Error reading logs: {0}": "Erreur de lecture des journaux : {0}"
+}

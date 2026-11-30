@@ -1,0 +1,9 @@
+{
+  "Drug label not found": "Notice de médicament introuvable",
+  "Could not load drug label": "Impossible de charger la notice du médicament",
+  "Could not read ingest status": "Impossible de lire l'état de l'indexation",
+  "Could not trigger download": "Impossible de lancer le téléchargement",
+  "Could not trigger ingest": "Impossible de lancer l'indexation",
+  "Could not reset ingest": "Impossible de réinitialiser l'indexation",
+  "Could not uninstall drug reference": "Impossible de désinstaller la référence médicaments"
+}

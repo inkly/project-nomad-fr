@@ -1,0 +1,10 @@
+{
+  "Failed to load creator packs": "Impossible de charger les packs créateurs",
+  "Pack download started": "Téléchargement du pack lancé",
+  "Pack is already installed": "Le pack est déjà installé",
+  "Pack download is already in progress": "Le téléchargement du pack est déjà en cours",
+  "Creator pack not found: {0}": "Pack créateur introuvable : {0}",
+  "Creator Packs are not configured on this server": "Les packs créateurs ne sont pas configurés sur ce serveur",
+  "Pack uninstalled": "Pack désinstallé",
+  "Creator pack is not installed: {0}": "Le pack créateur n'est pas installé : {0}"
+}

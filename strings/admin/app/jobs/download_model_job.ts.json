@@ -1,0 +1,6 @@
+{
+  "Model download cancelled: {0}": "Téléchargement du modèle annulé : {0}",
+  "Download already in progress for model {0}": "Téléchargement déjà en cours pour le modèle {0}",
+  "Dispatched model download job for {0}": "Tâche de téléchargement lancée pour le modèle {0}",
+  "Job already exists for model {0}": "Une tâche existe déjà pour le modèle {0}"
+}

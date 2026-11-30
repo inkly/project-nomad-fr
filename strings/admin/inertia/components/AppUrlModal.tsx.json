@@ -1,0 +1,13 @@
+{
+  "Failed to save custom URL.": "Impossible d'enregistrer l'URL personnalisée.",
+  "Set Custom URL": "Définir une URL personnalisée",
+  "Cancel": "Annuler",
+  "Save": "Enregistrer",
+  "Set where": "Définissez l'adresse à laquelle",
+  "opens from — useful if you reach it through a reverse proxy or local DNS. Leave this empty to use the default address (": "s'ouvre — utile si vous y accédez via un proxy inverse ou un DNS local. Laissez vide pour utiliser l'adresse par défaut (",
+  "Custom URL": "URL personnalisée",
+  "Clear": "Effacer",
+  "Enter a valid http(s) address (e.g. https://jellyfin.myhomelab.net). A bare host like \"jellyfin.lan\" becomes http://jellyfin.lan.": "Saisissez une adresse http(s) valide (par ex. https://jellyfin.myhomelab.net). Un hôte seul comme \"jellyfin.lan\" devient http://jellyfin.lan.",
+  "No scheme? We'll default to": "Pas de protocole ? Par défaut, nous utiliserons",
+  "Opens as:": "S'ouvre à l'adresse :"
+}

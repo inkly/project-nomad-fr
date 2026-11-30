@@ -1,0 +1,22 @@
+{
+  "Test URL must use http or https.": "L'URL de test doit utiliser http ou https.",
+  "Test URL must be a valid URL (e.g. \"https://example.com\").": "L'URL de test doit être une URL valide (par ex. \"https://example.com\").",
+  "Setting updated successfully.": "Réglage mis à jour.",
+  "There was an error updating the setting. Please try again.": "Une erreur est survenue lors de la mise à jour du réglage. Veuillez réessayer.",
+  "Service logs URL must use http or https.": "L'URL des journaux de services doit utiliser http ou https.",
+  "Service logs URL must be a valid URL (e.g. \"https://logs.example.com\").": "L'URL des journaux de services doit être une URL valide (par ex. \"https://logs.example.com\").",
+  "Advanced Settings | Project NOMAD": "Réglages avancés | Project NOMAD",
+  "Advanced": "Avancé",
+  "Advanced configuration for operators. These settings are optional — the defaults work for most deployments.": "Configuration avancée pour les opérateurs. Ces réglages sont facultatifs — les valeurs par défaut conviennent à la plupart des installations.",
+  "Connectivity": "Connectivité",
+  "NOMAD periodically checks whether it can reach the internet. By default it probes Cloudflare's utility endpoint with a few fallbacks. Set a custom endpoint below if your network blocks the defaults. Leave blank to use the built-in defaults.": "NOMAD vérifie régulièrement s'il peut joindre Internet. Par défaut, il interroge un point de terminaison utilitaire de Cloudflare, avec quelques solutions de repli. Définissez un point de terminaison personnalisé ci-dessous si votre réseau bloque ceux par défaut. Laissez vide pour utiliser les valeurs intégrées.",
+  "Managed by environment variable": "Géré par une variable d'environnement",
+  "The INTERNET_STATUS_TEST_URL environment variable is set and takes precedence over this setting. Remove it to manage the test URL here.": "La variable d'environnement INTERNET_STATUS_TEST_URL est définie et prime sur ce réglage. Supprimez-la pour gérer l'URL de test ici.",
+  "Internet Status Test URL": "URL de test de la connexion Internet",
+  "A single http(s) URL used to check connectivity. Any HTTP response counts as online.": "Une URL http(s) unique servant à vérifier la connectivité. Toute réponse HTTP compte comme « en ligne ».",
+  "Save": "Enregistrer",
+  "Reverse Proxy": "Proxy inverse",
+  "If you reach NOMAD through a reverse proxy or a local DNS name, enter the address of the &ldquo;Service Logs &amp; Metrics&rdquo; page here. Leave blank to use the default (port 9999 on this server).": "Si vous accédez à NOMAD via un proxy inverse ou un nom DNS local, saisissez ici l'adresse de la page &ldquo;Journaux et métriques des services&rdquo;. Laissez vide pour utiliser la valeur par défaut (port 9999 de ce serveur).",
+  "Service Logs & Metrics URL": "URL des journaux et métriques des services",
+  "Where the Dozzle container is reachable, e.g. https://logs.example.com or logs.lan": "Adresse à laquelle le conteneur Dozzle est joignable, par ex. https://logs.example.com ou logs.lan"
+}

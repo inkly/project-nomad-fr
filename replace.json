@@ -1,0 +1,125 @@
+[
+  {
+    "files": [
+      "admin/inertia/components/chat/KnowledgeBaseModal.tsx"
+    ],
+    "from": "  {option}",
+    "to": "  {option === 'Always' ? 'Toujours' : 'Manuel'}"
+  },
+  {
+    "files": [
+      "admin/app/services/collection_manifest_service.ts",
+      "admin/app/services/zim_service.ts",
+      "install/install_nomad.sh",
+      "install/run_updater_fixes.sh"
+    ],
+    "from": "raw.githubusercontent.com/Crosstalk-Solutions/project-nomad/refs/heads/main",
+    "to": "raw.githubusercontent.com/inkly/project-nomad-fr/refs/heads/dist"
+  },
+  {
+    "files": [
+      "admin/app/services/collection_manifest_service.ts"
+    ],
+    "from": "github.com/Crosstalk-Solutions/project-nomad/raw/refs/heads/main",
+    "to": "github.com/inkly/project-nomad-fr/raw/refs/heads/dist"
+  },
+  {
+    "files": [
+      "admin/app/services/auto_update_service.ts",
+      "admin/app/services/system_service.ts"
+    ],
+    "from": "api.github.com/repos/Crosstalk-Solutions/project-nomad/releases",
+    "to": "api.github.com/repos/inkly/project-nomad-fr/releases"
+  },
+  {
+    "files": [
+      "admin/app/services/auto_update_service.ts"
+    ],
+    "from": "'ghcr.io/crosstalk-solutions/project-nomad'",
+    "to": "'ghcr.io/inkly/project-nomad-fr'"
+  },
+  {
+    "files": [
+      "install/management_compose.yaml"
+    ],
+    "from": "ghcr.io/crosstalk-solutions/project-nomad:latest",
+    "to": "ghcr.io/inkly/project-nomad-fr:latest"
+  },
+  {
+    "files": [
+      "install/management_compose.yaml"
+    ],
+    "from": "ghcr.io/crosstalk-solutions/project-nomad-sidecar-updater:latest",
+    "to": "ghcr.io/inkly/project-nomad-fr-sidecar-updater:latest"
+  },
+  {
+    "files": [
+      "install/sidecar-updater/update-watcher.sh"
+    ],
+    "from": "ghcr\\.io/crosstalk-solutions/project-nomad\\)",
+    "to": "ghcr\\.io/inkly/project-nomad-fr\\)"
+  },
+  {
+    "files": [
+      "admin/inertia/components/DebugInfoModal.tsx"
+    ],
+    "from": "github.com/Crosstalk-Solutions/project-nomad/issues",
+    "to": "github.com/inkly/project-nomad-fr/issues"
+  },
+  {
+    "files": [
+      "admin/constants/ollama.ts"
+    ],
+    "from": " - Use tables when presenting structured data.",
+    "to": " - Use tables when presenting structured data.\n - Always answer in French (français), unless the user writes in another language."
+  },
+  {
+    "files": [
+      "admin/constants/ollama.ts"
+    ],
+    "from": "Format your response using markdown for readability.",
+    "to": "Format your response using markdown for readability. Answer in French (français), unless the user writes in another language."
+  },
+  {
+    "files": [
+      "admin/constants/ollama.ts"
+    ],
+    "from": "The suggestions should be in title case.",
+    "to": "The suggestions must be written in French (français), with normal French capitalization."
+  },
+  {
+    "files": [
+      "admin/constants/ollama.ts"
+    ],
+    "from": "generate a concise, descriptive title under 50 characters.",
+    "to": "generate a concise, descriptive title under 50 characters, written in French (français)."
+  },
+  {
+    "files": [
+      "admin/resources/views/inertia_layout.edge"
+    ],
+    "from": "<html>",
+    "to": "<html lang=\"fr\">"
+  },
+  {
+    "files": [
+      "admin/app/models/kb_ratio_registry.ts",
+      "admin/app/services/collection_manifest_service.ts",
+      "admin/app/services/download_service.ts",
+      "admin/app/services/zim_service.ts",
+      "admin/app/utils/kb_ratio_lookup.ts",
+      "admin/app/utils/zim_filename.ts",
+      "admin/inertia/components/ZimUploader/index.tsx",
+      "admin/commands/queue/work.ts"
+    ],
+    "from": "wikipedia_en_",
+    "to": "wikipedia_fr_"
+  },
+  {
+    "files": [
+      "admin/app/services/docs_service.ts"
+    ],
+    "from": "title: cleaned,",
+    "to": "title: ({\"home\": \"Accueil\", \"getting-started\": \"Prise en main\", \"use-cases\": \"Cas d'usage\", \"supply-depot-apps\": \"Applications du Dépôt\", \"drug-reference\": \"Référence médicaments\", \"community-add-ons\": \"Extensions de la communauté\", \"updates\": \"Mises à jour\", \"faq\": \"FAQ\", \"about\": \"À propos\", \"release-notes\": \"Notes de version (en anglais)\", \"api-reference\": \"Référence de l'API\"} as Record<string, string>)[item.name.replace(/\\.md$/, '')] ?? cleaned,"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "Memory": "Mémoire",
+  "Disk Read": "Lecture disque",
+  "Disk Write": "Écriture disque",
+  "Report": "Rapport",
+  "Partial": "Partiel",
+  "Your NOMAD Score is a weighted composite of all benchmark results.": "Votre score NOMAD est un composite pondéré de tous les résultats du benchmark.",
+  "Continue": "Continuer"
+}

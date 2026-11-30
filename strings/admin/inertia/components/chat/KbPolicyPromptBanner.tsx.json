@@ -1,0 +1,12 @@
+{
+  "{0} will index your existing content. You can track progress in the Knowledge Base panel.": "{0} va indexer votre contenu existant. Vous pouvez suivre la progression dans le panneau Base de connaissances.",
+  "Could not start indexing. Try again from the Knowledge Base panel.": "Impossible de lancer l'indexation. Réessayez depuis le panneau Base de connaissances.",
+  "Your content stays unindexed for now. You can opt in any time from the Knowledge Base panel.": "Votre contenu reste non indexé pour l'instant. Vous pouvez l'activer à tout moment depuis le panneau Base de connaissances.",
+  "Could not save your choice. Try again.": "Impossible d'enregistrer votre choix. Réessayez.",
+  "Index your existing file for {0}?": "Indexer votre fichier existant pour {0} ?",
+  "Index your {0} existing files for {1}?": "Indexer vos {0} fichiers existants pour {1} ?",
+  "When indexed,": "Une fois indexés,",
+  "can reference them while answering your questions.": "peut s'y référer pour répondre à vos questions.",
+  "Index existing content": "Indexer le contenu existant",
+  "Maybe later": "Plus tard"
+}

@@ -1,0 +1,14 @@
+{
+  "NOMAD cannot confirm that \"{0}\" accepts images, and this image request failed. Choose a model marked \"Supports images\", or remove the image and try again.": "NOMAD ne peut pas confirmer que \"{0}\" accepte les images, et cette requête avec image a échoué. Choisissez un modèle marqué « Compatible images », ou retirez l'image et réessayez.",
+  "Images require a user message.": "Les images nécessitent un message de l'utilisateur.",
+  "The selected model \"{0}\" does not support image input.": "Le modèle sélectionné \"{0}\" ne prend pas en charge les images.",
+  "Ollama service record not found.": "Enregistrement du service Ollama introuvable.",
+  "Remote Ollama cleared. Local Ollama container restored.": "Ollama distant effacé. Conteneur Ollama local restauré.",
+  "Remote Ollama configuration cleared.": "Configuration de l'Ollama distant effacée.",
+  "Invalid URL.": "URL invalide.",
+  "Could not connect to {0} (HTTP {1}). Make sure the server is running and accessible. For Ollama, start it with OLLAMA_HOST=0.0.0.0.": "Connexion impossible à {0} (HTTP {1}). Vérifiez que le serveur est démarré et accessible. Pour Ollama, lancez-le avec OLLAMA_HOST=0.0.0.0.",
+  "Could not connect to {0}. Make sure the server is running and reachable. For Ollama, start it with OLLAMA_HOST=0.0.0.0.": "Connexion impossible à {0}. Vérifiez que le serveur est démarré et joignable. Pour Ollama, lancez-le avec OLLAMA_HOST=0.0.0.0.",
+  "Remote Ollama configured.": "Ollama distant configuré.",
+  "Model deleted: {0}": "Modèle supprimé : {0}",
+  "Download job dispatched for model: {0}": "Tâche de téléchargement lancée pour le modèle : {0}"
+}

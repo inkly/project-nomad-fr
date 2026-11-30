@@ -1,0 +1,6 @@
+{
+  "Unknown error during update check": "Erreur inconnue pendant la recherche de mises à jour",
+  "Failed to check for content updates. Please try again later.": "Impossible de vérifier les mises à jour de contenu. Réessayez plus tard.",
+  "A download is already in progress for {0}": "Un téléchargement est déjà en cours pour {0}",
+  "Failed to dispatch download job": "Impossible de lancer la tâche de téléchargement"
+}

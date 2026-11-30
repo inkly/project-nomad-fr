@@ -1,0 +1,12 @@
+{
+  "Auto-update disabled after repeated failures": "Mise à jour automatique désactivée après des échecs répétés",
+  "Cool-off pending": "Délai d'attente en cours",
+  "Content auto-update is disabled": "La mise à jour automatique du contenu est désactivée",
+  "Outside update window ({0}-{1})": "Hors de la fenêtre de mise à jour ({0}-{1})",
+  "No eligible content updates": "Aucune mise à jour de contenu éligible",
+  "Pre-flight blocked: {0}": "Bloqué par la vérification préalable : {0}",
+  "{0} skipped (exceeds cap)": "{0} ignoré(s) (dépasse le plafond)",
+  "{0} deferred (over budget)": "{0} reporté(s) (budget dépassé)",
+  "drug dataset check failed: {0}": "échec de la vérification du jeu de données médicaments : {0}",
+  "Exceeds data cap — update manually": "Dépasse le plafond de données — à mettre à jour manuellement"
+}

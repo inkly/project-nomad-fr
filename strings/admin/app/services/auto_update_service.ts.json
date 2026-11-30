@@ -1,0 +1,12 @@
+{
+  "Update sidecar is not available": "Le module de mise à jour n'est pas disponible",
+  "A system update is already in progress (stage: {0})": "Une mise à jour du système est déjà en cours (étape : {0})",
+  "{0} app install/update(s) in progress": "{0} installation(s)/mise(s) à jour d'application en cours",
+  "Auto-update is disabled": "La mise à jour automatique est désactivée",
+  "Outside update window ({0}-{1})": "Hors de la fenêtre de mise à jour ({0}-{1})",
+  "Failed to determine eligible version: {0}": "Impossible de déterminer la version éligible : {0}",
+  "No eligible minor/patch update available (or still in cool-off)": "Aucune mise à jour mineure/corrective éligible (ou encore en délai d'attente)",
+  "Pre-flight blocked: {0}": "Bloqué par la vérification préalable : {0}",
+  "Ready to update to {0}": "Prêt à mettre à jour vers {0}",
+  "Update requested: {0}": "Mise à jour demandée : {0}"
+}

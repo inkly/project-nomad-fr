@@ -1,0 +1,6 @@
+{
+  "Extract cancelled by user (exit {0})": "Extraction annulée par l'utilisateur (code {0})",
+  "Extract cancelled: {0}": "Extraction annulée : {0}",
+  "Extract job already exists for these params": "Une tâche d'extraction existe déjà pour ces paramètres",
+  "Dispatched pmtiles extract job": "Tâche d'extraction pmtiles lancée"
+}

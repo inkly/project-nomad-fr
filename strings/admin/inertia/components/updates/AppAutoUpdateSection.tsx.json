@@ -1,0 +1,11 @@
+{
+  "App automatic updates enabled.": "Mises à jour automatiques des applications activées.",
+  "App automatic updates disabled.": "Mises à jour automatiques des applications désactivées.",
+  "Failed to update app auto-update setting.": "Impossible de modifier le réglage de mise à jour automatique des applications.",
+  "Automatic App Updates": "Mises à jour automatiques des applications",
+  "Enable Automatic App Updates": "Activer les mises à jour automatiques des applications",
+  "Update window:": "Fenêtre de mise à jour :",
+  "); cool-off": ") ; délai d'attente",
+  "Last run:": "Dernière exécution :",
+  "No apps are opted in yet. Enable auto-update on individual apps from the Supply Depot.": "Aucune application n'est encore inscrite. Activez la mise à jour automatique application par application depuis le Dépôt de ravitaillement."
+}

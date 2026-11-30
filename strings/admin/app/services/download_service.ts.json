@@ -1,0 +1,13 @@
+{
+  "Cannot retry: model name not found in job data": "Nouvelle tentative impossible : nom du modèle absent des données de la tâche",
+  "Retrying download for model {0}": "Nouvelle tentative de téléchargement du modèle {0}",
+  "Cannot retry: missing URL or filepath in job data": "Nouvelle tentative impossible : URL ou chemin de fichier absent des données de la tâche",
+  "Retrying download for {0}": "Nouvelle tentative de téléchargement de {0}",
+  "Failed job not found. It may have already been dismissed.": "Tâche en échec introuvable. Elle a peut-être déjà été ignorée.",
+  "Job not found (may have already completed)": "Tâche introuvable (peut-être déjà terminée)",
+  "Drug data download cancelled": "Téléchargement des données sur les médicaments annulé",
+  "Could not cancel drug data download: {0}": "Impossible d'annuler le téléchargement des données sur les médicaments : {0}",
+  "Extract cancelled and partial file deleted": "Extraction annulée et fichier partiel supprimé",
+  "Download cancelled and partial file deleted": "Téléchargement annulé et fichier partiel supprimé",
+  "Model download cancelled": "Téléchargement du modèle annulé"
+}

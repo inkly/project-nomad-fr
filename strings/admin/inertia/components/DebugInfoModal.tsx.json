@@ -1,0 +1,10 @@
+{
+  "Failed to load debug info. Please try again.": "Impossible de charger les informations de débogage. Veuillez réessayer.",
+  "Debug Info": "Informations de débogage",
+  "Close": "Fermer",
+  "This is non-sensitive system info you can share when reporting issues. No passwords, IPs, or API keys are included.": "Ces informations système non sensibles peuvent être partagées lorsque vous signalez un problème. Aucun mot de passe, adresse IP ni clé d'API n'y figure.",
+  "Loading...": "Chargement...",
+  "Copied!": "Copié !",
+  "Copy to Clipboard": "Copier dans le presse-papiers",
+  "Open a GitHub Issue": "Ouvrir un ticket GitHub"
+}

@@ -1,0 +1,10 @@
+{
+  "Ollama service is not installed. Install AI Assistant to enable file embeddings.": "Le service Ollama n'est pas installé. Installez l'Assistant IA pour activer la vectorisation des fichiers.",
+  "Qdrant service is not installed. Install AI Assistant to enable file embeddings.": "Le service Qdrant n'est pas installé. Installez l'Assistant IA pour activer la vectorisation des fichiers.",
+  "Batch embedded {0} chunks, next batch queued": "Lot de {0} segments vectorisé, lot suivant en file",
+  "Successfully embedded {0} chunks": "{0} segments vectorisés",
+  "Embedding input exceeds the model context length": "L'entrée à vectoriser dépasse la longueur de contexte du modèle",
+  "Unknown error": "Erreur inconnue",
+  "Embedding job already exists for: {0}": "Une tâche de vectorisation existe déjà pour : {0}",
+  "File queued for embedding: {0}": "Fichier mis en file pour vectorisation : {0}"
+}

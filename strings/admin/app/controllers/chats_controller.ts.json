@@ -1,0 +1,10 @@
+{
+  "AI Assistant service not installed": "Le service Assistant IA n'est pas installé",
+  "Session not found": "Session introuvable",
+  "Failed to create session": "Impossible de créer la session",
+  "Failed to get suggestions": "Impossible d'obtenir des suggestions",
+  "Failed to update session": "Impossible de mettre à jour la session",
+  "Failed to delete session": "Impossible de supprimer la session",
+  "Failed to add message": "Impossible d'ajouter le message",
+  "Failed to delete all sessions": "Impossible de supprimer toutes les sessions"
+}

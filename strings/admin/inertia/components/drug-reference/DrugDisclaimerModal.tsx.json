@@ -1,0 +1,20 @@
+{
+  "Before you use the Drug Reference": "Avant d'utiliser la Référence médicaments",
+  "This tool shows general health information from official": "Cet outil affiche des informations de santé générales issues des",
+  "FDA drug labels": "notices de médicaments officielles de la FDA",
+  "and matches symptoms to over-the-counter options. It is provided for": "et associe des symptômes à des options sans ordonnance. Il est fourni à titre",
+  "information only": "purement informatif",
+  "It is": "Ce n'est",
+  "not medical advice": "pas un avis médical",
+  "and not a substitute for a doctor, pharmacist, or nurse.": "et cela ne remplace ni un médecin, ni un pharmacien, ni un infirmier.",
+  "not a drug-interaction checker": "pas un vérificateur d'interactions médicamenteuses",
+  ". Always read each product&rsquo;s full label and check with a professional before combining medicines.": ". Lisez toujours la notice complète de chaque produit et demandez l'avis d'un professionnel avant d'associer des médicaments.",
+  "Situation matches come from label text, not clinical recommendations — they can be incomplete or include products you wouldn&rsquo;t expect.": "Les correspondances par situation proviennent du texte des notices, pas de recommandations cliniques — elles peuvent être incomplètes ou inclure des produits inattendus.",
+  "Always follow the directions on the": "Suivez toujours les instructions du",
+  "actual product you have": "produit que vous avez réellement en main",
+  "; dosages and warnings differ between products.": "; les posologies et les mises en garde varient d'un produit à l'autre.",
+  "In an emergency, or if symptoms are severe, worsening, or you&rsquo;re unsure,": "En cas d'urgence, ou si les symptômes sont graves, s'aggravent, ou en cas de doute,",
+  "contact a medical professional or call emergency services": "contactez un professionnel de santé ou appelez les secours (15 ou 112)",
+  "Data is from openFDA (U.S. FDA, public domain). NOMAD is not affiliated with or endorsed by the FDA.": "Les données proviennent d'openFDA (FDA américaine, domaine public). NOMAD n'est ni affilié à la FDA ni approuvé par elle.",
+  "I understand — continue": "J'ai compris — continuer"
+}

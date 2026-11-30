@@ -1,0 +1,20 @@
+{
+  "Drug Reference": "Référence médicaments",
+  "No drug data yet": "Pas encore de données sur les médicaments",
+  "Download the offline FDA drug labels from Drug Reference to see matches for this situation.": "Téléchargez les notices FDA hors ligne depuis la Référence médicaments pour voir les correspondances avec cette situation.",
+  "Go to Drug Reference": "Aller à la Référence médicaments",
+  "No over-the-counter drugs match &ldquo;": "Aucun médicament sans ordonnance ne correspond à &ldquo;",
+  "&rdquo; in the current label data. Try searching by drug name in": "&rdquo; dans les données de notices actuelles. Essayez une recherche par nom de médicament dans",
+  "Over-the-counter options": "Options sans ordonnance",
+  "Natural remedies": "Remèdes naturels",
+  "Sources: NCCIH &ldquo;Herbs at a Glance&rdquo; (NIH) and US-government health guidance (CDC, MedlinePlus/NLM, FDA). Public domain (US government works).": "Sources : NCCIH &ldquo;Herbs at a Glance&rdquo; (NIH) et recommandations de santé du gouvernement américain (CDC, MedlinePlus/NLM, FDA). Domaine public (œuvres du gouvernement américain).",
+  "Source:": "Source :",
+  "U.S. Food &amp; Drug Administration drug labeling, via": "notices de médicaments de la Food &amp; Drug Administration américaine, via",
+  "— public domain (CC0 1.0). NOMAD is not affiliated with or endorsed by the FDA.": "— domaine public (CC0 1.0). NOMAD n'est ni affilié à la FDA ni approuvé par elle.",
+  "Matches are FDA label-indication text, not medical recommendations. Do not rely on this data to make decisions regarding medical care.": "Les correspondances reposent sur le texte des indications des notices FDA, pas sur des recommandations médicales. Ne vous fiez pas à ces données pour prendre des décisions de soins.",
+  "Herb": "Plante",
+  "How:": "Mode d'emploi :",
+  "Evidence:": "Preuves :",
+  "Cautions:": "Précautions :",
+  "result": "résultat"
+}

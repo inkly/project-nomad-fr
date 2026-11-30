@@ -1,0 +1,12 @@
+{
+  "Confirm large AI indexing operation": "Confirmer une indexation IA volumineuse",
+  "Cancel": "Annuler",
+  "Indexing this batch for the AI Assistant will use approximately": "L'indexation de ce lot pour l'assistant IA utilisera environ",
+  "of disk space for embeddings, on top of the raw downloads.": "d'espace disque pour les vecteurs, en plus des téléchargements bruts.",
+  "That's more than 10% of your remaining free disk space (": "C'est plus de 10 % de votre espace disque libre restant (",
+  "free). Embedding can take several hours and is hard to interrupt cleanly once started.": "libres). La vectorisation peut prendre plusieurs heures et s'interrompt difficilement une fois lancée.",
+  "If you'd rather review per-item before indexing, cancel here and switch your Auto-index setting to": "Si vous préférez valider chaque élément avant l'indexation, annulez ici et passez le réglage Indexation automatique sur",
+  "Manual": "Manuel",
+  "from the Knowledge Base panel.": "depuis le panneau Base de connaissances.",
+  "Proceed anyway": "Continuer quand même"
+}

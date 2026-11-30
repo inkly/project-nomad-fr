@@ -1,0 +1,12 @@
+{
+  "AI service is not initialized.": "Le service d'IA n'est pas initialisé.",
+  "Model is already installed.": "Le modèle est déjà installé.",
+  "Model \"{0}\" is not available in your AI host. Please load it manually (model pulling is only supported for Ollama backends).": "Le modèle \"{0}\" n'est pas disponible sur votre hôte d'IA. Chargez-le manuellement (le téléchargement de modèles n'est pris en charge que pour les backends Ollama).",
+  "Model downloaded successfully.": "Modèle téléchargé.",
+  "This model requires a newer version of Ollama. Please update AI Assistant from the Apps page.": "Ce modèle nécessite une version plus récente d'Ollama. Mettez à jour l'Assistant IA depuis la page Applications.",
+  "Ollama could not find this model: {0}": "Ollama n'a pas trouvé ce modèle : {0}",
+  "Failed to download model: {0}": "Échec du téléchargement du modèle : {0}",
+  "Model download has been queued successfully. It will start shortly after Ollama and Open WebUI are ready (if not already).": "Téléchargement du modèle mis en file. Il démarrera dès qu'Ollama et Open WebUI seront prêts (si ce n'est pas déjà le cas).",
+  "Failed to queue model download. Please try again.": "Impossible de mettre en file le téléchargement du modèle. Veuillez réessayer.",
+  "Failed to delete model. This may not be an Ollama backend.": "Impossible de supprimer le modèle. Ce n'est peut-être pas un backend Ollama."
+}

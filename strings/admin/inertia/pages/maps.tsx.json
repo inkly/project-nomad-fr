@@ -1,0 +1,12 @@
+{
+  "The base map assets have not been installed. Please download them first to enable map functionality.": "Les ressources de la carte de base ne sont pas installées. Téléchargez-les d'abord pour activer les cartes.",
+  "The world base map has not been downloaded yet, so the map may appear blank outside downloaded regions. Connect this NOMAD to the internet and download it (~15 MB) from Map Settings.": "La carte de base mondiale n'est pas encore téléchargée : la carte peut donc apparaître vide hors des régions téléchargées. Connectez ce NOMAD à Internet et téléchargez-la (~15 Mo) depuis les réglages des cartes.",
+  "No map regions have been downloaded yet. Please download some regions to enable map functionality.": "Aucune région cartographique n'est encore téléchargée. Téléchargez des régions pour activer les cartes.",
+  "Maps": "Cartes",
+  "Back to Home": "Retour à l'accueil",
+  "Fly to coordinates": "Aller aux coordonnées",
+  "Add marker at coordinates": "Ajouter un repère aux coordonnées",
+  "Hide coordinates": "Masquer les coordonnées",
+  "Show coordinates": "Afficher les coordonnées",
+  "Manage Map Regions": "Gérer les régions cartographiques"
+}

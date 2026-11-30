@@ -1,0 +1,6 @@
+{
+  "Upload failed": "Échec du téléversement",
+  "A ZIM file with that name already exists": "Un fichier ZIM portant ce nom existe déjà",
+  "Only one Wikipedia file can be uploaded at a time": "Un seul fichier Wikipédia peut être téléversé à la fois",
+  "ZIM files only. Large files (up to 20 GB) are supported. For best results, upload from the same machine or over a stable LAN connection. Larger files should be copied directly to the storage volume": "Fichiers ZIM uniquement. Les gros fichiers (jusqu'à 20 Go) sont acceptés. Pour de meilleurs résultats, téléversez depuis la même machine ou via une connexion locale stable. Les fichiers plus volumineux doivent être copiés directement sur le volume de stockage"
+}

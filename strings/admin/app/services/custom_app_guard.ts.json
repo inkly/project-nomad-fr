@@ -1,0 +1,12 @@
+{
+  "Volume host path \"{0}\" must be an absolute path.": "Le chemin de volume sur l'hôte \"{0}\" doit être un chemin absolu.",
+  "Volume container path \"{0}\" must be an absolute path.": "Le chemin de volume dans le conteneur \"{0}\" doit être un chemin absolu.",
+  "Volume paths must not contain a colon (\":\"): \"{0}\" → \"{1}\".": "Les chemins de volume ne doivent pas contenir de deux-points (\":\") : \"{0}\" → \"{1}\".",
+  "Mounting the Docker socket (\"{0}\") is not allowed — it grants full host control.": "Monter le socket Docker (\"{0}\") est interdit — cela donne le contrôle total de l'hôte.",
+  "Mounting system directory \"{0}\" is not allowed.": "Monter le dossier système \"{0}\" est interdit.",
+  "Mounting \"{0}\" would expose project-nomad's own files and is not allowed.": "Monter \"{0}\" exposerait les fichiers de project-nomad lui-même : c'est interdit.",
+  "Volume \"{0}\" is outside the managed storage root ({1}). Make sure you trust this image with access to that path.": "Le volume \"{0}\" est hors de la racine de stockage gérée ({1}). Assurez-vous de faire confiance à cette image pour l'accès à ce chemin.",
+  "\"{0}\" is not a valid image reference.": "\"{0}\" n'est pas une référence d'image valide.",
+  "Image is from \"{0}\", which is outside project-nomad's trusted registries. Only install images you trust.": "L'image provient de \"{0}\", hors des registres de confiance de project-nomad. N'installez que des images de confiance.",
+  "Image \"{0}\" uses a moving tag ({1}). Pin a specific version for reproducible installs.": "L'image \"{0}\" utilise un tag mouvant ({1}). Épinglez une version précise pour des installations reproductibles."
+}

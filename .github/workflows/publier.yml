@@ -1,0 +1,126 @@
+name: Publier la version française
+
+# Récupère une version du projet d'origine, applique la couche française, puis publie :
+#   - la branche `dist` (arbre traduit : scripts d'installation et catalogues servis en brut)
+#   - les images ghcr.io/<compte>/project-nomad-fr et ...-fr-sidecar-updater
+#   - une release GitHub du même numéro (c'est elle que la mise à jour intégrée consulte)
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Version d'origine à publier (ex. v1.35.2). Vide = dernière version stable."
+        required: false
+        type: string
+  schedule:
+    - cron: '17 4 * * *'
+  push:
+    branches: [main]
+    paths: ['strings/**', 'overlay/**', 'overlay.lock.json', 'replace.json', 'apply.mjs']
+
+permissions:
+  contents: write
+  packages: write
+
+concurrency: publier
+
+env:
+  UPSTREAM: https://github.com/Crosstalk-Solutions/project-nomad.git
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Choisir la version d'origine
+        id: v
+        env:
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          TAG="$INPUT_TAG"
+          if [ -z "$TAG" ]; then
+            # Dernière version stable : les préversions (v1.2.3-rc.1) contiennent un tiret.
+            TAG=$(git ls-remote --tags --refs "$UPSTREAM" 'v*' | sed 's|.*refs/tags/||' | grep -v -- '-' | sort -V | tail -1)
+          fi
+          case "$TAG" in v[0-9]*) ;; *) echo "Version invalide : $TAG"; exit 1 ;; esac
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "version=${TAG#v}" >> "$GITHUB_OUTPUT"
+          echo "owner=$(echo "$GITHUB_REPOSITORY_OWNER" | tr '[:upper:]' '[:lower:]')" >> "$GITHUB_OUTPUT"
+          # La tâche planifiée ne republie pas une version déjà sortie.
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Récupérer les sources d'origine
+        if: steps.v.outputs.skip != 'true'
+        run: git clone --depth 1 --branch "${{ steps.v.outputs.tag }}" "$UPSTREAM" upstream
+
+      - uses: actions/setup-node@v6
+        if: steps.v.outputs.skip != 'true'
+        with:
+          node-version: 22
+
+      - name: Appliquer la couche française
+        if: steps.v.outputs.skip != 'true'
+        run: |
+          npm ci
+          node apply.mjs --selftest
+          # Les écarts avec l'amont (textes modifiés, fichiers retraduits à revoir) sont signalés sans bloquer :
+          # un texte non couvert reste simplement en anglais.
+          node apply.mjs --todo > rapport.txt 2>&1 || true
+          { echo '### Écarts avec la version d’origine'; echo '```'; grep -vc '^À TRADUIRE' rapport.txt | sed 's/^/lignes de rapport : /'; grep -v '^À TRADUIRE' rapport.txt | tail -40; echo "textes pas encore traduits : $(grep -c '^À TRADUIRE' rapport.txt)"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          node apply.mjs
+
+      - name: Publier la branche dist
+        if: steps.v.outputs.skip != 'true'
+        run: |
+          cd upstream
+          # Sans .github : le jeton de la tâche ne peut pas pousser de fichiers de workflow, et dist n'en a pas besoin.
+          rm -rf .git .github .fr-applied
+          git init -q -b dist
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Project NOMAD FR ${{ steps.v.outputs.tag }} (couche ${GITHUB_SHA::7})"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" dist
+
+      - uses: docker/login-action@v4
+        if: steps.v.outputs.skip != 'true'
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+
+      - name: Image principale
+        if: steps.v.outputs.skip != 'true'
+        uses: docker/build-push-action@v7
+        with:
+          context: upstream
+          push: true
+          tags: |
+            ghcr.io/${{ steps.v.outputs.owner }}/project-nomad-fr:${{ steps.v.outputs.version }}
+            ghcr.io/${{ steps.v.outputs.owner }}/project-nomad-fr:${{ steps.v.outputs.tag }}
+            ghcr.io/${{ steps.v.outputs.owner }}/project-nomad-fr:latest
+          build-args: |
+            VERSION=${{ steps.v.outputs.version }}
+            VCS_REF=${{ github.sha }}
+
+      - name: Image du module de mise à jour
+        if: steps.v.outputs.skip != 'true'
+        uses: docker/build-push-action@v7
+        with:
+          context: upstream/install/sidecar-updater
+          push: true
+          tags: |
+            ghcr.io/${{ steps.v.outputs.owner }}/project-nomad-fr-sidecar-updater:${{ steps.v.outputs.version }}
+            ghcr.io/${{ steps.v.outputs.owner }}/project-nomad-fr-sidecar-updater:latest
+
+      - name: Release GitHub
+        if: steps.v.outputs.skip != 'true'
+        run: |
+          TAG="${{ steps.v.outputs.tag }}"
+          if ! gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target dist --title "$TAG" \
+              --notes "Version française de Project NOMAD $TAG. Notes de version d'origine (en anglais) : https://github.com/Crosstalk-Solutions/project-nomad/releases/tag/$TAG"
+          fi

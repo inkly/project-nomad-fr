@@ -1,0 +1,7 @@
+{
+  "image is {0}, not the ROCm build": "l'image est {0}, pas la version ROCm",
+  "/dev/kfd is not passed through": "/dev/kfd n'est pas transmis au conteneur",
+  "/dev/dri is not passed through": "/dev/dri n'est pas transmis au conteneur",
+  "HSA_OVERRIDE_GFX_VERSION is {0}, expected {1}": "HSA_OVERRIDE_GFX_VERSION vaut {0}, attendu {1}",
+  "OLLAMA_IGPU_ENABLE=1 is not set": "OLLAMA_IGPU_ENABLE=1 n'est pas défini"
+}
