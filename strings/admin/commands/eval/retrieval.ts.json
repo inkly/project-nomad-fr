@@ -34,5 +34,15 @@
   "{0} made ndcg@{1} worse by {2}.": "{0} a dégradé ndcg@{1} de {2}.",
   "{0} improved ndcg@{1} by {2}.": "{0} a amélioré ndcg@{1} de {2}.",
   "Score RAG retrieval against the golden set (deterministic, no chat model)": "Note la recherche RAG sur le jeu de référence (déterministe, sans modèle de discussion)",
-  "# Retrieval eval": "# Évaluation de la recherche"
+  "# Retrieval eval": "# Évaluation de la recherche",
+  "@call:row dense only": "dense seul",
+  "@call:row + rerank": "+ reclassement",
+  "@call:row + diversity": "+ diversité",
+  "@call:row hit rate": "réussite",
+  "@call:row relevant chunks": "segments pertinents",
+  "@call:row irrelevant chunks": "segments non pertinents",
+  "@call:verdict Reranking": "Le reclassement",
+  "@call:verdict Source diversity": "La diversité des sources",
+  "(top final={0} semantic={1})": "(meilleur : final={0} sémantique={1})",
+  "(dirty tree)": "(arbre modifié)"
 }

@@ -3,5 +3,12 @@
   "corpus fingerprint changed ({0} -> {1}).": "l'empreinte du corpus a changé ({0} -> {1}).",
   "The corpus, chunk size, or embedding model differs, so these runs are not measuring the same thing. Re-baseline instead.": "Le corpus, la taille des segments ou le modèle de vectorisation diffèrent : ces exécutions ne mesurent donc pas la même chose. Établissez plutôt une nouvelle référence.",
   "# Eval comparison": "# Comparaison d'évaluations",
-  "## Not comparable": "## Non comparable"
+  "## Not comparable": "## Non comparable",
+  "unknown reason": "raison inconnue",
+  "@var:verdict within tolerance": "dans la tolérance",
+  "@var:verdict new": "nouveau",
+  "@var:verdict removed": "supprimé",
+  "@var:verdict improved": "en progrès",
+  "@var:verdict **REGRESSED**": "**EN RÉGRESSION**",
+  "| metric | baseline | current | delta | verdict |": "| mesure | référence | actuel | écart | verdict |"
 }

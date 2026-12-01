@@ -25,7 +25,7 @@ puis publie l'image et la branche `dist`. Il n'y a donc jamais de fusion à fair
 
 Les journaux techniques, les messages d'erreur internes et les outils de développement en ligne de commande sont traduits aussi
 (`strings/`, `scripts.json`). Restent en anglais, volontairement, la quinzaine de messages d'erreur que le code compare entre eux
-(« not found », « timed out », « job already exists »…) et quelques libellés de tableaux des outils d'évaluation.
+(« not found », « timed out », « job already exists »…).
 
 ## Installer
 
