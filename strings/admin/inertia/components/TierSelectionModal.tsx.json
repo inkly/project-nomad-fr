@@ -1,9 +1,9 @@
 {
   "Select a tier based on your storage capacity and needs. Higher tiers include all content from lower tiers.": "Choisissez un niveau selon votre capacité de stockage et vos besoins. Les niveaux supérieurs incluent tout le contenu des niveaux inférieurs.",
   "(includes": "(inclut",
-  "additional": "supplémentaires",
+  "additional": "autre(s)",
   "(plus everything in": "(plus tout le contenu de",
-  "included": "inclus",
+  "included": "incluse(s)",
   "of additional storage if these are indexed for the AI Assistant": "d'espace de stockage supplémentaire si ces contenus sont indexés pour l'assistant IA",
   "(estimate excludes some files we have no prior data for)": "(l'estimation exclut certains fichiers pour lesquels nous n'avons pas de données)",
   "Your": "Votre réglage",
@@ -14,5 +14,7 @@
   "You can change your selection at any time. Click Submit to confirm your choice.": "Vous pouvez modifier votre sélection à tout moment. Cliquez sur Valider pour confirmer votre choix.",
   "Submit": "Valider",
   "@jsx Always": "Toujours",
-  "@jsx Manual": "Manuel"
+  "@jsx Manual": "Manuel",
+  "@jsxexpr resource": "ressource",
+  "@jsxexpr resources": "ressources"
 }

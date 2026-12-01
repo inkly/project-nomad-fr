@@ -8,5 +8,6 @@
   "Downloading": "Téléchargement",
   "Failed": "Échec",
   "Remove Wikipedia": "Supprimer Wikipédia",
-  "Download Selected": "Télécharger la sélection"
+  "Download Selected": "Télécharger la sélection",
+  "@jsxexpr No download": "Aucun téléchargement"
 }

@@ -1,5 +1,7 @@
 {
   "tiers available": "niveaux disponibles",
   "- Click to choose": "- Cliquez pour choisir",
-  "Size:": "Taille :"
+  "Size:": "Taille :",
+  "@jsxexpr (indexing)": "(indexation)",
+  "@jsxexpr (downloading)": "(téléchargement)"
 }

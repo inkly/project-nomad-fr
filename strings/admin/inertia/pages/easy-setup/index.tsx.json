@@ -102,5 +102,13 @@
   "selected": "sélectionné(s)",
   "Could not persist ingest policy from wizard:": "Impossible d'enregistrer la politique d'indexation choisie dans l'assistant :",
   "Error during setup:": "Erreur pendant la configuration :",
-  "Failed to mark Easy Setup as visited:": "Impossible de marquer l'Installation facile comme visitée :"
+  "Failed to mark Easy Setup as visited:": "Impossible de marquer l'Installation facile comme visitée :",
+  "@prop:1 Apps": "Applications",
+  "@prop:2 Maps": "Cartes",
+  "@prop:3 Content": "Contenu",
+  "@prop:6 Review": "Vérification",
+  "@return capability": "fonction",
+  "@return capabilities": "fonctions",
+  "@jsxexpr No download": "Aucun téléchargement",
+  "@prop:5 AI": "IA"
 }
