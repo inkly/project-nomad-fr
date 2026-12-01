@@ -1,7 +1,7 @@
 {
   "Before you use the Drug Reference": "Avant d'utiliser la Référence médicaments",
   "This tool shows general health information from official": "Cet outil affiche des informations de santé générales issues des",
-  "FDA drug labels": "notices de médicaments officielles de la FDA",
+  "FDA drug labels": "notices officielles des médicaments (ANSM)",
   "and matches symptoms to over-the-counter options. It is provided for": "et associe des symptômes à des options sans ordonnance. Il est fourni à titre",
   "information only": "purement informatif",
   "It is": "Ce n'est",
@@ -15,6 +15,6 @@
   "; dosages and warnings differ between products.": "; les posologies et les mises en garde varient d'un produit à l'autre.",
   "In an emergency, or if symptoms are severe, worsening, or you&rsquo;re unsure,": "En cas d'urgence, ou si les symptômes sont graves, s'aggravent, ou en cas de doute,",
   "contact a medical professional or call emergency services": "contactez un professionnel de santé ou appelez les secours (15 ou 112)",
-  "Data is from openFDA (U.S. FDA, public domain). NOMAD is not affiliated with or endorsed by the FDA.": "Les données proviennent d'openFDA (FDA américaine, domaine public). NOMAD n'est ni affilié à la FDA ni approuvé par elle.",
+  "Data is from openFDA (U.S. FDA, public domain). NOMAD is not affiliated with or endorsed by the FDA.": "Les données proviennent des notices patient publiées en données ouvertes par l'ANSM (data.gouv.fr). NOMAD n'est ni affilié à l'ANSM ni approuvé par elle.",
   "I understand — continue": "J'ai compris — continuer"
 }

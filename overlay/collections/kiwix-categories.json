@@ -11,7 +11,7 @@
         {
           "name": "Essentiel",
           "slug": "medicine-essential",
-          "description": "Les bases : l'encyclopédie médicale de Wikipédia, sans images. Commencez ici.",
+          "description": "Les bases : l'encyclopédie médicale de Wikipédia, sans images, et les notices officielles des médicaments. Commencez ici.",
           "recommended": true,
           "resources": [
             {
@@ -21,6 +21,15 @@
               "description": "Les articles de médecine de Wikipédia en français",
               "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_fr_medicine_nopic_2026-10.zim",
               "size_mb": 306
+            },
+            {
+              "id": "openfda-drug-labels",
+              "type": "dataset",
+              "version": "2026-11",
+              "title": "Référence médicaments",
+              "description": "Notices officielles françaises (ANSM) hors ligne : recherche par nom ou par symptôme",
+              "url": "https://github.com/inkly/project-nomad-fr-medicaments/releases/latest/download/download.json",
+              "size_mb": 40
             }
           ]
         },

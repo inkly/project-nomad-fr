@@ -15,11 +15,13 @@ puis publie l'image et la branche `dist`. Il n'y a donc jamais de fusion à fair
 - les contenus proposés par défaut : Wikipédia en français et catalogue Kiwix francophone (`overlay/collections/`) ;
 - les cartes proposées : régions de France métropolitaine et neuf pays voisins, hébergées dans
   [project-nomad-fr-cartes](https://github.com/inkly/project-nomad-fr-cartes) (`overlay/collections/maps.json`) ;
+- la référence médicaments : notices officielles françaises (ANSM) à la place des notices américaines, reconditionnées dans
+  [project-nomad-fr-medicaments](https://github.com/inkly/project-nomad-fr-medicaments) (`replace.json`, termes de recherche
+  par situation dans `strings/admin/app/data/conditions.ts.json`) ;
 - les réglages par défaut : bibliothèque Kiwix filtrée sur le français, dates au format français,
   assistant IA qui répond en français, mises à jour tirées de ce dépôt (`replace.json`).
 
-Restent en anglais : les notes de version, les messages des scripts d'installation,
-les notices de la référence médicaments (FDA, américaines) et les journaux techniques.
+Restent en anglais : les notes de version, les messages des scripts d'installation et les journaux techniques.
 
 ## Installer
 

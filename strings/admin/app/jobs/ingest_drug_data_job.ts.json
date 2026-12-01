@@ -1,4 +1,7 @@
 {
   "Drug label ingest already running": "Indexation des notices de médicaments déjà en cours",
-  "Drug label ingest dispatched": "Indexation des notices de médicaments lancée"
+  "Drug label ingest dispatched": "Indexation des notices de médicaments lancée",
+  "Run Download FDA data first.": "Lancez d'abord « Télécharger les notices ».",
+  "Nothing downloaded — run Download FDA data first.": "Rien n'a été téléchargé — lancez d'abord « Télécharger les notices ».",
+  "or truncated — re-download FDA data, then ingest again.": "ou tronquée — retéléchargez les notices, puis relancez l'indexation."
 }

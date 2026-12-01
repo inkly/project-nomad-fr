@@ -1,4 +1,5 @@
 {
   "Drug data download already running": "Téléchargement des données sur les médicaments déjà en cours",
-  "Drug data download dispatched": "Téléchargement des données sur les médicaments lancé"
+  "Drug data download dispatched": "Téléchargement des données sur les médicaments lancé",
+  "No internet — connect to download FDA drug data. ({0})": "Pas de connexion — connectez-vous à Internet pour télécharger les notices de médicaments. ({0})"
 }

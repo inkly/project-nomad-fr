@@ -131,7 +131,7 @@ Quand aucun médecin n'est joignable, disposer d'une information médicale fiabl
 
 **Ce que vous pouvez consulter :**
 - Les articles de médecine de Wikipédia
-- La référence médicaments (notices de la FDA américaine, en anglais)
+- La référence médicaments (notices officielles françaises de l'ANSM)
 - Des guides de premiers secours
 - Des références d'anatomie et de physiologie
 - Des informations sur les maladies et les symptômes

@@ -121,5 +121,119 @@
     ],
     "from": "title: cleaned,",
     "to": "title: ({\"home\": \"Accueil\", \"getting-started\": \"Prise en main\", \"use-cases\": \"Cas d'usage\", \"supply-depot-apps\": \"Applications du Dépôt\", \"drug-reference\": \"Référence médicaments\", \"community-add-ons\": \"Extensions de la communauté\", \"updates\": \"Mises à jour\", \"faq\": \"FAQ\", \"about\": \"À propos\", \"release-notes\": \"Notes de version (en anglais)\", \"api-reference\": \"Référence de l'API\"} as Record<string, string>)[item.name.replace(/\\.md$/, '')] ?? cleaned,"
+  },
+  {
+    "files": [
+      "admin/app/jobs/download_drug_data_job.ts",
+      "admin/app/services/drug_reference_service.ts",
+      "admin/app/services/download_service.ts"
+    ],
+    "from": "https://api.fda.gov/download.json",
+    "to": "https://github.com/inkly/project-nomad-fr-medicaments/releases/latest/download/download.json"
+  },
+  {
+    "files": [
+      "admin/app/jobs/download_drug_data_job.ts"
+    ],
+    "from": "manifest from api.fda.gov/download.json",
+    "to": "manifest (notices ANSM)"
+  },
+  {
+    "files": [
+      "admin/util/drug_labels.ts"
+    ],
+    "from": "combined.toLowerCase().replace(/[^a-z0-9]+/g, ' ')",
+    "to": "combined.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ')"
+  },
+  {
+    "files": [
+      "admin/inertia/components/drug-reference/DrugResultRow.tsx"
+    ],
+    "from": ".replace(/\\b([a-z])/g, (m) => m.toUpperCase())",
+    "to": ".replace(/(^|[^\\p{L}\\p{N}])\\p{Ll}/gu, (m) => m.toUpperCase())"
+  },
+  {
+    "files": [
+      "admin/inertia/pages/drug-reference/index.tsx"
+    ],
+    "from": "  'TOPICAL',",
+    "to": "  'CUTAN',"
+  },
+  {
+    "files": [
+      "admin/inertia/pages/drug-reference/index.tsx"
+    ],
+    "from": "  TOPICAL: ",
+    "to": "  CUTAN: "
+  },
+  {
+    "files": [
+      "admin/inertia/pages/drug-reference/index.tsx"
+    ],
+    "from": "  'OPHTHALMIC',",
+    "to": "  'OPHTALM',"
+  },
+  {
+    "files": [
+      "admin/inertia/pages/drug-reference/index.tsx"
+    ],
+    "from": "  OPHTHALMIC: ",
+    "to": "  OPHTALM: "
+  },
+  {
+    "files": [
+      "admin/inertia/pages/drug-reference/index.tsx"
+    ],
+    "from": "  'OTIC',",
+    "to": "  'AURICUL',"
+  },
+  {
+    "files": [
+      "admin/inertia/pages/drug-reference/index.tsx"
+    ],
+    "from": "  OTIC: ",
+    "to": "  AURICUL: "
+  },
+  {
+    "files": [
+      "admin/inertia/pages/drug-reference/index.tsx"
+    ],
+    "from": "  'INHALATION',",
+    "to": "  'INHAL',"
+  },
+  {
+    "files": [
+      "admin/inertia/pages/drug-reference/index.tsx"
+    ],
+    "from": "  INHALATION: ",
+    "to": "  INHAL: "
+  },
+  {
+    "files": [
+      "admin/inertia/pages/drug-reference/index.tsx"
+    ],
+    "from": "  'TRANSDERMAL',",
+    "to": "  'TRANSDERM',"
+  },
+  {
+    "files": [
+      "admin/inertia/pages/drug-reference/index.tsx"
+    ],
+    "from": "  TRANSDERMAL: ",
+    "to": "  TRANSDERM: "
+  },
+  {
+    "files": [
+      "admin/inertia/pages/drug-reference/index.tsx"
+    ],
+    "from": "  'DENTAL',",
+    "to": "  'DENTAIRE',"
+  },
+  {
+    "files": [
+      "admin/inertia/pages/drug-reference/index.tsx"
+    ],
+    "from": "  DENTAL: ",
+    "to": "  DENTAIRE: "
   }
 ]
