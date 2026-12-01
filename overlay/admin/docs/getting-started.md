@@ -178,7 +178,7 @@ Consultez des cartes sans Internet. Téléchargez les régions dont vous avez be
 2. Sélectionnez les régions dont vous avez besoin
 3. Cliquez sur Télécharger
 
-**Astuce :** Téléchargez les cartes des zones où vous allez souvent, plus les régions voisines, au cas où. Les collections proposées couvrent les régions de France métropolitaine, l'outre-mer et les pays voisins ; pour tout autre pays, utilisez « Télécharger par pays ou région » dans le Gestionnaire de cartes.
+**Astuce :** Téléchargez les cartes des zones où vous allez souvent, plus les régions voisines, au cas où. Les collections proposées couvrent les régions de France métropolitaine, l'outre-mer et les pays voisins , grands pays compris (Allemagne, Italie, Royaume-Uni et Espagne sont proposés en plusieurs parties) ; pour tout autre pays, utilisez « Télécharger par pays ou région » dans le Gestionnaire de cartes.
 
 **[Ouvrir les cartes →](/maps)**
 

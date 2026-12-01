@@ -771,6 +771,517 @@
           "size_mb": 2
         }
       ]
+    },
+    {
+      "name": "Allemagne",
+      "slug": "allemagne",
+      "description": "Toute l'Allemagne, en six parties.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "allemagne-nord",
+          "version": "2026-11",
+          "title": "Allemagne — Nord",
+          "description": "Carte détaillée : Schleswig-Holstein, Hambourg, Basse-Saxe, Brême, Mecklembourg-Poméranie-Occidentale.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/allemagne-nord_2026-11.pmtiles",
+          "size_mb": 1039
+        },
+        {
+          "id": "allemagne-est",
+          "version": "2026-11",
+          "title": "Allemagne — Est",
+          "description": "Carte détaillée : Berlin, Brandebourg, Saxe, Saxe-Anhalt, Thuringe.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/allemagne-est_2026-11.pmtiles",
+          "size_mb": 970
+        },
+        {
+          "id": "allemagne-rhenanie-du-nord-westphalie",
+          "version": "2026-11",
+          "title": "Allemagne — Rhénanie-du-Nord-Westphalie",
+          "description": "Carte détaillée : Rhénanie-du-Nord-Westphalie.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/allemagne-rhenanie-du-nord-westphalie_2026-11.pmtiles",
+          "size_mb": 844
+        },
+        {
+          "id": "allemagne-centre",
+          "version": "2026-11",
+          "title": "Allemagne — Centre",
+          "description": "Carte détaillée : Hesse, Rhénanie-Palatinat, Sarre.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/allemagne-centre_2026-11.pmtiles",
+          "size_mb": 725
+        },
+        {
+          "id": "allemagne-bade-wurtemberg",
+          "version": "2026-11",
+          "title": "Allemagne — Bade-Wurtemberg",
+          "description": "Carte détaillée : Bade-Wurtemberg.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/allemagne-bade-wurtemberg_2026-11.pmtiles",
+          "size_mb": 654
+        },
+        {
+          "id": "allemagne-baviere",
+          "version": "2026-11",
+          "title": "Allemagne — Bavière",
+          "description": "Carte détaillée : Bavière.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/allemagne-baviere_2026-11.pmtiles",
+          "size_mb": 934
+        }
+      ]
+    },
+    {
+      "name": "Allemagne — Nord",
+      "slug": "allemagne-nord",
+      "description": "Carte détaillée : Schleswig-Holstein, Hambourg, Basse-Saxe, Brême, Mecklembourg-Poméranie-Occidentale uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "allemagne-nord",
+          "version": "2026-11",
+          "title": "Allemagne — Nord",
+          "description": "Carte détaillée : Schleswig-Holstein, Hambourg, Basse-Saxe, Brême, Mecklembourg-Poméranie-Occidentale.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/allemagne-nord_2026-11.pmtiles",
+          "size_mb": 1039
+        }
+      ]
+    },
+    {
+      "name": "Allemagne — Est",
+      "slug": "allemagne-est",
+      "description": "Carte détaillée : Berlin, Brandebourg, Saxe, Saxe-Anhalt, Thuringe uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "allemagne-est",
+          "version": "2026-11",
+          "title": "Allemagne — Est",
+          "description": "Carte détaillée : Berlin, Brandebourg, Saxe, Saxe-Anhalt, Thuringe.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/allemagne-est_2026-11.pmtiles",
+          "size_mb": 970
+        }
+      ]
+    },
+    {
+      "name": "Allemagne — Rhénanie-du-Nord-Westphalie",
+      "slug": "allemagne-rhenanie-du-nord-westphalie",
+      "description": "Carte détaillée : Rhénanie-du-Nord-Westphalie uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "allemagne-rhenanie-du-nord-westphalie",
+          "version": "2026-11",
+          "title": "Allemagne — Rhénanie-du-Nord-Westphalie",
+          "description": "Carte détaillée : Rhénanie-du-Nord-Westphalie.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/allemagne-rhenanie-du-nord-westphalie_2026-11.pmtiles",
+          "size_mb": 844
+        }
+      ]
+    },
+    {
+      "name": "Allemagne — Centre",
+      "slug": "allemagne-centre",
+      "description": "Carte détaillée : Hesse, Rhénanie-Palatinat, Sarre uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "allemagne-centre",
+          "version": "2026-11",
+          "title": "Allemagne — Centre",
+          "description": "Carte détaillée : Hesse, Rhénanie-Palatinat, Sarre.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/allemagne-centre_2026-11.pmtiles",
+          "size_mb": 725
+        }
+      ]
+    },
+    {
+      "name": "Allemagne — Bade-Wurtemberg",
+      "slug": "allemagne-bade-wurtemberg",
+      "description": "Carte détaillée : Bade-Wurtemberg uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "allemagne-bade-wurtemberg",
+          "version": "2026-11",
+          "title": "Allemagne — Bade-Wurtemberg",
+          "description": "Carte détaillée : Bade-Wurtemberg.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/allemagne-bade-wurtemberg_2026-11.pmtiles",
+          "size_mb": 654
+        }
+      ]
+    },
+    {
+      "name": "Allemagne — Bavière",
+      "slug": "allemagne-baviere",
+      "description": "Carte détaillée : Bavière uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "allemagne-baviere",
+          "version": "2026-11",
+          "title": "Allemagne — Bavière",
+          "description": "Carte détaillée : Bavière.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/allemagne-baviere_2026-11.pmtiles",
+          "size_mb": 934
+        }
+      ]
+    },
+    {
+      "name": "Italie",
+      "slug": "italie",
+      "description": "Toute l'Italie, en quatre parties.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "italie-nord-ouest",
+          "version": "2026-11",
+          "title": "Italie — Nord-Ouest",
+          "description": "Carte détaillée : Vallée d'Aoste, Piémont, Ligurie, Lombardie.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/italie-nord-ouest_2026-11.pmtiles",
+          "size_mb": 662
+        },
+        {
+          "id": "italie-nord-est",
+          "version": "2026-11",
+          "title": "Italie — Nord-Est",
+          "description": "Carte détaillée : Trentin-Haut-Adige, Vénétie, Frioul-Vénétie Julienne, Émilie-Romagne.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/italie-nord-est_2026-11.pmtiles",
+          "size_mb": 705
+        },
+        {
+          "id": "italie-centre",
+          "version": "2026-11",
+          "title": "Italie — Centre",
+          "description": "Carte détaillée : Toscane, Ombrie, Marches, Latium.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/italie-centre_2026-11.pmtiles",
+          "size_mb": 470
+        },
+        {
+          "id": "italie-sud-et-iles",
+          "version": "2026-11",
+          "title": "Italie — Sud et îles",
+          "description": "Carte détaillée : Abruzzes, Molise, Campanie, Pouilles, Basilicate, Calabre, Sicile, Sardaigne.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/italie-sud-et-iles_2026-11.pmtiles",
+          "size_mb": 758
+        }
+      ]
+    },
+    {
+      "name": "Italie — Nord-Ouest",
+      "slug": "italie-nord-ouest",
+      "description": "Carte détaillée : Vallée d'Aoste, Piémont, Ligurie, Lombardie uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "italie-nord-ouest",
+          "version": "2026-11",
+          "title": "Italie — Nord-Ouest",
+          "description": "Carte détaillée : Vallée d'Aoste, Piémont, Ligurie, Lombardie.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/italie-nord-ouest_2026-11.pmtiles",
+          "size_mb": 662
+        }
+      ]
+    },
+    {
+      "name": "Italie — Nord-Est",
+      "slug": "italie-nord-est",
+      "description": "Carte détaillée : Trentin-Haut-Adige, Vénétie, Frioul-Vénétie Julienne, Émilie-Romagne uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "italie-nord-est",
+          "version": "2026-11",
+          "title": "Italie — Nord-Est",
+          "description": "Carte détaillée : Trentin-Haut-Adige, Vénétie, Frioul-Vénétie Julienne, Émilie-Romagne.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/italie-nord-est_2026-11.pmtiles",
+          "size_mb": 705
+        }
+      ]
+    },
+    {
+      "name": "Italie — Centre",
+      "slug": "italie-centre",
+      "description": "Carte détaillée : Toscane, Ombrie, Marches, Latium uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "italie-centre",
+          "version": "2026-11",
+          "title": "Italie — Centre",
+          "description": "Carte détaillée : Toscane, Ombrie, Marches, Latium.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/italie-centre_2026-11.pmtiles",
+          "size_mb": 470
+        }
+      ]
+    },
+    {
+      "name": "Italie — Sud et îles",
+      "slug": "italie-sud-et-iles",
+      "description": "Carte détaillée : Abruzzes, Molise, Campanie, Pouilles, Basilicate, Calabre, Sicile, Sardaigne uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "italie-sud-et-iles",
+          "version": "2026-11",
+          "title": "Italie — Sud et îles",
+          "description": "Carte détaillée : Abruzzes, Molise, Campanie, Pouilles, Basilicate, Calabre, Sicile, Sardaigne.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/italie-sud-et-iles_2026-11.pmtiles",
+          "size_mb": 758
+        }
+      ]
+    },
+    {
+      "name": "Royaume-Uni",
+      "slug": "royaume-uni",
+      "description": "Tout le Royaume-Uni, en cinq parties.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "angleterre-nord",
+          "version": "2026-11",
+          "title": "Angleterre — Nord",
+          "description": "Carte détaillée : Nord-Est, Nord-Ouest, Yorkshire-et-Humber.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/angleterre-nord_2026-11.pmtiles",
+          "size_mb": 484
+        },
+        {
+          "id": "angleterre-centre-et-est",
+          "version": "2026-11",
+          "title": "Angleterre — Centre et Est",
+          "description": "Carte détaillée : Midlands de l'Est et de l'Ouest, Est de l'Angleterre.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/angleterre-centre-et-est_2026-11.pmtiles",
+          "size_mb": 592
+        },
+        {
+          "id": "angleterre-sud",
+          "version": "2026-11",
+          "title": "Angleterre — Sud",
+          "description": "Carte détaillée : Grand Londres, Sud-Est, Sud-Ouest.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/angleterre-sud_2026-11.pmtiles",
+          "size_mb": 691
+        },
+        {
+          "id": "ecosse",
+          "version": "2026-11",
+          "title": "Écosse",
+          "description": "Carte détaillée : Écosse.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/ecosse_2026-11.pmtiles",
+          "size_mb": 455
+        },
+        {
+          "id": "pays-de-galles-et-irlande-du-nord",
+          "version": "2026-11",
+          "title": "Pays de Galles et Irlande du Nord",
+          "description": "Carte détaillée : Pays de Galles, Irlande du Nord.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/pays-de-galles-et-irlande-du-nord_2026-11.pmtiles",
+          "size_mb": 301
+        }
+      ]
+    },
+    {
+      "name": "Angleterre — Nord",
+      "slug": "royaume-uni-angleterre-nord",
+      "description": "Carte détaillée : Nord-Est, Nord-Ouest, Yorkshire-et-Humber uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "angleterre-nord",
+          "version": "2026-11",
+          "title": "Angleterre — Nord",
+          "description": "Carte détaillée : Nord-Est, Nord-Ouest, Yorkshire-et-Humber.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/angleterre-nord_2026-11.pmtiles",
+          "size_mb": 484
+        }
+      ]
+    },
+    {
+      "name": "Angleterre — Centre et Est",
+      "slug": "royaume-uni-angleterre-centre-et-est",
+      "description": "Carte détaillée : Midlands de l'Est et de l'Ouest, Est de l'Angleterre uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "angleterre-centre-et-est",
+          "version": "2026-11",
+          "title": "Angleterre — Centre et Est",
+          "description": "Carte détaillée : Midlands de l'Est et de l'Ouest, Est de l'Angleterre.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/angleterre-centre-et-est_2026-11.pmtiles",
+          "size_mb": 592
+        }
+      ]
+    },
+    {
+      "name": "Angleterre — Sud",
+      "slug": "royaume-uni-angleterre-sud",
+      "description": "Carte détaillée : Grand Londres, Sud-Est, Sud-Ouest uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "angleterre-sud",
+          "version": "2026-11",
+          "title": "Angleterre — Sud",
+          "description": "Carte détaillée : Grand Londres, Sud-Est, Sud-Ouest.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/angleterre-sud_2026-11.pmtiles",
+          "size_mb": 691
+        }
+      ]
+    },
+    {
+      "name": "Écosse",
+      "slug": "royaume-uni-ecosse",
+      "description": "Carte détaillée : Écosse uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "ecosse",
+          "version": "2026-11",
+          "title": "Écosse",
+          "description": "Carte détaillée : Écosse.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/ecosse_2026-11.pmtiles",
+          "size_mb": 455
+        }
+      ]
+    },
+    {
+      "name": "Pays de Galles et Irlande du Nord",
+      "slug": "royaume-uni-pays-de-galles-et-irlande-du-nord",
+      "description": "Carte détaillée : Pays de Galles, Irlande du Nord uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "pays-de-galles-et-irlande-du-nord",
+          "version": "2026-11",
+          "title": "Pays de Galles et Irlande du Nord",
+          "description": "Carte détaillée : Pays de Galles, Irlande du Nord.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/pays-de-galles-et-irlande-du-nord_2026-11.pmtiles",
+          "size_mb": 301
+        }
+      ]
+    },
+    {
+      "name": "Espagne",
+      "slug": "espagne",
+      "description": "Toute l'Espagne, en quatre parties.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "espagne-nord",
+          "version": "2026-11",
+          "title": "Espagne — Nord",
+          "description": "Carte détaillée : Galice, Asturies, Cantabrie, Pays basque, Navarre, La Rioja, Aragon, Castille-et-León.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/espagne-nord_2026-11.pmtiles",
+          "size_mb": 935
+        },
+        {
+          "id": "espagne-est",
+          "version": "2026-11",
+          "title": "Espagne — Est",
+          "description": "Carte détaillée : Catalogne, Communauté valencienne, Baléares, Murcie.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/espagne-est_2026-11.pmtiles",
+          "size_mb": 552
+        },
+        {
+          "id": "espagne-centre-et-sud",
+          "version": "2026-11",
+          "title": "Espagne — Centre et Sud",
+          "description": "Carte détaillée : Madrid, Castille-La Manche, Estrémadure, Andalousie, Ceuta, Melilla.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/espagne-centre-et-sud_2026-11.pmtiles",
+          "size_mb": 621
+        },
+        {
+          "id": "canaries",
+          "version": "2026-11",
+          "title": "Espagne — Canaries",
+          "description": "Carte détaillée : Îles Canaries.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/canaries_2026-11.pmtiles",
+          "size_mb": 58
+        }
+      ]
+    },
+    {
+      "name": "Espagne — Nord",
+      "slug": "espagne-nord",
+      "description": "Carte détaillée : Galice, Asturies, Cantabrie, Pays basque, Navarre, La Rioja, Aragon, Castille-et-León uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "espagne-nord",
+          "version": "2026-11",
+          "title": "Espagne — Nord",
+          "description": "Carte détaillée : Galice, Asturies, Cantabrie, Pays basque, Navarre, La Rioja, Aragon, Castille-et-León.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/espagne-nord_2026-11.pmtiles",
+          "size_mb": 935
+        }
+      ]
+    },
+    {
+      "name": "Espagne — Est",
+      "slug": "espagne-est",
+      "description": "Carte détaillée : Catalogne, Communauté valencienne, Baléares, Murcie uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "espagne-est",
+          "version": "2026-11",
+          "title": "Espagne — Est",
+          "description": "Carte détaillée : Catalogne, Communauté valencienne, Baléares, Murcie.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/espagne-est_2026-11.pmtiles",
+          "size_mb": 552
+        }
+      ]
+    },
+    {
+      "name": "Espagne — Centre et Sud",
+      "slug": "espagne-centre-et-sud",
+      "description": "Carte détaillée : Madrid, Castille-La Manche, Estrémadure, Andalousie, Ceuta, Melilla uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "espagne-centre-et-sud",
+          "version": "2026-11",
+          "title": "Espagne — Centre et Sud",
+          "description": "Carte détaillée : Madrid, Castille-La Manche, Estrémadure, Andalousie, Ceuta, Melilla.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/espagne-centre-et-sud_2026-11.pmtiles",
+          "size_mb": 621
+        }
+      ]
+    },
+    {
+      "name": "Espagne — Canaries",
+      "slug": "espagne-canaries",
+      "description": "Carte détaillée : Îles Canaries uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "canaries",
+          "version": "2026-11",
+          "title": "Espagne — Canaries",
+          "description": "Carte détaillée : Îles Canaries.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/canaries_2026-11.pmtiles",
+          "size_mb": 58
+        }
+      ]
     }
   ]
 }
