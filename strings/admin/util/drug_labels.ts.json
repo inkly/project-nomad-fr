@@ -1,0 +1,10 @@
+{
+  "Unexpected FDA manifest format: root is not an object": "Format inattendu du manifeste des médicaments : la racine n'est pas un objet",
+  "Unexpected FDA manifest format: missing \"results\"": "Format inattendu du manifeste des médicaments : \"results\" manquant",
+  "Unexpected FDA manifest format: missing \"results.drug\"": "Format inattendu du manifeste des médicaments : \"results.drug\" manquant",
+  "Unexpected FDA manifest format: missing \"results.drug.label\"": "Format inattendu du manifeste des médicaments : \"results.drug.label\" manquant",
+  "Unexpected FDA manifest format: missing or invalid \"export_date\"": "Format inattendu du manifeste des médicaments : \"export_date\" manquant ou invalide",
+  "Unexpected FDA manifest format: missing or invalid \"total_records\"": "Format inattendu du manifeste des médicaments : \"total_records\" manquant ou invalide",
+  "Unexpected FDA manifest format: \"partitions\" is missing or empty": "Format inattendu du manifeste des médicaments : \"partitions\" manquant ou vide",
+  "Unexpected FDA manifest format: all partitions were invalid (missing \"file\" field)": "Format inattendu du manifeste des médicaments : toutes les partitions étaient invalides (champ \"file\" manquant)"
+}

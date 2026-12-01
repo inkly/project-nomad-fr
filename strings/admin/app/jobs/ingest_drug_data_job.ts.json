@@ -24,5 +24,12 @@
   "[IngestDrugDataJob] Wrote installed_resources row for {0} (export_date={1})": "[IngestDrugDataJob] Ligne installed_resources écrite pour {0} (export_date={1})",
   "[IngestDrugDataJob] Failed to write installed_resources row for {0}: {1}": "[IngestDrugDataJob] Échec de l'écriture de la ligne installed_resources pour {0} : {1}",
   "[IngestDrugDataJob] Deleted zip: {0}": "[IngestDrugDataJob] Zip supprimé : {0}",
-  "[IngestDrugDataJob] Could not delete zip {0}: {1}": "[IngestDrugDataJob] Impossible de supprimer le zip {0} : {1}"
+  "[IngestDrugDataJob] Could not delete zip {0}: {1}": "[IngestDrugDataJob] Impossible de supprimer le zip {0} : {1}",
+  "the database may be locked or overloaded": "la base de données est peut-être verrouillée ou surchargée",
+  "Part {0}/{1} not downloaded ({2}).": "Partie {0}/{1} non téléchargée ({2}).",
+  "stream-json factory imports did not resolve to functions": "les imports de fabrique de stream-json ne sont pas des fonctions",
+  "Ingest stalled: no records parsed from part {0}/{1}": "Indexation bloquée : aucun enregistrement lu dans la partie {0}/{1}",
+  "within {0}s. The downloaded part is likely corrupt": "en {0}s. La partie téléchargée est probablement corrompue",
+  "Failed to open zip: {0}": "Impossible d'ouvrir le zip : {0}",
+  "Could not open zip entry {0}": "Impossible d'ouvrir l'entrée zip {0}"
 }

@@ -1,0 +1,11 @@
+{
+  "Attach no more than {0} images.": "Joignez au plus {0} images.",
+  "Could not process \"{0}\".": "Impossible de traiter \"{0}\".",
+  "\"{0}\" exceeds the 8 MB per-image limit.": "\"{0}\" dépasse la limite de 8 Mo par image.",
+  "\"{0}\" is not a valid image upload.": "\"{0}\" n'est pas une image valide.",
+  "\"{0}\" is not supported. Use JPEG, PNG, or WebP.": "\"{0}\" n'est pas pris en charge. Utilisez du JPEG, du PNG ou du WebP.",
+  "Animated images are not supported.": "Les images animées ne sont pas prises en charge.",
+  "\"{0}\" remains too large after image processing.": "\"{0}\" reste trop volumineux après le traitement de l'image.",
+  "\"{0}\" could not be decoded as an image.": "\"{0}\" n'a pas pu être décodé comme une image.",
+  "Images require a user message.": "Les images doivent accompagner un message de l'utilisateur."
+}

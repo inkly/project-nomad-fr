@@ -15,5 +15,10 @@
   "[ChatService] Model \"{0}\" broke the title grammar; using the user message": "[ChatService] Le modèle \"{0}\" n'a pas respecté la grammaire du titre ; le message de l'utilisateur est utilisé",
   "[ChatService] Generated title for session {0}: \"{1}\"": "[ChatService] Titre généré pour la session {0} : \"{1}\"",
   "[ChatService] Failed to generate title for session {0}: {1}": "[ChatService] Échec de la génération du titre de la session {0} : {1}",
-  "[ChatService] Failed to delete all sessions: {0}": "[ChatService] Échec de la suppression de toutes les sessions : {0}"
+  "[ChatService] Failed to delete all sessions: {0}": "[ChatService] Échec de la suppression de toutes les sessions : {0}",
+  "Failed to create chat session": "Échec de la création de la session de discussion",
+  "Failed to update chat session": "Échec de la mise à jour de la session de discussion",
+  "Failed to add message": "Échec de l'ajout du message",
+  "Failed to delete chat session": "Échec de la suppression de la session de discussion",
+  "Failed to delete all chat sessions": "Échec de la suppression de toutes les sessions de discussion"
 }

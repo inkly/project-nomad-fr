@@ -14,5 +14,6 @@
   "Final structured content sample:": "Échantillon du contenu structuré final :",
   "Total structured sections extracted:": "Nombre total de sections structurées extraites :",
   "Error processing ZIM file:": "Erreur pendant le traitement du fichier ZIM :",
-  "Error extracting text from HTML:": "Erreur pendant l'extraction du texte du HTML :"
+  "Error extracting text from HTML:": "Erreur pendant l'extraction du texte du HTML :",
+  "ZIM file is invalid or corrupted: {0}": "Fichier ZIM invalide ou corrompu : {0}"
 }

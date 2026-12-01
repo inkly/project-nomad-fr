@@ -3,5 +3,9 @@
   "[ContainerRegistryService] Failed to get image size for {0}:{1}: {2}": "[ContainerRegistryService] Échec de la lecture de la taille de l'image {0}:{1} : {2}",
   "[ContainerRegistryService] Failed to get source URL for {0}: {1}": "[ContainerRegistryService] Échec de la lecture de l'adresse source de {0} : {1}",
   "[ContainerRegistryService] Cannot check updates for {0} — using :latest tag": "[ContainerRegistryService] Impossible de rechercher des mises à jour pour {0} — étiquette :latest utilisée",
-  "[ContainerRegistryService] Rate limited on {0}, retrying in {1}ms": "[ContainerRegistryService] Limite de débit atteinte sur {0}, nouvelle tentative dans {1}ms"
+  "[ContainerRegistryService] Rate limited on {0}, retrying in {1}ms": "[ContainerRegistryService] Limite de débit atteinte sur {0}, nouvelle tentative dans {1}ms",
+  "Failed to get auth token from {0}: {1}": "Échec de l'obtention du jeton d'authentification auprès de {0} : {1}",
+  "No token returned from {0}": "Aucun jeton renvoyé par {0}",
+  "Failed to list tags for {0}: {1}": "Échec de la liste des étiquettes de {0} : {1}",
+  "Failed to fetch {0} after {1} retries": "Échec de la récupération de {0} après {1} tentatives"
 }

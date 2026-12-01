@@ -1,0 +1,4 @@
+{
+  "URL must use http or https scheme: {0}": "L'adresse doit utiliser le schéma http ou https : {0}",
+  "URL must not point to the cloud instance metadata endpoint: {0}": "L'adresse ne doit pas viser le point d'accès de métadonnées d'instance cloud : {0}"
+}

@@ -3,5 +3,6 @@
   "Benchmark job {0} already exists": "La tâche de benchmark {0} existe déjà",
   "[RunBenchmarkJob] Starting benchmark {0} of type {1}": "[RunBenchmarkJob] Début du benchmark {0} de type {1}",
   "[RunBenchmarkJob] Benchmark {0} completed with NOMAD score: {1}": "[RunBenchmarkJob] Benchmark {0} terminé, score NOMAD : {1}",
-  "[RunBenchmarkJob] Dispatched benchmark job {0}": "[RunBenchmarkJob] Tâche de benchmark lancée : {0}"
+  "[RunBenchmarkJob] Dispatched benchmark job {0}": "[RunBenchmarkJob] Tâche de benchmark lancée : {0}",
+  "Unknown benchmark type: {0}": "Type de benchmark inconnu : {0}"
 }

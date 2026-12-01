@@ -22,5 +22,21 @@
   "[MapService] Dispatched global map download job {0}": "[MapService] Tâche de téléchargement de la carte mondiale lancée : {0}",
   "[MapService] extractRegion preflight failed, proceeding without estimate: {0}": "[MapService] Échec de la vérification préalable de extractRegion, poursuite sans estimation : {0}",
   "[MapService] Dispatched extract job {0} for {1}": "[MapService] Tâche d'extraction {0} lancée pour {1}",
-  "[MapService] Deleted InstalledResource entry for: {0}": "[MapService] Entrée InstalledResource supprimée pour : {0}"
+  "[MapService] Deleted InstalledResource entry for: {0}": "[MapService] Entrée InstalledResource supprimée pour : {0}",
+  "Failed to download tar file": "Échec du téléchargement du fichier tar",
+  "Invalid PMTiles file URL: {0}. URL must end with .pmtiles": "Adresse de fichier PMTiles invalide : {0}. L'adresse doit se terminer par .pmtiles",
+  "Download already in progress for URL {0}": "Téléchargement déjà en cours pour l'adresse {0}",
+  "Could not determine filename from URL": "Impossible de déduire le nom de fichier de l'adresse",
+  "Base map assets are missing and could not be downloaded. Please check your connection and try again.": "Les ressources du fond de carte manquent et n'ont pas pu être téléchargées. Vérifiez votre connexion, puis réessayez.",
+  "Failed to dispatch download job": "Échec du lancement de la tâche de téléchargement",
+  "Failed to fetch file info: {0} {1}": "Échec de la récupération des informations du fichier : {0} {1}",
+  "Base map assets are missing from storage/maps": "Les ressources du fond de carte manquent dans storage/maps",
+  "Invalid world basemap path": "Chemin du fond de carte mondial invalide",
+  "pmtiles extract for world basemap failed: {0}. stderr: {1}": "échec de pmtiles extract pour le fond de carte mondial : {0}. stderr : {1}",
+  "No protomaps builds found": "Aucune version de protomaps trouvée",
+  "Invalid filename": "Nom de fichier invalide",
+  "pmtiles extract --dry-run failed: {0}. stderr: {1}": "échec de pmtiles extract --dry-run : {0}. stderr : {1}",
+  "Failed to dispatch extract job": "Échec du lancement de la tâche d'extraction",
+  "maxzoom must be an integer in [{0}, {1}]": "maxzoom doit être un entier dans [{0}, {1}]",
+  "The world basemap cannot be deleted": "Le fond de carte mondial ne peut pas être supprimé"
 }

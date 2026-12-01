@@ -1,4 +1,14 @@
 {
   "[Download] Discarding stale partial for {0}: .tmp is {1}B but the server reports {2}B": "[Download] Fichier partiel périmé abandonné pour {0} : le .tmp fait {1} o alors que le serveur annonce {2} o",
-  "[Download] Resume of {0} got Content-Range \"{1}\" for a request from byte {2}; restarting from scratch": "[Download] La reprise de {0} a reçu Content-Range \"{1}\" pour une requête à partir de l'octet {2} ; redémarrage de zéro"
+  "[Download] Resume of {0} got Content-Range \"{1}\" for a request from byte {2}; restarting from scratch": "[Download] La reprise de {0} a reçu Content-Range \"{1}\" pour une requête à partir de l'octet {2} ; redémarrage de zéro",
+  "This content is hosted by Project NOMAD and requires an official release build.": "Ce contenu est hébergé par Project NOMAD et nécessite une version officielle.",
+  "The download server rejected this install's credentials (HTTP {0}).": "Le serveur de téléchargement a refusé les identifiants de cette installation (HTTP {0}).",
+  "MIME type {0} is not allowed": "Le type MIME {0} n'est pas autorisé",
+  "Not enough free disk space for {0}: needs {1}": "Espace disque insuffisant pour {0} : il faut {1}",
+  "Failed to download: HTTP {0}": "Échec du téléchargement : HTTP {0}",
+  "Download stalled - no data received for 5 minutes": "Téléchargement bloqué - aucune donnée reçue depuis 5 minutes",
+  "Download aborted": "Téléchargement interrompu",
+  "Download incomplete: received {0} of {1} bytes ({2})": "Téléchargement incomplet : {0} octets reçus sur {1} ({2})",
+  "Download aborted for URL: {0}": "Téléchargement interrompu pour l'adresse : {0}",
+  "Unknown error during download": "Erreur inconnue pendant le téléchargement"
 }

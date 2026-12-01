@@ -27,5 +27,7 @@
   "Error syncing containers with database:": "Erreur pendant la synchronisation des conteneurs avec la base de données :",
   "[SystemService] checkResourceWarnings mem check failed: {0}": "[SystemService] échec du contrôle mémoire de checkResourceWarnings : {0}",
   "[SystemService] checkResourceWarnings disk check failed: {0}": "[SystemService] échec du contrôle disque de checkResourceWarnings : {0}",
-  "[SystemService] getNextSuggestedCustomPort probe failed: {0}": "[SystemService] échec du test de getNextSuggestedCustomPort : {0}"
+  "[SystemService] getNextSuggestedCustomPort probe failed: {0}": "[SystemService] échec du test de getNextSuggestedCustomPort : {0}",
+  "No releases found": "Aucune version trouvée",
+  "Invalid response from GitHub API": "Réponse invalide de l'API GitHub"
 }

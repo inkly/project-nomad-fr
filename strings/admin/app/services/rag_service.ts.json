@@ -125,5 +125,9 @@
   "[RAG] deleteCollection failed (may not exist): {0}": "[RAG] échec de deleteCollection (elle n'existe peut-être pas) : {0}",
   "[RAG] Error re-running Nomad docs discovery after reset:": "[RAG] Erreur en relançant la recherche de la documentation de Nomad après la réinitialisation :",
   "[RAG] Reset complete — dispatched {0}/{1} files": "[RAG] Réinitialisation terminée — {0}/{1} fichiers lancés",
-  "[RAG] Error during reset & rebuild:": "[RAG] Erreur pendant la réinitialisation et la reconstruction :"
+  "[RAG] Error during reset & rebuild:": "[RAG] Erreur pendant la réinitialisation et la reconstruction :",
+  "Qdrant vector database is offline. Restart the AI Assistant service in Settings to restore the Knowledge Base.": "La base vectorielle Qdrant est hors ligne. Redémarrez le service de l'Assistant IA dans les Réglages pour rétablir la Base de connaissances.",
+  "Unknown error during model download": "Erreur inconnue pendant le téléchargement du modèle",
+  "No text chunks generated for embedding.": "Aucun segment de texte produit pour la vectorisation.",
+  "Invalid EPUB: no rootfile found in container.xml": "EPUB invalide : aucun rootfile dans container.xml"
 }

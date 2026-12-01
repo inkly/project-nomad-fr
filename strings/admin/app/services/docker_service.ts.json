@@ -164,5 +164,8 @@
   "[DockerService] getContainerStats failed for {0}": "[DockerService] échec de getContainerStats pour {0}",
   "[DockerService] recreateCustomAppContainer failed for {0}": "[DockerService] échec de recreateCustomAppContainer pour {0}",
   "[DockerService] rollback failed for {0}": "[DockerService] échec du retour arrière pour {0}",
-  "Error checking if image exists: {0}": "Erreur en vérifiant l'existence de l'image : {0}"
+  "Error checking if image exists: {0}": "Erreur en vérifiant l'existence de l'image : {0}",
+  "Failed to install service {0}: {1}": "Échec de l'installation du service {0} : {1}",
+  "Pre-install action failed: {0}": "Échec de l'action de préinstallation : {0}",
+  "Invalid container configuration: {0}": "Configuration de conteneur invalide : {0}"
 }

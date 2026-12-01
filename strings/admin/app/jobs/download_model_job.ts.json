@@ -7,5 +7,7 @@
   "[DownloadModelJob] Ollama service not ready yet for model {0}. Will retry...": "[DownloadModelJob] Le service Ollama n'est pas encore prêt pour le modèle {0}. Nouvelle tentative à venir...",
   "[DownloadModelJob] Ollama service is ready. Initiating download for {0}": "[DownloadModelJob] Le service Ollama est prêt. Lancement du téléchargement de {0}",
   "[DownloadModelJob] Failed to initiate download for model {0}: {1}": "[DownloadModelJob] Échec du lancement du téléchargement du modèle {0} : {1}",
-  "[DownloadModelJob] Successfully completed download for model {0}": "[DownloadModelJob] Téléchargement du modèle {0} terminé"
+  "[DownloadModelJob] Successfully completed download for model {0}": "[DownloadModelJob] Téléchargement du modèle {0} terminé",
+  "Ollama service not ready yet": "Le service Ollama n'est pas encore prêt",
+  "Failed to initiate download for model: {0}": "Échec du lancement du téléchargement du modèle : {0}"
 }

@@ -42,5 +42,10 @@
   "[OllamaService] Error reading cache: {0}": "[OllamaService] Erreur de lecture du cache : {0}",
   "[OllamaService] Successfully cached available models": "[OllamaService] Modèles disponibles mis en cache",
   "[OllamaService] Failed to write models cache: {0}": "[OllamaService] Échec de l'écriture du cache des modèles : {0}",
-  "[OllamaService] Download progress for model \"{0}\": {1}%": "[OllamaService] Progression du téléchargement du modèle \"{0}\" : {1}%"
+  "[OllamaService] Download progress for model \"{0}\": {1}%": "[OllamaService] Progression du téléchargement du modèle \"{0}\" : {1}%",
+  "Ollama service is not installed or running.": "Le service Ollama n'est pas installé ou ne tourne pas.",
+  "Ollama reported no error but the model is not installed. The download did not complete.": "Ollama n'a signalé aucune erreur, mais le modèle n'est pas installé. Le téléchargement ne s'est pas terminé.",
+  "AI client is not initialized.": "Le client d'IA n'est pas initialisé.",
+  "Invalid /api/embed response — missing embeddings array": "Réponse de /api/embed invalide — tableau embeddings manquant",
+  "Not an Ollama-compatible /api/tags response": "La réponse de /api/tags n'est pas compatible avec Ollama"
 }

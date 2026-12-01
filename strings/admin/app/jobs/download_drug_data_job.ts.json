@@ -9,5 +9,6 @@
   "[DownloadDrugDataJob] Download complete: {0} ({1} bytes)": "[DownloadDrugDataJob] Téléchargement terminé : {0} ({1} octets)",
   "[DownloadDrugDataJob] Dispatched continuation for part {0}/{1}": "[DownloadDrugDataJob] Suite lancée pour la partie {0}/{1}",
   "[DownloadDrugDataJob] All {0} parts downloaded.": "[DownloadDrugDataJob] Les {0} parties sont téléchargées.",
-  "[DownloadDrugDataJob] Auto-chained ingest phase": "[DownloadDrugDataJob] Phase d'indexation enchaînée automatiquement"
+  "[DownloadDrugDataJob] Auto-chained ingest phase": "[DownloadDrugDataJob] Phase d'indexation enchaînée automatiquement",
+  "Storage drive not available: cannot write to {0} ({1})": "Disque de stockage indisponible : impossible d'écrire dans {0} ({1})"
 }

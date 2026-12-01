@@ -46,5 +46,16 @@
   "[ZimService] Deleted old Wikipedia file: {0}": "[ZimService] Ancien fichier Wikipédia supprimé : {0}",
   "[ZimService] Could not delete old Wikipedia file: {0}": "[ZimService] Impossible de supprimer l'ancien fichier Wikipédia : {0}",
   "[ZimService] Wikipedia download failed for: {0}": "[ZimService] Échec du téléchargement de Wikipédia pour : {0}",
-  "[ZimService] Wikipedia download failed for: {0} (no matching selection)": "[ZimService] Échec du téléchargement de Wikipédia pour : {0} (aucune sélection correspondante)"
+  "[ZimService] Wikipedia download failed for: {0} (no matching selection)": "[ZimService] Échec du téléchargement de Wikipédia pour : {0} (aucune sélection correspondante)",
+  "Invalid response format from remote library": "Format de réponse invalide de la bibliothèque distante",
+  "Invalid ZIM file URL: {0}. URL must end with .zim": "Adresse de fichier ZIM invalide : {0}. L'adresse doit se terminer par .zim",
+  "A download for this URL is already in progress": "Un téléchargement est déjà en cours pour cette adresse",
+  "Could not determine filename from URL": "Impossible de déduire le nom de fichier de l'adresse",
+  "Failed to dispatch download job": "Échec du lancement de la tâche de téléchargement",
+  "Could not load ZIM categories spec": "Impossible de charger la spécification des catégories ZIM",
+  "Invalid filename": "Nom de fichier invalide",
+  "Failed to fetch Wikipedia options": "Échec de la récupération des options Wikipédia",
+  "Invalid Wikipedia option: {0}": "Option Wikipédia invalide : {0}",
+  "Selected Wikipedia option has no download URL": "L'option Wikipédia choisie n'a pas d'adresse de téléchargement",
+  "Cannot remove a built-in mirror": "Impossible de retirer un miroir intégré"
 }

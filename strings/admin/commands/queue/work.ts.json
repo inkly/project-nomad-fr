@@ -11,5 +11,6 @@
   "Worker started for queue: {0}": "Exécutant démarré pour la file : {0}",
   "Unhandled promise rejection in worker process: {0}": "Rejet de promesse non géré dans le processus exécutant : {0}",
   "SIGTERM received. Shutting down workers...": "SIGTERM reçu. Arrêt des exécutants...",
-  "All workers shut down gracefully.": "Tous les exécutants se sont arrêtés proprement."
+  "All workers shut down gracefully.": "Tous les exécutants se sont arrêtés proprement.",
+  "No handler found for job: {0}": "Aucun gestionnaire trouvé pour la tâche : {0}"
 }

@@ -1,4 +1,10 @@
 {
   "Markdoc validation errors:": "Erreurs de validation Markdoc :",
-  "Error parsing Markdoc content:": "Erreur pendant l'analyse du contenu Markdoc :"
+  "Error parsing Markdoc content:": "Erreur pendant l'analyse du contenu Markdoc :",
+  "Markdoc validation failed": "Échec de la validation Markdoc",
+  "Error parsing content: {0}": "Erreur pendant l'analyse du contenu : {0}",
+  "Filename is required": "Le nom de fichier est obligatoire",
+  "Invalid document slug": "Identifiant de document invalide",
+  "Failed to read file stream: {0}": "Échec de la lecture du flux du fichier : {0}",
+  "Error parsing file: {0}": "Erreur pendant l'analyse du fichier : {0}"
 }

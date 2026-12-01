@@ -1,0 +1,3 @@
+{
+  "useNotifications must be used within a NotificationProvider": "useNotifications doit être utilisé à l'intérieur d'un NotificationProvider"
+}

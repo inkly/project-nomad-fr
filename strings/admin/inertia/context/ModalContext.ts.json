@@ -1,0 +1,3 @@
+{
+  "useModal must be used within a ModalProvider": "useModal doit être utilisé à l'intérieur d'un ModalProvider"
+}

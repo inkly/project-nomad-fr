@@ -25,5 +25,6 @@
   "[EmbedFileJob] Job already in progress for file: {0}": "[EmbedFileJob] Une tâche est déjà en cours pour le fichier : {0}",
   "[EmbedFileJob] Dispatched embedding job for file: {0}{1}": "[EmbedFileJob] Tâche de vectorisation lancée pour le fichier : {0}{1}",
   "[EmbedFileJob] Job already exists for file: {0}": "[EmbedFileJob] Une tâche existe déjà pour le fichier : {0}",
-  "[EmbedFileJob] Cleaned up {0} failed jobs, deleted {1} files": "[EmbedFileJob] {0} tâches échouées nettoyées, {1} fichiers supprimés"
+  "[EmbedFileJob] Cleaned up {0} failed jobs, deleted {1} files": "[EmbedFileJob] {0} tâches échouées nettoyées, {1} fichiers supprimés",
+  "Ollama service not ready yet": "Le service Ollama n'est pas encore prêt"
 }
