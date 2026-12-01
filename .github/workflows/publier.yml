@@ -15,7 +15,7 @@ on:
     - cron: '17 4 * * *'
   push:
     branches: [main]
-    paths: ['strings/**', 'overlay/**', 'overlay.lock.json', 'replace.json', 'apply.mjs']
+    paths: ['strings/**', 'overlay/**', 'overlay.lock.json', 'replace.json', 'scripts.json', 'apply.mjs']
 
 permissions:
   contents: write

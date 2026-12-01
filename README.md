@@ -18,10 +18,11 @@ puis publie l'image et la branche `dist`. Il n'y a donc jamais de fusion à fair
 - la référence médicaments : notices officielles françaises (ANSM) à la place des notices américaines, reconditionnées dans
   [project-nomad-fr-medicaments](https://github.com/inkly/project-nomad-fr-medicaments) (`replace.json`, termes de recherche
   par situation dans `strings/admin/app/data/conditions.ts.json`) ;
+- les messages des scripts d'installation, de mise à jour, de démarrage, d'arrêt et de désinstallation (`scripts.json`) ;
 - les réglages par défaut : bibliothèque Kiwix filtrée sur le français, dates au format français,
   assistant IA qui répond en français, mises à jour tirées de ce dépôt (`replace.json`).
 
-Restent en anglais : les notes de version, les messages des scripts d'installation et les journaux techniques.
+Restent en anglais : les notes de version et les journaux techniques.
 
 ## Installer
 

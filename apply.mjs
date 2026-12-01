@@ -11,9 +11,11 @@
 //                          Clé "@contexte texte" (ex. "@jsxexpr stop") : ne vise que ce contexte,
 //                          quand le même mot sert aussi de valeur technique dans le fichier.
 //   overlay/<chemin>       version française complète d'un fichier (doc, script, catalogue).
+//   scripts.json           { files, messages } messages affichés par les scripts shell (echo, printf, read).
 //   replace.json           [{ files, from, to }] remplacements littéraux (dépôt, images, langue par défaut).
 import { createRequire } from 'node:module'
 import { createHash } from 'node:crypto'
+import { spawnSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -157,6 +159,22 @@ const readDict = (rel) => {
   return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {}
 }
 
+// Scripts shell : remplace les messages sur les seules lignes qui affichent (echo, printf, read), hors commentaires.
+// Une traduction ne peut ajouter ni guillemet, ni $, ni \, ni ` : elle se retrouverait interprétée par le shell.
+function translateShell(src, messages, used) {
+  const keys = Object.keys(messages).sort((a, b) => b.length - a.length)
+  const count = (s, c) => s.split(c).length - 1
+  for (const k of keys) {
+    for (const c of ['"', '$', '\\', '`']) if (count(k, c) !== count(messages[k], c)) throw new Error(`scripts.json: « ${messages[k]} » change le nombre de ${c}`)
+    if (count(messages[k], "'") > count(k, "'")) throw new Error(`scripts.json: « ${messages[k]} » ajoute une apostrophe droite (utiliser ’)`)
+  }
+  return src.split('\n').map((line) => {
+    if (/^\s*#/.test(line) || !/\b(echo|printf|read)\b/.test(line)) return line
+    for (const k of keys) if (line.includes(k)) (line = line.replaceAll(k, messages[k])), used.add(k)
+    return line
+  }).join('\n')
+}
+
 // node apply.mjs --selftest : vérifie le réécrivain sur des cas types.
 if (args.includes('--selftest')) {
   const t = (src, dict, want) => {
@@ -172,6 +190,14 @@ if (args.includes('--selftest')) {
   t("const a = b ? <i>{c ? 'stop' : 'go'}</i> : act('stop')", { '@jsxexpr stop': 'arrêter' }, "const a = b ? <i>{c ? 'arrêter' : 'go'}</i> : act('stop')")
   t(`say('and ' + x, 'Its on')`, { and: 'et', 'Its on': "C'est bon" }, `say('et ' + x, 'C\\'est bon')`)
   t("import a from 'Save'\nconst o = { 'Save': 1 }\ntype T = 'Save'\nlog('Save')", { Save: 'x' }, "import a from 'Save'\nconst o = { 'Save': 1 }\ntype T = 'Save'\nlog('x')")
+  const shIn = ['# echo "Its done"', "x='Its done'", 'echo -e "${G}# Its done for $x.\\\\n"']
+  const sh = translateShell(shIn.join('\n'), { 'Its done': 'C’est fini' }, new Set())
+  if (sh !== [shIn[0], shIn[1], shIn[2].replace('Its done', 'C’est fini')].join('\n')) throw new Error('selftest shell: ' + sh)
+  for (const bad of ["C'est", 'a "b"', 'prix $x']) {
+    let ok = false
+    try { translateShell('echo "x"', { x: bad }, new Set()) } catch { ok = true }
+    if (!ok) throw new Error('selftest shell: traduction dangereuse acceptée : ' + bad)
+  }
   console.log('selftest OK')
   process.exit(0)
 }
@@ -228,6 +254,28 @@ for (const dictFile of walk(stringsDir, (p) => p.endsWith('.json'))) {
   for (const k of stale) problem(`PÉRIMÉ    ${rel}: « ${k.slice(0, 90)} » introuvable (texte modifié en amont)`)
   translated += Object.keys(dict).length - stale.length
   if (!check) fs.writeFileSync(target, out)
+}
+
+// 1 bis. Messages des scripts shell
+const scriptsFile = path.join(layer, 'scripts.json')
+if (fs.existsSync(scriptsFile)) {
+  const { files, messages } = JSON.parse(fs.readFileSync(scriptsFile, 'utf8'))
+  const used = new Set()
+  for (const rel of files) {
+    const target = path.join(root, rel)
+    if (!fs.existsSync(target)) {
+      problem(`DISPARU   ${rel} (fichier supprimé ou déplacé en amont)`)
+      continue
+    }
+    const out = translateShell(fs.readFileSync(target, 'utf8'), messages, used)
+    // Un script d'installation cassé est pire qu'un script en anglais : la syntaxe est revérifiée.
+    const syntax = spawnSync('bash', ['-n'], { input: out.replace(/\r\n/g, '\n') })
+    if (syntax.error) console.error(`bash introuvable : syntaxe de ${rel} non vérifiée`)
+    else if (syntax.status !== 0) problem(`SYNTAXE   ${rel}: ${syntax.stderr.toString().trim().slice(0, 200)}`, true)
+    if (!check) fs.writeFileSync(target, out)
+  }
+  for (const k of Object.keys(messages)) if (!used.has(k)) problem(`PÉRIMÉ    scripts.json: « ${k.slice(0, 90)} » introuvable (texte modifié en amont)`)
+  translated += used.size
 }
 
 if (todo) {
