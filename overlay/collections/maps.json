@@ -1,0 +1,492 @@
+{
+  "spec_version": "2026-02-11",
+  "collections": [
+    {
+      "name": "France métropolitaine",
+      "slug": "france-metropolitaine",
+      "description": "Les 13 régions de France métropolitaine, Corse comprise, au niveau de détail des rues.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "auvergne-rhone-alpes",
+          "version": "2026-11",
+          "title": "Auvergne-Rhône-Alpes",
+          "description": "Carte détaillée de la région Auvergne-Rhône-Alpes.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/auvergne-rhone-alpes_2026-11.pmtiles",
+          "size_mb": 755
+        },
+        {
+          "id": "bourgogne-franche-comte",
+          "version": "2026-11",
+          "title": "Bourgogne-Franche-Comté",
+          "description": "Carte détaillée de la région Bourgogne-Franche-Comté.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/bourgogne-franche-comte_2026-11.pmtiles",
+          "size_mb": 442
+        },
+        {
+          "id": "bretagne",
+          "version": "2026-11",
+          "title": "Bretagne",
+          "description": "Carte détaillée de la région Bretagne.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/bretagne_2026-11.pmtiles",
+          "size_mb": 320
+        },
+        {
+          "id": "centre-val-de-loire",
+          "version": "2026-11",
+          "title": "Centre-Val de Loire",
+          "description": "Carte détaillée de la région Centre-Val de Loire.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/centre-val-de-loire_2026-11.pmtiles",
+          "size_mb": 306
+        },
+        {
+          "id": "corse",
+          "version": "2026-11",
+          "title": "Corse",
+          "description": "Carte détaillée de la région Corse.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/corse_2026-11.pmtiles",
+          "size_mb": 43
+        },
+        {
+          "id": "grand-est",
+          "version": "2026-11",
+          "title": "Grand Est",
+          "description": "Carte détaillée de la région Grand Est.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/grand-est_2026-11.pmtiles",
+          "size_mb": 481
+        },
+        {
+          "id": "hauts-de-france",
+          "version": "2026-11",
+          "title": "Hauts-de-France",
+          "description": "Carte détaillée de la région Hauts-de-France.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/hauts-de-france_2026-11.pmtiles",
+          "size_mb": 365
+        },
+        {
+          "id": "ile-de-france",
+          "version": "2026-11",
+          "title": "Île-de-France",
+          "description": "Carte détaillée de la région Île-de-France.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/ile-de-france_2026-11.pmtiles",
+          "size_mb": 239
+        },
+        {
+          "id": "normandie",
+          "version": "2026-11",
+          "title": "Normandie",
+          "description": "Carte détaillée de la région Normandie.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/normandie_2026-11.pmtiles",
+          "size_mb": 282
+        },
+        {
+          "id": "nouvelle-aquitaine",
+          "version": "2026-11",
+          "title": "Nouvelle-Aquitaine",
+          "description": "Carte détaillée de la région Nouvelle-Aquitaine.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/nouvelle-aquitaine_2026-11.pmtiles",
+          "size_mb": 689
+        },
+        {
+          "id": "occitanie",
+          "version": "2026-11",
+          "title": "Occitanie",
+          "description": "Carte détaillée de la région Occitanie.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/occitanie_2026-11.pmtiles",
+          "size_mb": 680
+        },
+        {
+          "id": "pays-de-la-loire",
+          "version": "2026-11",
+          "title": "Pays de la Loire",
+          "description": "Carte détaillée de la région Pays de la Loire.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/pays-de-la-loire_2026-11.pmtiles",
+          "size_mb": 365
+        },
+        {
+          "id": "provence-alpes-cote-d-azur",
+          "version": "2026-11",
+          "title": "Provence-Alpes-Côte d'Azur",
+          "description": "Carte détaillée de la région Provence-Alpes-Côte d'Azur.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/provence-alpes-cote-d-azur_2026-11.pmtiles",
+          "size_mb": 325
+        }
+      ]
+    },
+    {
+      "name": "Auvergne-Rhône-Alpes",
+      "slug": "fr-auvergne-rhone-alpes",
+      "description": "Carte détaillée de la région Auvergne-Rhône-Alpes uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "auvergne-rhone-alpes",
+          "version": "2026-11",
+          "title": "Auvergne-Rhône-Alpes",
+          "description": "Carte détaillée de la région Auvergne-Rhône-Alpes.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/auvergne-rhone-alpes_2026-11.pmtiles",
+          "size_mb": 755
+        }
+      ]
+    },
+    {
+      "name": "Bourgogne-Franche-Comté",
+      "slug": "fr-bourgogne-franche-comte",
+      "description": "Carte détaillée de la région Bourgogne-Franche-Comté uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "bourgogne-franche-comte",
+          "version": "2026-11",
+          "title": "Bourgogne-Franche-Comté",
+          "description": "Carte détaillée de la région Bourgogne-Franche-Comté.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/bourgogne-franche-comte_2026-11.pmtiles",
+          "size_mb": 442
+        }
+      ]
+    },
+    {
+      "name": "Bretagne",
+      "slug": "fr-bretagne",
+      "description": "Carte détaillée de la région Bretagne uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "bretagne",
+          "version": "2026-11",
+          "title": "Bretagne",
+          "description": "Carte détaillée de la région Bretagne.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/bretagne_2026-11.pmtiles",
+          "size_mb": 320
+        }
+      ]
+    },
+    {
+      "name": "Centre-Val de Loire",
+      "slug": "fr-centre-val-de-loire",
+      "description": "Carte détaillée de la région Centre-Val de Loire uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "centre-val-de-loire",
+          "version": "2026-11",
+          "title": "Centre-Val de Loire",
+          "description": "Carte détaillée de la région Centre-Val de Loire.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/centre-val-de-loire_2026-11.pmtiles",
+          "size_mb": 306
+        }
+      ]
+    },
+    {
+      "name": "Corse",
+      "slug": "fr-corse",
+      "description": "Carte détaillée de la région Corse uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "corse",
+          "version": "2026-11",
+          "title": "Corse",
+          "description": "Carte détaillée de la région Corse.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/corse_2026-11.pmtiles",
+          "size_mb": 43
+        }
+      ]
+    },
+    {
+      "name": "Grand Est",
+      "slug": "fr-grand-est",
+      "description": "Carte détaillée de la région Grand Est uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "grand-est",
+          "version": "2026-11",
+          "title": "Grand Est",
+          "description": "Carte détaillée de la région Grand Est.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/grand-est_2026-11.pmtiles",
+          "size_mb": 481
+        }
+      ]
+    },
+    {
+      "name": "Hauts-de-France",
+      "slug": "fr-hauts-de-france",
+      "description": "Carte détaillée de la région Hauts-de-France uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "hauts-de-france",
+          "version": "2026-11",
+          "title": "Hauts-de-France",
+          "description": "Carte détaillée de la région Hauts-de-France.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/hauts-de-france_2026-11.pmtiles",
+          "size_mb": 365
+        }
+      ]
+    },
+    {
+      "name": "Île-de-France",
+      "slug": "fr-ile-de-france",
+      "description": "Carte détaillée de la région Île-de-France uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "ile-de-france",
+          "version": "2026-11",
+          "title": "Île-de-France",
+          "description": "Carte détaillée de la région Île-de-France.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/ile-de-france_2026-11.pmtiles",
+          "size_mb": 239
+        }
+      ]
+    },
+    {
+      "name": "Normandie",
+      "slug": "fr-normandie",
+      "description": "Carte détaillée de la région Normandie uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "normandie",
+          "version": "2026-11",
+          "title": "Normandie",
+          "description": "Carte détaillée de la région Normandie.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/normandie_2026-11.pmtiles",
+          "size_mb": 282
+        }
+      ]
+    },
+    {
+      "name": "Nouvelle-Aquitaine",
+      "slug": "fr-nouvelle-aquitaine",
+      "description": "Carte détaillée de la région Nouvelle-Aquitaine uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "nouvelle-aquitaine",
+          "version": "2026-11",
+          "title": "Nouvelle-Aquitaine",
+          "description": "Carte détaillée de la région Nouvelle-Aquitaine.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/nouvelle-aquitaine_2026-11.pmtiles",
+          "size_mb": 689
+        }
+      ]
+    },
+    {
+      "name": "Occitanie",
+      "slug": "fr-occitanie",
+      "description": "Carte détaillée de la région Occitanie uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "occitanie",
+          "version": "2026-11",
+          "title": "Occitanie",
+          "description": "Carte détaillée de la région Occitanie.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/occitanie_2026-11.pmtiles",
+          "size_mb": 680
+        }
+      ]
+    },
+    {
+      "name": "Pays de la Loire",
+      "slug": "fr-pays-de-la-loire",
+      "description": "Carte détaillée de la région Pays de la Loire uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "pays-de-la-loire",
+          "version": "2026-11",
+          "title": "Pays de la Loire",
+          "description": "Carte détaillée de la région Pays de la Loire.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/pays-de-la-loire_2026-11.pmtiles",
+          "size_mb": 365
+        }
+      ]
+    },
+    {
+      "name": "Provence-Alpes-Côte d'Azur",
+      "slug": "fr-provence-alpes-cote-d-azur",
+      "description": "Carte détaillée de la région Provence-Alpes-Côte d'Azur uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "provence-alpes-cote-d-azur",
+          "version": "2026-11",
+          "title": "Provence-Alpes-Côte d'Azur",
+          "description": "Carte détaillée de la région Provence-Alpes-Côte d'Azur.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/provence-alpes-cote-d-azur_2026-11.pmtiles",
+          "size_mb": 325
+        }
+      ]
+    },
+    {
+      "name": "Belgique",
+      "slug": "belgique",
+      "description": "Carte détaillée de la Belgique.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "belgique",
+          "version": "2026-11",
+          "title": "Belgique",
+          "description": "Carte détaillée de la Belgique.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/belgique_2026-11.pmtiles",
+          "size_mb": 721
+        }
+      ]
+    },
+    {
+      "name": "Luxembourg",
+      "slug": "luxembourg",
+      "description": "Carte détaillée du Luxembourg.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "luxembourg",
+          "version": "2026-11",
+          "title": "Luxembourg",
+          "description": "Carte détaillée du Luxembourg.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/luxembourg_2026-11.pmtiles",
+          "size_mb": 65
+        }
+      ]
+    },
+    {
+      "name": "Suisse",
+      "slug": "suisse",
+      "description": "Carte détaillée de la Suisse.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "suisse",
+          "version": "2026-11",
+          "title": "Suisse",
+          "description": "Carte détaillée de la Suisse.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/suisse_2026-11.pmtiles",
+          "size_mb": 558
+        }
+      ]
+    },
+    {
+      "name": "Autriche",
+      "slug": "autriche",
+      "description": "Carte détaillée de l'Autriche.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "autriche",
+          "version": "2026-11",
+          "title": "Autriche",
+          "description": "Carte détaillée de l'Autriche.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/autriche_2026-11.pmtiles",
+          "size_mb": 985
+        }
+      ]
+    },
+    {
+      "name": "Pays-Bas",
+      "slug": "pays-bas",
+      "description": "Carte détaillée des Pays-Bas.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "pays-bas",
+          "version": "2026-11",
+          "title": "Pays-Bas",
+          "description": "Carte détaillée des Pays-Bas.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/pays-bas_2026-11.pmtiles",
+          "size_mb": 1086
+        }
+      ]
+    },
+    {
+      "name": "Portugal",
+      "slug": "portugal",
+      "description": "Carte détaillée du Portugal.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "portugal",
+          "version": "2026-11",
+          "title": "Portugal",
+          "description": "Carte détaillée du Portugal.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/portugal_2026-11.pmtiles",
+          "size_mb": 527
+        }
+      ]
+    },
+    {
+      "name": "Irlande",
+      "slug": "irlande",
+      "description": "Carte détaillée de l'Irlande.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "irlande",
+          "version": "2026-11",
+          "title": "Irlande",
+          "description": "Carte détaillée de l'Irlande.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/irlande_2026-11.pmtiles",
+          "size_mb": 418
+        }
+      ]
+    },
+    {
+      "name": "Andorre",
+      "slug": "andorre",
+      "description": "Carte détaillée d'Andorre.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "andorre",
+          "version": "2026-11",
+          "title": "Andorre",
+          "description": "Carte détaillée d'Andorre.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/andorre_2026-11.pmtiles",
+          "size_mb": 5
+        }
+      ]
+    },
+    {
+      "name": "Monaco",
+      "slug": "monaco",
+      "description": "Carte détaillée de Monaco.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "monaco",
+          "version": "2026-11",
+          "title": "Monaco",
+          "description": "Carte détaillée de Monaco.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/monaco_2026-11.pmtiles",
+          "size_mb": 2
+        }
+      ]
+    }
+  ]
+}
