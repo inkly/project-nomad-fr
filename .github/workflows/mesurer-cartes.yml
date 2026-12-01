@@ -1,0 +1,57 @@
+name: Mesurer les découpes de cartes
+
+# Ne télécharge aucune carte : `pmtiles extract --dry-run` calcule seulement la taille
+# qu'aurait chaque découpe (régions françaises, France métropolitaine, pays voisins).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  # Même version et même empreinte que le Dockerfile du projet d'origine.
+  PMTILES_VERSION: 1.30.2
+  PMTILES_SHA256: 2cd3aa18868297fc88425038f794efdc0995e0275f4ca16fa496dd79e245a40c
+  FRANCE_GEOJSON: https://raw.githubusercontent.com/gregoiredavid/france-geojson/master
+  PAYS_GEOJSON: https://raw.githubusercontent.com/Crosstalk-Solutions/project-nomad/v1.35.2/admin/resources/geodata/ne_50m_admin_0_countries.geojson
+
+jobs:
+  mesurer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Installer pmtiles
+        run: |
+          T="go-pmtiles_${PMTILES_VERSION}_Linux_x86_64.tar.gz"
+          curl -fsSL -o "$T" "https://github.com/protomaps/go-pmtiles/releases/download/v${PMTILES_VERSION}/$T"
+          echo "${PMTILES_SHA256}  $T" | sha256sum -c -
+          tar -xzf "$T" pmtiles && ./pmtiles version
+
+      - name: Préparer les contours
+        run: |
+          mkdir zones
+          curl -fsSL "$FRANCE_GEOJSON/metropole-version-simplifiee.geojson" -o zones/france-metropolitaine.geojson
+          curl -fsSL "$FRANCE_GEOJSON/regions-version-simplifiee.geojson" -o regions.geojson
+          for code in $(jq -r '.features[].properties.code' regions.geojson); do
+            jq -c --arg c "$code" '.features[] | select(.properties.code == $c)' regions.geojson > "zones/region-$code.geojson"
+          done
+          curl -fsSL "$PAYS_GEOJSON" -o pays.geojson
+          for iso in BE LU CH DE IT ES GB NL PT AT IE AD MC; do
+            jq -c --arg c "$iso" '.features[] | select(.properties.ISO_A2_EH == $c)' pays.geojson > "zones/pays-$iso.geojson"
+          done
+          ls -la zones
+
+      - name: Mesurer
+        run: |
+          KEY=$(curl -fsSL https://build-metadata.protomaps.dev/builds.json | jq -r 'sort_by(.key) | last | .key')
+          SRC="https://build.protomaps.com/$KEY"
+          echo "### Tailles estimées (carte source $KEY)" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          mesure() { # zone, zoom max
+            out=$(timeout 900 ./pmtiles extract "$SRC" /tmp/x.pmtiles --region="zones/$1.geojson" --maxzoom="$2" --dry-run 2>&1 | tr '\r' '\n' | grep -iE "archive size|tiles" | tail -3 | tr '\n' ' ')
+            echo "$1 z$2 : ${out:-ÉCHEC OU DÉLAI DÉPASSÉ}" | tee -a "$GITHUB_STEP_SUMMARY"
+          }
+          for f in zones/region-*.geojson zones/pays-*.geojson; do mesure "$(basename "$f" .geojson)" 15; done
+          for z in 15 14 13; do mesure france-metropolitaine "$z"; done
+          for iso in DE ES IT GB; do mesure "pays-$iso" 13; done
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
