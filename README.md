@@ -11,7 +11,8 @@ puis publie l'image et la branche `dist`. Il n'y a donc jamais de fusion à fair
 
 - l'interface et les messages du serveur (`strings/`) ;
 - la documentation intégrée, hors notes de version (`overlay/admin/docs/`) ;
-- les fiches de situations et de remèdes de la référence médicaments (`strings/admin/app/data/`) ;
+- les fiches de situations et de remèdes de la référence médicaments (`strings/admin/app/data/`, recopiées dans `collections/*.json`
+  d'où la construction de l'image les régénère) ;
 - les contenus proposés par défaut : Wikipédia en français et catalogue Kiwix francophone (`overlay/collections/`) ;
 - les cartes proposées : régions de France métropolitaine, outre-mer et pays voisins, hébergées dans
   [project-nomad-fr-cartes](https://github.com/inkly/project-nomad-fr-cartes) ; le catalogue (`overlay/collections/maps.json`) est régénéré

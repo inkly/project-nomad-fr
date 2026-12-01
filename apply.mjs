@@ -292,6 +292,17 @@ for (const dictFile of walk(stringsDir, (p) => p.endsWith('.json'))) {
   for (const k of stale) problem(`PÉRIMÉ    ${rel}: « ${k.slice(0, 90)} » introuvable (texte modifié en amont)`)
   translated += Object.keys(dict).length - stale.length
   if (!check) fs.writeFileSync(target, out)
+  // La construction de l'image régénère admin/app/data/<nom>.ts depuis collections/<nom>.json (npm run gen:curated-data) :
+  // sans ce JSON traduit lui aussi, la traduction ci-dessus est écrasée.
+  const curated = path.join(root, 'collections', path.basename(rel, '.ts') + '.json')
+  if (rel.startsWith('admin/app/data/') && fs.existsSync(curated)) {
+    try {
+      const data = JSON.parse(out.slice(out.indexOf('{', out.indexOf(' = '))))
+      if (!check) fs.writeFileSync(curated, JSON.stringify(data, null, 2) + '\n')
+    } catch (e) {
+      problem(`FORMAT    ${rel}: le module n'est plus du JSON pur, collections/${path.basename(curated)} resterait en anglais (${e.message.slice(0, 80)})`, true)
+    }
+  }
 }
 
 // 1 bis. Messages des scripts shell
