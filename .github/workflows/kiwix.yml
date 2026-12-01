@@ -1,0 +1,49 @@
+name: Mettre à jour les liens Kiwix
+
+# Chaque semaine : Kiwix retire ses anciennes éditions, un lien resté sur une vieille date finit en erreur 404.
+# kiwix.py fait suivre aux catalogues (et au Wikipédia de démarrage) la dernière édition de chaque fichier,
+# puis la publication de la version française est relancée. Un fichier disparu de chez Kiwix fait échouer la tâche.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 4 * * 2'
+
+permissions:
+  contents: write
+  actions: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  kiwix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Suivre les dernières éditions
+        id: suivi
+        run: |
+          python3 kiwix.py --selftest
+          # Les liens déjà retrouvés sont enregistrés même si un autre fichier a disparu : l'échec est signalé à la fin.
+          python3 kiwix.py | tee -a "$GITHUB_STEP_SUMMARY" || echo "disparu=1" >> "$GITHUB_OUTPUT"
+
+      - name: Enregistrer et republier
+        run: |
+          if git diff --quiet; then
+            echo "Liens déjà à jour." | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -q -am "Kiwix : liens mis à jour automatiquement"
+            git push
+            # Un push fait avec le jeton de la tâche ne déclenche pas les autres tâches : on lance la publication explicitement.
+            gh workflow run publier.yml
+            echo "Liens mis à jour, publication relancée." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Signaler un fichier disparu
+        if: steps.suivi.outputs.disparu == '1'
+        run: |
+          echo "Un fichier du catalogue n'existe plus chez Kiwix : voir le résumé de l'étape « Suivre les dernières éditions »."
+          exit 1
