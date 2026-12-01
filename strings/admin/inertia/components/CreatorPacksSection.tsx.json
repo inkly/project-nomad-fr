@@ -16,5 +16,7 @@
   "Uninstall Creator Pack": "Désinstaller le pack créateur",
   "Uninstall pack": "Désinstaller le pack",
   "This removes the downloaded videos (": "Cette action supprime les vidéos téléchargées (",
-  ") from this NOMAD. You can reinstall the pack anytime.": ") de ce NOMAD. Vous pouvez réinstaller le pack à tout moment."
+  ") from this NOMAD. You can reinstall the pack anytime.": ") de ce NOMAD. Vous pouvez réinstaller le pack à tout moment.",
+  "Error installing creator pack:": "Erreur pendant l'installation du pack créateur :",
+  "Error uninstalling creator pack:": "Erreur pendant la désinstallation du pack créateur :"
 }

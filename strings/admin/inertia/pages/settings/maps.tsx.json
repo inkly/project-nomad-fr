@@ -49,5 +49,10 @@
   "Stored Map Files": "Fichiers de cartes stockés",
   "Download a Custom Map File": "Télécharger un fichier de carte personnalisé",
   "Name": "Nom",
-  "Actions": "Actions"
+  "Actions": "Actions",
+  "Error downloading global map:": "Erreur pendant le téléchargement de la carte mondiale :",
+  "Error downloading base assets:": "Erreur pendant le téléchargement des ressources de base :",
+  "Error downloading collection:": "Erreur pendant le téléchargement de la collection :",
+  "Error downloading custom file:": "Erreur pendant le téléchargement du fichier personnalisé :",
+  "Error deleting map file:": "Erreur pendant la suppression du fichier de carte :"
 }

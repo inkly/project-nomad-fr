@@ -20,5 +20,7 @@
   "Estimating size…": "Estimation de la taille…",
   "tiles, ~": "tuiles, ~",
   "(source build": "(version source",
-  "Pick at least one country to estimate size.": "Choisissez au moins un pays pour estimer la taille."
+  "Pick at least one country to estimate size.": "Choisissez au moins un pays pour estimer la taille.",
+  "Preflight failed:": "Échec de la vérification préalable :",
+  "Extract dispatch failed:": "Échec du lancement de l'extraction :"
 }

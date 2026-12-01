@@ -24,7 +24,7 @@ puis publie l'image et la branche `dist`. Il n'y a donc jamais de fusion à fair
   assistant IA qui répond en français, mises à jour tirées de ce dépôt (`replace.json`).
 
 Les journaux techniques du serveur et des scripts sont traduits aussi (`strings/`, `scripts.json`) ; restent en anglais les messages
-d'erreur internes que le code compare entre eux, les outils de développement (`commands/eval`, `commands/benchmark`) et la console du navigateur.
+d'erreur internes que le code compare entre eux et les outils de développement (`commands/eval`, `commands/benchmark`).
 
 ## Installer
 

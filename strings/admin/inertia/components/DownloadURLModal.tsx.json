@@ -6,5 +6,6 @@
   "Download": "Télécharger",
   "Cancel": "Annuler",
   "Enter the URL of the map region file you wish to download. The URL must be publicly reachable and end with .pmtiles. A preflight check will be run to verify the file's availability, type, and approximate size.": "Saisissez l'URL du fichier de région cartographique à télécharger. L'URL doit être accessible publiquement et se terminer par .pmtiles. Une vérification préalable contrôlera la disponibilité, le type et la taille approximative du fichier.",
-  "Enter download URL...": "Saisissez l'URL de téléchargement..."
+  "Enter download URL...": "Saisissez l'URL de téléchargement...",
+  "Preflight check failed:": "Échec de la vérification préalable :"
 }

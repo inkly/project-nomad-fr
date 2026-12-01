@@ -23,5 +23,9 @@
   "When on, the assistant searches your knowledge base for relevant documents before answering. Turning this off is faster and lighter on hardware, which helps when your knowledge base is small or empty. This is the same setting as in AI Assistant settings.": "Lorsque cette option est active, l'assistant cherche les documents pertinents dans votre base de connaissances avant de répondre. La désactiver est plus rapide et plus léger pour le matériel, ce qui est utile si votre base de connaissances est petite ou vide. C'est le même réglage que dans les réglages de l'assistant IA.",
   "Thinking:": "Réflexion :",
   "When on, this model works through its reasoning before answering. Slower, but often better on tricky questions. Your choice is remembered for this model; the default for other models is set in AI Assistant settings.": "Lorsque cette option est active, ce modèle déroule son raisonnement avant de répondre. Plus lent, mais souvent meilleur sur les questions difficiles. Votre choix est mémorisé pour ce modèle ; la valeur par défaut des autres modèles se règle dans les réglages de l'assistant IA.",
-  "Close chat": "Fermer le chat"
+  "Close chat": "Fermer le chat",
+  "Error sending message:": "Erreur pendant l'envoi du message :",
+  "Failed to normalize loaded models on chat-page mount:": "Échec de la normalisation des modèles chargés à l'ouverture de la page de discussion :",
+  "Failed to unload previous chat model:": "Échec du déchargement du modèle de discussion précédent :",
+  "Failed to unload non-target chat models on session switch:": "Échec du déchargement des autres modèles de discussion au changement de session :"
 }

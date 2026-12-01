@@ -99,5 +99,8 @@
   "y": "",
   "creator pack": "pack",
   "AI model": "modèle",
-  "selected": "sélectionné(s)"
+  "selected": "sélectionné(s)",
+  "Could not persist ingest policy from wizard:": "Impossible d'enregistrer la politique d'indexation choisie dans l'assistant :",
+  "Error during setup:": "Erreur pendant la configuration :",
+  "Failed to mark Easy Setup as visited:": "Impossible de marquer l'Installation facile comme visitée :"
 }

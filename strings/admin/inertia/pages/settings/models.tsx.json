@@ -61,5 +61,8 @@
   "Context Size": "Taille du contexte",
   "Model Size": "Taille du modèle",
   "Install": "Installer",
-  "Load More": "Charger plus"
+  "Load More": "Charger plus",
+  "Error installing model:": "Erreur pendant l'installation du modèle :",
+  "Error deleting model:": "Erreur pendant la suppression du modèle :",
+  "Error updating setting:": "Erreur pendant la mise à jour du réglage :"
 }

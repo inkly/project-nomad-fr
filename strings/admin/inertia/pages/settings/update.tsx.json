@@ -54,5 +54,7 @@
   "We care about your privacy. Project NOMAD will never share your email with third parties or send you spam.": "Nous respectons votre vie privée. Project NOMAD ne communiquera jamais votre e-mail à des tiers et ne vous enverra pas de spam.",
   "Update Logs": "Journaux de mise à jour",
   "No logs available yet...": "Aucun journal disponible pour l'instant...",
-  "Close": "Fermer"
+  "Close": "Fermer",
+  "Polling update status (container may be restarting)...": "Interrogation de l'état de la mise à jour (le conteneur est peut-être en train de redémarrer)...",
+  "Error updating setting:": "Erreur pendant la mise à jour du réglage :"
 }

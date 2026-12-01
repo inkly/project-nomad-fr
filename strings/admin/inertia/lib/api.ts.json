@@ -1,5 +1,8 @@
 {
   "HTTP error: {0}": "Erreur HTTP : {0}",
   "This benchmark has already been submitted to the repository": "Ce benchmark a déjà été envoyé au dépôt",
-  "Failed to submit benchmark": "Impossible d'envoyer le benchmark"
+  "Failed to submit benchmark": "Impossible d'envoyer le benchmark",
+  "Error affecting service:": "Erreur pendant l'action sur le service :",
+  "Error force reinstalling service:": "Erreur pendant la réinstallation forcée du service :",
+  "Error installing service:": "Erreur pendant l'installation du service :"
 }

@@ -58,5 +58,8 @@
   "Base URL": "URL de base",
   "Add Library": "Ajouter la bibliothèque",
   "eng": "fra",
-  "en-US": "fr-FR"
+  "en-US": "fr-FR",
+  "Error downloading file:": "Erreur pendant le téléchargement du fichier :",
+  "Error downloading tier resources:": "Erreur pendant le téléchargement des ressources du niveau :",
+  "Error selecting Wikipedia:": "Erreur pendant la sélection de Wikipédia :"
 }

@@ -41,5 +41,10 @@
   "Actions": "Actions",
   "Are you sure you want to": "Voulez-vous vraiment",
   "@jsxexpr stop": "arrêter",
-  "@jsxexpr start": "démarrer"
+  "@jsxexpr start": "démarrer",
+  "Error checking for updates:": "Erreur pendant la recherche de mises à jour :",
+  "Error installing service:": "Erreur pendant l'installation du service :",
+  "Error affecting service {0}:": "Erreur pendant l'action sur le service {0} :",
+  "Error force reinstalling service {0}:": "Erreur pendant la réinstallation forcée du service {0} :",
+  "Error updating service {0}:": "Erreur pendant la mise à jour du service {0} :"
 }
