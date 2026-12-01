@@ -12,5 +12,8 @@
   "Unhandled promise rejection in worker process: {0}": "Rejet de promesse non géré dans le processus exécutant : {0}",
   "SIGTERM received. Shutting down workers...": "SIGTERM reçu. Arrêt des exécutants...",
   "All workers shut down gracefully.": "Tous les exécutants se sont arrêtés proprement.",
-  "No handler found for job: {0}": "Aucun gestionnaire trouvé pour la tâche : {0}"
+  "No handler found for job: {0}": "Aucun gestionnaire trouvé pour la tâche : {0}",
+  "Queue name to process": "Nom de la file à traiter",
+  "Process all queues automatically": "Traite automatiquement toutes les files",
+  "Start processing jobs from the queue": "Démarre le traitement des tâches de la file"
 }

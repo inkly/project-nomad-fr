@@ -6,5 +6,22 @@
   "Eligibility scenarios:": "Scénarios d'éligibilité :",
   "Cap selection scenarios:": "Scénarios de choix sous plafond :",
   "Window scenarios:": "Scénarios de plage horaire :",
-  "All {0} scenarios passed": "Les {0} scénarios sont passés"
+  "All {0} scenarios passed": "Les {0} scénarios sont passés",
+  "Run the built-in deterministic scenario suite and exit": "Exécute la série de scénarios déterministes intégrée, puis quitte",
+  "Ignore the persisted enabled setting and treat as enabled": "Ignore le réglage d'activation enregistré et considère la fonction comme activée",
+  "Override cool-off hours": "Remplace le délai de carence (en heures)",
+  "Override window start (HH:MM)": "Remplace le début de la plage horaire (HH:MM)",
+  "Override window end (HH:MM)": "Remplace la fin de la plage horaire (HH:MM)",
+  "Override per-window data cap in GB (0 = unlimited)": "Remplace le plafond de données par plage horaire, en Go (0 = illimité)",
+  "Override bytes already used this window": "Remplace le nombre d'octets déjà consommés sur cette plage",
+  "Simulate the clock at this ISO timestamp": "Simule l'horloge à cet horodatage ISO",
+  "Dry-run the content auto-update decision pipeline (never dispatches a download)": "Simule la chaîne de décision de mise à jour automatique du contenu (ne lance jamais de téléchargement)",
+  "no available update → not eligible": "aucune mise à jour disponible → non éligible",
+  "inside cool-off → not eligible": "en délai de carence → non éligible",
+  "past cool-off → eligible": "délai de carence passé → éligible",
+  "self-disabled → not eligible": "désactivé automatiquement → non éligible",
+  "under cap selects all": "sous le plafond, tout est retenu",
+  "oversize file → skipped, never selected": "fichier trop volumineux → ignoré, jamais retenu",
+  "over remaining budget → deferred": "au-delà du budget restant → reporté",
+  "unknown size → deferred": "taille inconnue → reporté"
 }

@@ -1,0 +1,19 @@
+{
+  "Benchmark ID to submit (defaults to latest)": "Identifiant du benchmark à envoyer (le dernier par défaut)",
+  "Skip confirmation prompt": "Ne demande pas de confirmation",
+  "No benchmark result found.": "Aucun résultat de benchmark trouvé.",
+  "Run \"node ace benchmark:run\" first to create a benchmark.": "Lancez d'abord \"node ace benchmark:run\" pour créer un benchmark.",
+  "Benchmark {0} has already been submitted.": "Le benchmark {0} a déjà été envoyé.",
+  "=== Data to be submitted ===": "=== Données qui seront envoyées ===",
+  "- Only the information shown above will be submitted": "- Seules les informations ci-dessus seront envoyées",
+  "- No IP addresses, hostnames, or personal data is collected": "- Aucune adresse IP, aucun nom d'hôte, aucune donnée personnelle n'est collecté",
+  "- Submissions are completely anonymous": "- Les envois sont totalement anonymes",
+  "Submission cancelled.": "Envoi annulé.",
+  "Submitting benchmark...": "Envoi du benchmark...",
+  "Benchmark submitted successfully!": "Benchmark envoyé !",
+  "Your percentile: {0}%": "Votre centile : {0}%",
+  "Thank you for contributing to the NOMAD community!": "Merci de contribuer à la communauté NOMAD !",
+  "Submission failed: {0}": "Échec de l'envoi : {0}",
+  "Submit benchmark results to the community repository": "Envoie les résultats de benchmark au dépôt de la communauté",
+  "Do you want to submit this benchmark to the community repository?": "Voulez-vous envoyer ce benchmark au dépôt de la communauté ?"
+}

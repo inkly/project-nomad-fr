@@ -1,0 +1,18 @@
+{
+  "Wipe and re-ingest the corpus into the reserved eval collection": "Efface le corpus et le réindexe dans la collection d'évaluation réservée",
+  "Remove every eval corpus chunk from the vector store": "Supprime tous les segments du corpus d'évaluation de la base vectorielle",
+  "Show the fingerprint and current chunk count": "Affiche l'empreinte et le nombre actuel de segments",
+  "Validate the corpus and goldens only — no Qdrant, no Ollama, no writes": "Valide seulement le corpus et les questions de référence — sans Qdrant, sans Ollama, sans écriture",
+  "Leave application debug logging on (very noisy)": "Laisse actifs les journaux de débogage de l'application (très verbeux)",
+  "Removed {0} eval corpus chunks": "{0} segments du corpus d'évaluation supprimés",
+  "Chunks in KB: {0}": "Segments dans la base de connaissances : {0}",
+  "Corpus is not ingested. Run: node ace eval:corpus --ingest": "Le corpus n'est pas indexé. Lancez : node ace eval:corpus --ingest",
+  "Refusal cases: {0} / {1}": "Cas de refus : {0} / {1}",
+  "Documents no golden references: {0}": "Documents qu'aucune question de référence ne cite : {0}",
+  "Rebuilding the eval corpus (user content is never touched)...": "Reconstruction du corpus d'évaluation (le contenu de l'utilisateur n'est jamais touché)...",
+  "Removed {0} chunks from the previous ingest": "{0} segments de l'indexation précédente supprimés",
+  "Ingested {0} documents into {1} chunks": "{0} documents indexés en {1} segments",
+  "{0} document(s) failed to ingest:": "{0} document(s) n'ont pas pu être indexés :",
+  "The corpus is incomplete — results from this state are not comparable.": "Le corpus est incomplet — les résultats obtenus dans cet état ne sont pas comparables.",
+  "Manage the frozen RAG evaluation corpus (ingest, reset, status, check)": "Gère le corpus figé d'évaluation RAG (ingest, reset, status, check)"
+}

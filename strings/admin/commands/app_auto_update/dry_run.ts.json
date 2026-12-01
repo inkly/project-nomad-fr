@@ -4,5 +4,15 @@
   "No apps are opted into auto-update.": "Aucune application n'a activé la mise à jour automatique.",
   "Eligibility scenarios:": "Scénarios d'éligibilité :",
   "Window scenarios:": "Scénarios de plage horaire :",
-  "All {0} scenarios passed": "Les {0} scénarios sont passés"
+  "All {0} scenarios passed": "Les {0} scénarios sont passés",
+  "Run the built-in deterministic scenario suite and exit": "Exécute la série de scénarios déterministes intégrée, puis quitte",
+  "Dry-run the app auto-update decision logic (never triggers an update)": "Simule la logique de décision de mise à jour automatique des applications (ne déclenche jamais de mise à jour)",
+  "no update → not eligible": "pas de mise à jour → non éligible",
+  "major bump → not eligible": "saut de version majeure → non éligible",
+  "minor newer inside cool-off → not eligible": "version mineure plus récente, en délai de carence → non éligible",
+  "minor newer past cool-off → eligible": "version mineure plus récente, délai de carence passé → éligible",
+  "null first-seen → not eligible": "première détection absente → non éligible",
+  "self-disabled → not eligible": "désactivé automatiquement → non éligible",
+  ":latest pinned → not eligible": "figé sur :latest → non éligible",
+  "cool-off 0 applies immediately": "un délai de carence de 0 s'applique tout de suite"
 }

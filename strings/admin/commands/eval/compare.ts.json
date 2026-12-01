@@ -1,0 +1,17 @@
+{
+  "Baseline report JSON (or the report to promote, with --promote)": "Rapport JSON de référence (ou rapport à promouvoir, avec --promote)",
+  "Current report JSON": "Rapport JSON actuel",
+  "Regression tolerance per metric (default: 0.02)": "Tolérance de régression par mesure (par défaut : 0.02)",
+  "Promote the given report to a committed baseline under this name, then exit": "Promeut le rapport donné en référence enregistrée sous ce nom, puis quitte",
+  "Print the full metric table, not just the regressions": "Affiche le tableau complet des mesures, pas seulement les régressions",
+  "Promoted to baseline: {0}": "Promu en référence : {0}",
+  "Corpus fingerprint: {0}": "Empreinte du corpus : {0}",
+  "Commit this file so the whole team gates against the same numbers.": "Enregistrez ce fichier dans le dépôt pour que toute l'équipe se mesure aux mêmes chiffres.",
+  "Two report paths are required (or use --promote=<name> with one).": "Deux chemins de rapport sont nécessaires (ou --promote=<nom> avec un seul).",
+  "Reports are not comparable:": "Les rapports ne sont pas comparables :",
+  "Current report was produced from a dirty working tree.": "Le rapport actuel a été produit à partir d'un arbre de travail modifié.",
+  "No metric moved outside the tolerance band.": "Aucune mesure n'est sortie de la marge de tolérance.",
+  "{0} metric(s) regressed beyond the {1} tolerance.": "{0} mesure(s) en régression au-delà de la tolérance de {1}.",
+  "No regressions. {0} metric(s) improved beyond tolerance.": "Aucune régression. {0} mesure(s) en progrès au-delà de la tolérance.",
+  "Diff an eval report against a baseline; exits non-zero on regression": "Compare un rapport d'évaluation à une référence ; code de sortie non nul en cas de régression"
+}

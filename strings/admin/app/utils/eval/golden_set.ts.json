@@ -1,0 +1,13 @@
+{
+  "{0}: not valid JSON — {1}": "{0} : JSON invalide — {1}",
+  "{0}: \"id\" must be a non-empty string": "{0} : \"id\" doit être une chaîne non vide",
+  "{0}: duplicate id \"{1}\"": "{0} : identifiant en double \"{1}\"",
+  "{0}: \"query\" must be a non-empty string": "{0} : \"query\" doit être une chaîne non vide",
+  "{0}: \"{1}\" must be an array of strings": "{0} : \"{1}\" doit être un tableau de chaînes",
+  "{0}: invalid regex {1} — {2}": "{0} : expression régulière invalide {1} — {2}",
+  "{0}: \"turns\" must be an array of {role: user|assistant, content}": "{0} : \"turns\" doit être un tableau de {role: user|assistant, content}",
+  "{0}: \"{1}\" expects a refusal but also lists relevant documents — one of those is wrong": "{0} : \"{1}\" attend un refus mais liste aussi des documents pertinents — l'un des deux est faux",
+  "{0}: \"{1}\" lists no relevant documents and does not expect a refusal — it can never be scored": "{0} : \"{1}\" ne liste aucun document pertinent et n'attend pas de refus — impossible à noter",
+  "{0}: no goldens found": "{0} : aucune question de référence trouvée",
+  "goldens reference documents that are not in the corpus: {0}": "des questions de référence citent des documents absents du corpus : {0}"
+}

@@ -23,9 +23,9 @@ puis publie l'image et la branche `dist`. Il n'y a donc jamais de fusion à fair
 - les réglages par défaut : bibliothèque Kiwix filtrée sur le français, dates au format français,
   assistant IA qui répond en français, mises à jour tirées de ce dépôt (`replace.json`).
 
-Les journaux techniques et les messages d'erreur internes sont traduits aussi (`strings/`, `scripts.json`). Restent en anglais, volontairement :
-la quinzaine de messages d'erreur que le code compare entre eux (« not found », « timed out », « job already exists »…) et les outils de
-développement (`commands/eval`, `commands/benchmark`, jeux de questions d'évaluation).
+Les journaux techniques, les messages d'erreur internes et les outils de développement en ligne de commande sont traduits aussi
+(`strings/`, `scripts.json`). Restent en anglais, volontairement, la quinzaine de messages d'erreur que le code compare entre eux
+(« not found », « timed out », « job already exists »…) et quelques libellés de tableaux des outils d'évaluation.
 
 ## Installer
 

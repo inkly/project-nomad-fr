@@ -1,0 +1,10 @@
+{
+  "Show only the latest result": "Affiche seulement le dernier résultat",
+  "Output format (table, json)": "Format de sortie (table, json)",
+  "Show specific benchmark by ID": "Affiche un benchmark précis par son identifiant",
+  "No benchmark results found.": "Aucun résultat de benchmark trouvé.",
+  "Run \"node ace benchmark:run\" to create a benchmark.": "Lancez \"node ace benchmark:run\" pour créer un benchmark.",
+  "Total results: {0}": "Nombre de résultats : {0}",
+  "Failed to retrieve results: {0}": "Échec de la récupération des résultats : {0}",
+  "Display benchmark results": "Affiche les résultats de benchmark"
+}

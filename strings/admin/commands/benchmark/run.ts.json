@@ -1,0 +1,15 @@
+{
+  "Run system benchmarks only (CPU, memory, disk)": "Lance seulement les benchmarks système (processeur, mémoire, disque)",
+  "Run AI benchmark only": "Lance seulement le benchmark IA",
+  "Submit results to repository after completion": "Envoie les résultats au dépôt une fois terminé",
+  "Running system benchmarks (CPU, memory, disk)...": "Benchmarks système en cours (processeur, mémoire, disque)...",
+  "Running full benchmark suite...": "Série complète de benchmarks en cours...",
+  "Benchmark completed!": "Benchmark terminé !",
+  "AI Time to First Token: {0} ms": "Délai de l'IA avant le premier jeton : {0} ms",
+  "Submitting results to repository...": "Envoi des résultats au dépôt...",
+  "Results submitted! Repository ID: {0}": "Résultats envoyés ! Identifiant dans le dépôt : {0}",
+  "Your percentile: {0}%": "Votre centile : {0}%",
+  "Failed to submit: {0}": "Échec de l'envoi : {0}",
+  "Benchmark failed: {0}": "Échec du benchmark : {0}",
+  "Run system and/or AI benchmarks to measure server performance": "Lance les benchmarks système et/ou IA pour mesurer les performances du serveur"
+}

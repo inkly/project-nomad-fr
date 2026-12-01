@@ -1,0 +1,19 @@
+{
+  "Comma-separated Ollama model names": "Noms de modèles Ollama séparés par des virgules",
+  "Repeats per question (default: 1 — the matrix is already long)": "Répétitions par question (par défaut : 1 — la matrice est déjà longue)",
+  "Limit to the first N goldens": "Limite aux N premières questions de référence",
+  "Only run goldens carrying this tag": "Ne lance que les questions de référence portant cette étiquette",
+  "Write the table to tests/eval/baselines/<fingerprint>/matrix.json": "Écrit le tableau dans tests/eval/baselines/<empreinte>/matrix.json",
+  "Leave application debug logging on (very noisy)": "Laisse actifs les journaux de débogage de l'application (très verbeux)",
+  "--models is required, e.g. --models=llama3.2:latest,llama3:8b": "--models est obligatoire, par exemple --models=llama3.2:latest,llama3:8b",
+  "Running oracle and e2e for each model. This takes a while.": "Lancement d'oracle et d'e2e pour chaque modèle. Cela prend un moment.",
+  "{0} question(s) errored in {1}": "{0} question(s) en erreur dans {1}",
+  "Capability table written: {0}": "Tableau des capacités écrit : {0}",
+  "Commit it — this is the reference a support triage compares against.": "Enregistrez-le dans le dépôt — c'est la référence à laquelle se compare un diagnostic d'assistance.",
+  "=== Capability matrix ===": "=== Matrice des capacités ===",
+  "oracle = correctness with perfect context (the model's ceiling)": "oracle = justesse avec un contexte parfait (le plafond du modèle)",
+  "e2e = correctness with real retrieval (what a user gets)": "e2e = justesse avec la vraie recherche (ce qu'obtient un utilisateur)",
+  "ret.cost = oracle - e2e (what imperfect retrieval costs this model)": "ret.cost = oracle - e2e (ce qu'une recherche imparfaite coûte à ce modèle)",
+  "leakage = rate of narrating retrieval; lower is better": "leakage = part des réponses qui racontent la recherche ; plus bas, c'est mieux",
+  "Score several models side by side to build the capability reference table": "Note plusieurs modèles côte à côte pour bâtir le tableau de référence des capacités"
+}
