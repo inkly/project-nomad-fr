@@ -46,6 +46,10 @@ doivent être publiques (GitHub → Packages → Package settings → Change vis
 
 ## Suivre le projet d'origine
 
+Numéros de version : la première publication d'une version d'origine garde son numéro (`v1.35.2`) ; chaque publication
+suivante de la couche sort une révision française (`v1.35.2.1`, `v1.35.2.2`…), que la mise à jour intégrée de NOMAD propose
+aux installations existantes. La mise à jour du catalogue des cartes ne crée pas de révision (NOMAD le relit en ligne).
+
 La tâche tourne chaque nuit et publie toute nouvelle version stable. Son résumé liste :
 
 - `PÉRIMÉ` : un texte anglais a changé en amont, sa traduction n'est plus appliquée ;

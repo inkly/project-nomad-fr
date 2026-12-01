@@ -52,5 +52,6 @@ jobs:
           git commit -q -m "Cartes : catalogue mis à jour automatiquement" -- overlay/collections/maps.json
           git push
           # Un push fait avec le jeton de la tâche ne déclenche pas les autres tâches : on lance la publication explicitement.
-          gh workflow run publier.yml
+          # Sans nouvelle révision : NOMAD relit le catalogue des cartes en ligne, il n'y a rien à réinstaller.
+          gh workflow run publier.yml -f revision=false
           echo "Catalogue mis à jour, publication relancée." | tee -a "$GITHUB_STEP_SUMMARY"

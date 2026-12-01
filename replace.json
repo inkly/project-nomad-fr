@@ -263,5 +263,12 @@
     ],
     "from": "const filename = 'wikipedia_en_100_mini_2026-01.zim'",
     "to": "const filename = 'wikipedia_fr_top_mini_2026-10.zim'"
+  },
+  {
+    "files": [
+      "admin/app/services/auto_update_service.ts"
+    ],
+    "from": "const SEMVER_TAG = /^\\d+\\.\\d+\\.\\d+$/",
+    "to": "const SEMVER_TAG = /^\\d+\\.\\d+\\.\\d+(\\.\\d+)?$/"
   }
 ]

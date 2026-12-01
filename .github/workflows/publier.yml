@@ -3,7 +3,9 @@ name: Publier la version française
 # Récupère une version du projet d'origine, applique la couche française, puis publie :
 #   - la branche `dist` (arbre traduit : scripts d'installation et catalogues servis en brut)
 #   - les images ghcr.io/<compte>/project-nomad-fr et ...-fr-sidecar-updater
-#   - une release GitHub du même numéro (c'est elle que la mise à jour intégrée consulte)
+#   - une release GitHub (c'est elle que la mise à jour intégrée consulte). La première publication d'une version
+#     d'origine garde son numéro (v1.35.2) ; chaque publication suivante sort une révision française v1.35.2.1, v1.35.2.2…
+#     Un quatrième nombre, et non un suffixe « -fr1 » : NOMAD prend tout numéro à tiret pour une préversion et l'ignore.
 on:
   workflow_dispatch:
     inputs:
@@ -11,6 +13,11 @@ on:
         description: "Version d'origine à publier (ex. v1.35.2). Vide = dernière version stable."
         required: false
         type: string
+      revision:
+        description: "Sortir une nouvelle révision française (v1.35.2.1, .2…), proposée comme mise à jour aux installations existantes."
+        required: false
+        type: boolean
+        default: true
   schedule:
     - cron: '17 4 * * *'
   push:
@@ -37,6 +44,7 @@ jobs:
         id: v
         env:
           INPUT_TAG: ${{ inputs.tag }}
+          REVISION: ${{ inputs.revision }}
         run: |
           TAG="$INPUT_TAG"
           if [ -z "$TAG" ]; then
@@ -45,10 +53,23 @@ jobs:
           fi
           case "$TAG" in v[0-9]*) ;; *) echo "Version invalide : $TAG"; exit 1 ;; esac
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
-          echo "version=${TAG#v}" >> "$GITHUB_OUTPUT"
           echo "owner=$(echo "$GITHUB_REPOSITORY_OWNER" | tr '[:upper:]' '[:lower:]')" >> "$GITHUB_OUTPUT"
+          # Dernière release française de cette version d'origine : v1.35.2, puis v1.35.2.1, v1.35.2.2…
+          DERNIERE=$(gh release list -R "$GITHUB_REPOSITORY" --limit 200 --json tagName -q '.[].tagName' | grep -E "^${TAG//./[.]}([.][0-9]+)?$" | sort -V | tail -1 || true)
+          if [ -z "$DERNIERE" ]; then
+            FR="$TAG"
+          elif [ "$REVISION" = false ]; then
+            # Même révision : les images et la branche dist sont rafraîchies sans proposer de mise à jour.
+            FR="$DERNIERE"
+          else
+            N="${DERNIERE#"$TAG"}"; N="${N#.}"
+            FR="$TAG.$(( ${N:-0} + 1 ))"
+          fi
+          echo "frtag=$FR" >> "$GITHUB_OUTPUT"
+          echo "version=${FR#v}" >> "$GITHUB_OUTPUT"
+          echo "Version d'origine $TAG, version française $FR" | tee -a "$GITHUB_STEP_SUMMARY"
           # La tâche planifiée ne republie pas une version déjà sortie.
-          if [ "$GITHUB_EVENT_NAME" = schedule ] && gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ -n "$DERNIERE" ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
 
@@ -82,7 +103,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -q -m "Project NOMAD FR ${{ steps.v.outputs.tag }} (couche ${GITHUB_SHA::7})"
+          git commit -q -m "Project NOMAD FR ${{ steps.v.outputs.frtag }} (couche ${GITHUB_SHA::7})"
           git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" dist
 
       - uses: docker/login-action@v4
@@ -100,7 +121,7 @@ jobs:
           push: true
           tags: |
             ghcr.io/${{ steps.v.outputs.owner }}/project-nomad-fr:${{ steps.v.outputs.version }}
-            ghcr.io/${{ steps.v.outputs.owner }}/project-nomad-fr:${{ steps.v.outputs.tag }}
+            ghcr.io/${{ steps.v.outputs.owner }}/project-nomad-fr:${{ steps.v.outputs.frtag }}
             ghcr.io/${{ steps.v.outputs.owner }}/project-nomad-fr:latest
           build-args: |
             VERSION=${{ steps.v.outputs.version }}
@@ -120,7 +141,8 @@ jobs:
         if: steps.v.outputs.skip != 'true'
         run: |
           TAG="${{ steps.v.outputs.tag }}"
-          if ! gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target dist --title "$TAG" \
-              --notes "Version française de Project NOMAD $TAG. Notes de version d'origine (en anglais) : https://github.com/Crosstalk-Solutions/project-nomad/releases/tag/$TAG"
+          FR="${{ steps.v.outputs.frtag }}"
+          if ! gh release view "$FR" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$FR" -R "$GITHUB_REPOSITORY" --target dist --title "$FR" --latest \
+              --notes "Version française de Project NOMAD $TAG (couche ${GITHUB_SHA::7}). Notes de version d'origine (en anglais) : https://github.com/Crosstalk-Solutions/project-nomad/releases/tag/$TAG"
           fi
