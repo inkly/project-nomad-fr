@@ -1,0 +1,56 @@
+name: Mettre à jour le catalogue des cartes
+
+# Chaque nuit : regarde la dernière release de project-nomad-fr-cartes. Si elle est complète et plus récente que le
+# catalogue, régénère overlay/collections/maps.json, l'enregistre et relance la publication de la version française.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 3 * * *'
+
+permissions:
+  contents: write
+  actions: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  CARTES: inkly/project-nomad-fr-cartes
+
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Régénérer le catalogue
+        run: |
+          TAG=$(gh release view -R "$CARTES" --json tagName -q .tagName)
+          DATE="${TAG#cartes-}"
+          echo "Dernière release de cartes : $TAG" | tee -a "$GITHUB_STEP_SUMMARY"
+          # tailles.json n'est attaché qu'à la fin d'une découpe réussie : son absence veut dire « pas encore prête ».
+          if ! gh release download "$TAG" -R "$CARTES" -p tailles.json; then
+            echo "tailles.json absent : release en cours de construction, rien à faire." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python3 cartes.py tailles.json "$DATE" | tee -a "$GITHUB_STEP_SUMMARY"
+          rm tailles.json
+
+      - name: Vérifier que chaque carte du catalogue se télécharge
+        run: |
+          git diff --quiet -- overlay/collections/maps.json && exit 0
+          jq -r '[.collections[].resources[].url] | unique[]' overlay/collections/maps.json | while read -r url; do
+            curl -fsSIL -o /dev/null "$url" || { echo "Carte inaccessible : $url"; exit 1; }
+          done
+
+      - name: Enregistrer et republier
+        run: |
+          if git diff --quiet -- overlay/collections/maps.json; then
+            echo "Catalogue déjà à jour." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Cartes : catalogue mis à jour automatiquement" -- overlay/collections/maps.json
+          git push
+          # Un push fait avec le jeton de la tâche ne déclenche pas les autres tâches : on lance la publication explicitement.
+          gh workflow run publier.yml
+          echo "Catalogue mis à jour, publication relancée." | tee -a "$GITHUB_STEP_SUMMARY"

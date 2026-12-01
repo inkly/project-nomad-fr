@@ -14,7 +14,8 @@ puis publie l'image et la branche `dist`. Il n'y a donc jamais de fusion à fair
 - les fiches de situations et de remèdes de la référence médicaments (`strings/admin/app/data/`) ;
 - les contenus proposés par défaut : Wikipédia en français et catalogue Kiwix francophone (`overlay/collections/`) ;
 - les cartes proposées : régions de France métropolitaine, outre-mer et pays voisins, hébergées dans
-  [project-nomad-fr-cartes](https://github.com/inkly/project-nomad-fr-cartes) (`overlay/collections/maps.json`) ;
+  [project-nomad-fr-cartes](https://github.com/inkly/project-nomad-fr-cartes) ; le catalogue (`overlay/collections/maps.json`) est régénéré
+  chaque nuit par `cartes.py` quand une nouvelle release de cartes est complète (tâche « Mettre à jour le catalogue des cartes ») ;
 - la référence médicaments : notices officielles françaises (ANSM) à la place des notices américaines, reconditionnées dans
   [project-nomad-fr-medicaments](https://github.com/inkly/project-nomad-fr-medicaments) (`replace.json`, termes de recherche
   par situation dans `strings/admin/app/data/conditions.ts.json`) ;
