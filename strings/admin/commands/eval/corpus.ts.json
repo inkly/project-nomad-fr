@@ -14,5 +14,8 @@
   "Ingested {0} documents into {1} chunks": "{0} documents indexés en {1} segments",
   "{0} document(s) failed to ingest:": "{0} document(s) n'ont pas pu être indexés :",
   "The corpus is incomplete — results from this state are not comparable.": "Le corpus est incomplet — les résultats obtenus dans cet état ne sont pas comparables.",
-  "Manage the frozen RAG evaluation corpus (ingest, reset, status, check)": "Gère le corpus figé d'évaluation RAG (ingest, reset, status, check)"
+  "Manage the frozen RAG evaluation corpus (ingest, reset, status, check)": "Gère le corpus figé d'évaluation RAG (ingest, reset, status, check)",
+  "Fingerprint: {0}": "Empreinte : {0}",
+  "Goldens: {0}": "Cas de référence : {0}",
+  "Corpus OK: {0} documents, {1} goldens": "Corpus valide : {0} documents, {1} cas de référence"
 }

@@ -1,5 +1,6 @@
 {
   "[AppAutoUpdateJob] Evaluating app auto-updates...": "[AppAutoUpdateJob] Évaluation des mises à jour automatiques des applications...",
   "[AppAutoUpdateJob] App auto-update evaluation scheduled with cron: 0 * * * *": "[AppAutoUpdateJob] Évaluation des mises à jour automatiques des applications planifiée (cron : 0 * * * *)",
-  "[AppAutoUpdateJob] Dispatched ad-hoc app auto-update evaluation job {0}": "[AppAutoUpdateJob] Tâche ponctuelle d'évaluation des mises à jour automatiques des applications lancée : {0}"
+  "[AppAutoUpdateJob] Dispatched ad-hoc app auto-update evaluation job {0}": "[AppAutoUpdateJob] Tâche ponctuelle d'évaluation des mises à jour automatiques des applications lancée : {0}",
+  "[AppAutoUpdateJob] {0} updated: {1}": "[AppAutoUpdateJob] {0} mise(s) à jour : {1}"
 }

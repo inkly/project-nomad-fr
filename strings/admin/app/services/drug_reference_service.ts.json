@@ -16,5 +16,8 @@
   "[DrugReferenceService] TRUNCATE drug_labels failed: {0}": "[DrugReferenceService] échec de TRUNCATE drug_labels : {0}",
   "[DrugReferenceService] clearing KV markers failed: {0}": "[DrugReferenceService] échec de l'effacement des marqueurs KV : {0}",
   "[DrugReferenceService] deleted installed_resources dataset row": "[DrugReferenceService] ligne du jeu de données supprimée de installed_resources",
-  "[DrugReferenceService] deleting install row failed: {0}": "[DrugReferenceService] échec de la suppression de la ligne d'installation : {0}"
+  "[DrugReferenceService] deleting install row failed: {0}": "[DrugReferenceService] échec de la suppression de la ligne d'installation : {0}",
+  "(current={0} → latest={1});": "(actuelle={0} → dernière={1}) ;",
+  "@call:logger.info none": "aucune",
+  "[DrugReferenceService] obliterate {0} failed: {1}": "[DrugReferenceService] échec de la purge de {0} : {1}"
 }

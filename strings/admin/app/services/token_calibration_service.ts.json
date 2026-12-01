@@ -1,4 +1,6 @@
 {
   "[TokenCalibration] Could not read stored ratios, starting fresh: {0}": "[TokenCalibration] Impossible de lire les ratios enregistrés, on repart de zéro : {0}",
-  "[TokenCalibration] Failed to persist ratios: {0}": "[TokenCalibration] Échec de l'enregistrement des ratios : {0}"
+  "[TokenCalibration] Failed to persist ratios: {0}": "[TokenCalibration] Échec de l'enregistrement des ratios : {0}",
+  "[TokenCalibration] {0}: estimated {1}, actual {2}": "[TokenCalibration] {0} : estimé {1}, réel {2}",
+  "(observed {0}, ratio {1})": "(observé {0}, rapport {1})"
 }

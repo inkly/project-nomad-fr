@@ -39,5 +39,6 @@
   "Failed to dispatch extract job": "Échec du lancement de la tâche d'extraction",
   "maxzoom must be an integer in [{0}, {1}]": "maxzoom doit être un entier dans [{0}, {1}]",
   "The world basemap cannot be deleted": "Le fond de carte mondial ne peut pas être supprimé",
-  "Base styles file not found in storage/maps": "Fichier de styles de base introuvable dans storage/maps"
+  "Base styles file not found in storage/maps": "Fichier de styles de base introuvable dans storage/maps",
+  "(countries=[{0}] maxzoom={1} est={2} bytes)": "(pays=[{0}] zoom_max={1} estimation={2} octets)"
 }

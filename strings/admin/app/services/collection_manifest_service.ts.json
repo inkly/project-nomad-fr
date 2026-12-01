@@ -10,5 +10,6 @@
   "Parsed ZIM filename:": "Nom de fichier ZIM analysé :",
   "[CollectionManifestService] Error reconciling ZIM files:": "[CollectionManifestService] Erreur pendant le rapprochement des fichiers ZIM :",
   "[CollectionManifestService] Error reconciling map files:": "[CollectionManifestService] Erreur pendant le rapprochement des fichiers de carte :",
-  "[CollectionManifestService] Reconciled {0} ZIM files, {1} map files": "[CollectionManifestService] {0} fichiers ZIM et {1} fichiers de carte rapprochés"
+  "[CollectionManifestService] Reconciled {0} ZIM files, {1} map files": "[CollectionManifestService] {0} fichiers ZIM et {1} fichiers de carte rapprochés",
+  "RECONCILING FILESYSTEM MANIFESTS...": "RAPPROCHEMENT DES MANIFESTES AVEC LES FICHIERS..."
 }

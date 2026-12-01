@@ -2,5 +2,6 @@
   "[DrugInstallRowProvider] Could not read drug queues ({0}) — treating as in flight.": "[DrugInstallRowProvider] Impossible de lire les files des médicaments ({0}) — considérées comme en cours.",
   "[DrugInstallRowProvider] No backfill needed: {0}.": "[DrugInstallRowProvider] Aucun rattrapage nécessaire : {0}.",
   "[DrugInstallRowProvider] {0} drug labels were ingested without an installed_resources row.": "[DrugInstallRowProvider] {0} notices de médicaments ont été indexées sans ligne installed_resources.",
-  "[DrugInstallRowProvider] Backfill check failed: {0}": "[DrugInstallRowProvider] Échec de la vérification de rattrapage : {0}"
+  "[DrugInstallRowProvider] Backfill check failed: {0}": "[DrugInstallRowProvider] Échec de la vérification de rattrapage : {0}",
+  "Backfilled {0} (version={1}, collection_ref={2}).": "Rattrapage fait : {0} (version={1}, collection_ref={2})."
 }

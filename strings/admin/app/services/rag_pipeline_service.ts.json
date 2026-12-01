@@ -9,5 +9,7 @@
   "[RAG] Model \"{0}\" broke the query grammar; falling back to the user message": "[RAG] Le modèle \"{0}\" n'a pas respecté la grammaire de la requête ; repli sur le message de l'utilisateur",
   "[RAG] Model \"{0}\" produced no query text; falling back to the user message": "[RAG] Le modèle \"{0}\" n'a produit aucun texte de requête ; repli sur le message de l'utilisateur",
   "[RAG] Query rewritten: \"{0}\"": "[RAG] Requête réécrite : \"{0}\"",
-  "[RAG] Query rewriting failed: {0}": "[RAG] Échec de la réécriture de la requête : {0}"
+  "[RAG] Query rewriting failed: {0}": "[RAG] Échec de la réécriture de la requête : {0}",
+  "(window {0}); dropped {1} turn(s),": "(fenêtre {0}) ; {1} échange(s) retiré(s),",
+  "{0} chunk(s){1}": "{0} segment(s){1}"
 }

@@ -9,5 +9,6 @@
   "[RunExtractPmtilesJob] Pruned orphan pmtiles {0}": "[RunExtractPmtilesJob] Fichier pmtiles orphelin supprimé : {0}",
   "[RunExtractPmtilesJob] Failed to prune orphan {0}: {1}": "[RunExtractPmtilesJob] Échec de la suppression de l'orphelin {0} : {1}",
   "[RunExtractPmtilesJob] Directory scan for orphans failed: {0}": "[RunExtractPmtilesJob] Échec de l'analyse du dossier à la recherche d'orphelins : {0}",
-  "pmtiles extract exited with code {0}": "pmtiles extract s'est terminé avec le code {0}"
+  "pmtiles extract exited with code {0}": "pmtiles extract s'est terminé avec le code {0}",
+  "maxzoom={0} out={1}": "zoom_max={0} sortie={1}"
 }

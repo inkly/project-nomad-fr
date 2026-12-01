@@ -24,5 +24,14 @@
   "draft releases ignored": "versions en brouillon ignorées",
   "malformed tag with injection chars → ignored (M2)": "étiquette malformée avec caractères d'injection → ignorée (M2)",
   "dev build never updates": "une version de développement ne se met jamais à jour",
-  "cool-off of 0 applies immediately": "un délai de carence de 0 s'applique tout de suite"
+  "cool-off of 0 applies immediately": "un délai de carence de 0 s'applique tout de suite",
+  "Enabled : {0}": "Activée : {0}",
+  "Window : {0}-{1}": "Plage : {0}-{1}",
+  "(currently {0})": "(actuellement {0})",
+  "@call:this.logger.log inside": "dedans",
+  "@call:this.logger.log outside": "dehors",
+  "(published": "(publiée",
+  "Pre-flight : ok": "Vérifications : ok",
+  "Pre-flight : BLOCKED": "Vérifications : BLOQUÉ",
+  "{0} scenario(s) failed, {1} passed": "{0} scénario(s) en échec, {1} réussi(s)"
 }

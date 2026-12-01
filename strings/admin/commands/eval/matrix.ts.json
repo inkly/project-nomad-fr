@@ -15,5 +15,9 @@
   "e2e = correctness with real retrieval (what a user gets)": "e2e = justesse avec la vraie recherche (ce qu'obtient un utilisateur)",
   "ret.cost = oracle - e2e (what imperfect retrieval costs this model)": "ret.cost = oracle - e2e (ce qu'une recherche imparfaite coûte à ce modèle)",
   "leakage = rate of narrating retrieval; lower is better": "leakage = part des réponses qui racontent la recherche ; plus bas, c'est mieux",
-  "Score several models side by side to build the capability reference table": "Note plusieurs modèles côte à côte pour bâtir le tableau de référence des capacités"
+  "Score several models side by side to build the capability reference table": "Note plusieurs modèles côte à côte pour bâtir le tableau de référence des capacités",
+  "Corpus {0} · {1} goldens · {2} models · repeats={3}": "Corpus {0} · {1} cas de référence · {2} modèles · répétitions={3}",
+  "{0} correctness={1} refusal={2} ({3}s)": "{0} exactitude={1} refus={2} ({3}s)",
+  "failed: {0}": "échec : {0}",
+  "{0} ERROR: {1}": "{0} ERREUR : {1}"
 }

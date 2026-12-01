@@ -44,5 +44,15 @@
   "@call:verdict Reranking": "Le reclassement",
   "@call:verdict Source diversity": "La diversité des sources",
   "(top final={0} semantic={1})": "(meilleur : final={0} sémantique={1})",
-  "(dirty tree)": "(arbre modifié)"
+  "(dirty tree)": "(arbre modifié)",
+  "Corpus {0} · {1} chunks · {2} goldens": "Corpus {0} · {1} segments · {2} cas de référence",
+  "Params: topK={0} threshold={1}": "Paramètres : topK={0} seuil={1}",
+  "=== By tag ===": "=== Par étiquette ===",
+  "=== Misses ===": "=== Manqués ===",
+  "wanted: {0}": "attendu : {0}",
+  "@call:this.logger.info (none)": "(aucun)",
+  "retrieved: {0}": "trouvé : {0}",
+  "@call:this.logger.info (nothing)": "(rien)",
+  "=== Leaks ===": "=== Fuites ===",
+  "retrieved: {0}{1}": "trouvé : {0}{1}"
 }

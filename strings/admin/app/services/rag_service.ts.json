@@ -130,5 +130,8 @@
   "Unknown error during model download": "Erreur inconnue pendant le téléchargement du modèle",
   "No text chunks generated for embedding.": "Aucun segment de texte produit pour la vectorisation.",
   "Invalid EPUB: no rootfile found in container.xml": "EPUB invalide : aucun rootfile dans container.xml",
-  "Invalid EPUB: OPF file not found at {0}": "EPUB invalide : fichier OPF introuvable dans {0}"
+  "Invalid EPUB: OPF file not found at {0}": "EPUB invalide : fichier OPF introuvable dans {0}",
+  "[RAG] - Structural: [{0}], Content: [{1}]": "[RAG] - Structure : [{0}], Contenu : [{1}]",
+  "[RAG] {0}. Score: {1} (semantic: {2}) - \"{3}...\"": "[RAG] {0}. Score : {1} (sémantique : {2}) - \"{3}...\"",
+  "({0} failed)": "({0} en échec)"
 }

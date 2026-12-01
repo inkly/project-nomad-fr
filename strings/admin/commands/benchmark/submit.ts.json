@@ -15,5 +15,20 @@
   "Thank you for contributing to the NOMAD community!": "Merci de contribuer à la communauté NOMAD !",
   "Submission failed: {0}": "Échec de l'envoi : {0}",
   "Submit benchmark results to the community repository": "Envoie les résultats de benchmark au dépôt de la communauté",
-  "Do you want to submit this benchmark to the community repository?": "Voulez-vous envoyer ce benchmark au dépôt de la communauté ?"
+  "Do you want to submit this benchmark to the community repository?": "Voulez-vous envoyer ce benchmark au dépôt de la communauté ?",
+  "Repository ID: {0}": "Identifiant dans le dépôt : {0}",
+  "Hardware Information:": "Matériel :",
+  "CPU Model: {0}": "Modèle de CPU : {0}",
+  "CPU Cores: {0}": "Cœurs CPU : {0}",
+  "CPU Threads: {0}": "Threads CPU : {0}",
+  "Disk Type: {0}": "Type de disque : {0}",
+  "Benchmark Scores:": "Scores :",
+  "CPU Score: {0}": "Score CPU : {0}",
+  "Memory Score: {0}": "Score mémoire : {0}",
+  "Disk Read: {0}": "Lecture disque : {0}",
+  "Disk Write: {0}": "Écriture disque : {0}",
+  "AI Tokens/sec: {0}": "IA, jetons/s : {0}",
+  "AI TTFT: {0} ms": "IA, délai du premier jeton : {0} ms",
+  "NOMAD Score: {0}": "Score NOMAD : {0}",
+  "Privacy Notice:": "Confidentialité :"
 }

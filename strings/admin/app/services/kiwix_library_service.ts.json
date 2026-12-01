@@ -8,5 +8,6 @@
   "[KiwixLibraryService] Cannot add {0}: file is invalid or corrupted.": "[KiwixLibraryService] Impossible d'ajouter {0} : fichier invalide ou corrompu.",
   "[KiwixLibraryService] Library XML not found, nothing to remove.": "[KiwixLibraryService] Fichier XML de bibliothèque introuvable, rien à retirer.",
   "[KiwixLibraryService] {0} not found in library, nothing to remove.": "[KiwixLibraryService] {0} est absent de la bibliothèque, rien à retirer.",
-  "[KiwixLibraryService] Removed {0} from library XML.": "[KiwixLibraryService] {0} retiré du fichier XML de bibliothèque."
+  "[KiwixLibraryService] Removed {0} from library XML.": "[KiwixLibraryService] {0} retiré du fichier XML de bibliothèque.",
+  "[KiwixLibraryService] Added {0} to library XML.": "[KiwixLibraryService] {0} ajouté au fichier XML de la bibliothèque."
 }

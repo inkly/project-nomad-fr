@@ -24,5 +24,6 @@
   "[OllamaController] Stopped local nomad_ollama (remote Ollama configured)": "[OllamaController] nomad_ollama local arrêté (Ollama distant configuré)",
   "[OllamaController] Failed to stop local nomad_ollama; remote Ollama is still active": "[OllamaController] Impossible d'arrêter le nomad_ollama local ; l'Ollama distant reste actif",
   "[OllamaController] Started local nomad_ollama (remote Ollama cleared)": "[OllamaController] nomad_ollama local démarré (Ollama distant retiré)",
-  "[OllamaController] Failed to start local nomad_ollama on remote clear": "[OllamaController] Impossible de démarrer le nomad_ollama local après le retrait de l'Ollama distant"
+  "[OllamaController] Failed to start local nomad_ollama on remote clear": "[OllamaController] Impossible de démarrer le nomad_ollama local après le retrait de l'Ollama distant",
+  "@call:logger.info unset": "non défini"
 }

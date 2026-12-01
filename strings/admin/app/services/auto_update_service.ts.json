@@ -15,5 +15,7 @@
   "[AutoUpdateService] Auto-update auto-disabled after {0} consecutive failures": "[AutoUpdateService] Mise à jour automatique désactivée après {0} échecs consécutifs",
   "[AutoUpdateService] getStatus eligibility lookup failed: {0}": "[AutoUpdateService] échec de la recherche d'éligibilité de getStatus : {0}",
   "GitHub releases fetch recently failed; backing off": "La récupération des versions GitHub a échoué récemment ; nouvelle tentative différée",
-  "Unexpected response from GitHub releases API": "Réponse inattendue de l'API des versions GitHub"
+  "Unexpected response from GitHub releases API": "Réponse inattendue de l'API des versions GitHub",
+  "[AutoUpdateService] Skipped: {0}": "[AutoUpdateService] Ignorée : {0}",
+  "[AutoUpdateService] Failure {0}/{1}: {2}": "[AutoUpdateService] Échec {0}/{1} : {2}"
 }

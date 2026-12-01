@@ -169,5 +169,6 @@
   "Pre-install action failed: {0}": "Échec de l'action de préinstallation : {0}",
   "Invalid container configuration: {0}": "Configuration de conteneur invalide : {0}",
   "Kiwix service record not found in DB during migration": "Enregistrement du service Kiwix introuvable en base pendant la migration",
-  "recreated container {0}": "conteneur recréé : {0}"
+  "recreated container {0}": "conteneur recréé : {0}",
+  "@call:logger.info none": "aucun"
 }

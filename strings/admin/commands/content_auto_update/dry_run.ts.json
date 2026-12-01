@@ -23,5 +23,16 @@
   "under cap selects all": "sous le plafond, tout est retenu",
   "oversize file → skipped, never selected": "fichier trop volumineux → ignoré, jamais retenu",
   "over remaining budget → deferred": "au-delà du budget restant → reporté",
-  "unknown size → deferred": "taille inconnue → reporté"
+  "unknown size → deferred": "taille inconnue → reporté",
+  "Enabled : {0}": "Activée : {0}",
+  "Window : {0}-{1}": "Plage : {0}-{1}",
+  "(currently {0})": "(actuellement {0})",
+  "@call:this.logger.log inside": "dedans",
+  "@call:this.logger.log outside": "dehors",
+  "@call:this.logger.log bytes": "octets",
+  "@call:this.logger.log unlimited": "illimité",
+  "Eligible : {0}": "Éligibles : {0}",
+  "Skipped (cap) : {0}": "Ignorées (plafond) : {0}",
+  "Deferred (budget): {0}": "Reportées (budget) : {0}",
+  "{0} scenario(s) failed, {1} passed": "{0} scénario(s) en échec, {1} réussi(s)"
 }

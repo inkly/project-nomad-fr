@@ -13,5 +13,9 @@
   "No metric moved outside the tolerance band.": "Aucune mesure n'est sortie de la marge de tolérance.",
   "{0} metric(s) regressed beyond the {1} tolerance.": "{0} mesure(s) en régression au-delà de la tolérance de {1}.",
   "No regressions. {0} metric(s) improved beyond tolerance.": "Aucune régression. {0} mesure(s) en progrès au-delà de la tolérance.",
-  "Diff an eval report against a baseline; exits non-zero on regression": "Compare un rapport d'évaluation à une référence ; code de sortie non nul en cas de régression"
+  "Diff an eval report against a baseline; exits non-zero on regression": "Compare un rapport d'évaluation à une référence ; code de sortie non nul en cas de régression",
+  "baseline {0} ({1}) -> current {2} ({3})": "référence {0} ({1}) -> actuel {2} ({3})",
+  "corpus {0} · tolerance {1}": "corpus {0} · tolérance {1}",
+  "{0} REGRESSED": "{0} EN RÉGRESSION",
+  "{0} improved": "{0} en progrès"
 }

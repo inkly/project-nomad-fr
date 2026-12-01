@@ -14,5 +14,13 @@
   "null first-seen → not eligible": "première détection absente → non éligible",
   "self-disabled → not eligible": "désactivé automatiquement → non éligible",
   ":latest pinned → not eligible": "figé sur :latest → non éligible",
-  "cool-off 0 applies immediately": "un délai de carence de 0 s'applique tout de suite"
+  "cool-off 0 applies immediately": "un délai de carence de 0 s'applique tout de suite",
+  "@call:this.logger.log enabled": "activées",
+  "@call:this.logger.log disabled": "désactivées",
+  "Window : {0}-{1}": "Plage : {0}-{1}",
+  "(currently {0})": "(actuellement {0})",
+  "@call:this.logger.log inside": "dedans",
+  "@call:this.logger.log outside": "dehors",
+  "Opted-in apps:": "Applications inscrites :",
+  "{0} scenario(s) failed, {1} passed": "{0} scénario(s) en échec, {1} réussi(s)"
 }

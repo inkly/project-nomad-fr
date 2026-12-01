@@ -13,5 +13,6 @@
   "[ContentAutoUpdateService] Run complete: {0}": "[ContentAutoUpdateService] Passe terminée : {0}",
   "[ContentAutoUpdateService] Run failed: {0}": "[ContentAutoUpdateService] Échec de la passe : {0}",
   "[ContentAutoUpdateService] Drug dataset freshness check failed: {0}": "[ContentAutoUpdateService] Échec de la vérification de fraîcheur du jeu de données médicaments : {0}",
-  "[ContentAutoUpdateService] Feature auto-disabled after {0} consecutive failures": "[ContentAutoUpdateService] Fonction désactivée automatiquement après {0} échecs consécutifs"
+  "[ContentAutoUpdateService] Feature auto-disabled after {0} consecutive failures": "[ContentAutoUpdateService] Fonction désactivée automatiquement après {0} échecs consécutifs",
+  "[ContentAutoUpdateService] Started {0} → {1}": "[ContentAutoUpdateService] Lancée : {0} → {1}"
 }

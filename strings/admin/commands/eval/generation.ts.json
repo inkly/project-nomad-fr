@@ -43,5 +43,13 @@
   "RAG is not adding anything over the bare model on this set — check that retrieval is actually reaching the prompt.": "Le RAG n'apporte rien de plus que le modèle seul sur ce jeu — vérifiez que la recherche arrive bien jusqu'au prompt.",
   "said forbidden: {0}": "a dit un terme interdit : {0}",
   "narrated retrieval": "a raconté sa recherche",
-  "Score generated answers, with oracle/e2e/noretrieval ablation": "Note les réponses générées, avec ablation oracle/e2e/noretrieval"
+  "Score generated answers, with oracle/e2e/noretrieval ablation": "Note les réponses générées, avec ablation oracle/e2e/noretrieval",
+  "Corpus {0} · {1} goldens · model={2} · repeats={3}": "Corpus {0} · {1} cas de référence · modèle={2} · répétitions={3}",
+  "· style=deterministic (temp 0)": "· style=déterministe (temp 0)",
+  "correctness {0}": "exactitude {0}",
+  "=== Decomposition ===": "=== Décomposition ===",
+  "--- failures ---": "--- échecs ---",
+  "{0} correct={1}/{2} refusal={3}/{4}": "{0} correct={1}/{2} refus={3}/{4}",
+  "missed: {0}": "manqué : {0}",
+  "said: {0}{1}": "réponse : {0}{1}"
 }

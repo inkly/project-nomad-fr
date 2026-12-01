@@ -2,5 +2,7 @@
   "[RAG] Failed to read rag.relevanceCheck, skipping the check: {0}": "[RAG] Échec de la lecture de rag.relevanceCheck, contrôle ignoré : {0}",
   "[RAG] Relevance check on \"{0}\" returned no usable verdict ({1}); keeping all chunks": "[RAG] Le contrôle de pertinence sur \"{0}\" n'a rendu aucun verdict exploitable ({1}) ; tous les segments sont gardés",
   "[RAG] Relevance check on \"{0}\": {1} ({2} chunk(s), {3}ms)": "[RAG] Contrôle de pertinence sur \"{0}\" : {1} ({2} segment(s), {3}ms)",
-  "[RAG] Relevance check on \"{0}\" failed, keeping all chunks: {1}": "[RAG] Échec du contrôle de pertinence sur \"{0}\", tous les segments sont gardés : {1}"
+  "[RAG] Relevance check on \"{0}\" failed, keeping all chunks: {1}": "[RAG] Échec du contrôle de pertinence sur \"{0}\", tous les segments sont gardés : {1}",
+  "@call:logger.debug on topic": "dans le sujet",
+  "@call:logger.debug off topic": "hors sujet"
 }

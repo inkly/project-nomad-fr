@@ -11,5 +11,19 @@
   "Your percentile: {0}%": "Votre centile : {0}%",
   "Failed to submit: {0}": "Échec de l'envoi : {0}",
   "Benchmark failed: {0}": "Échec du benchmark : {0}",
-  "Run system and/or AI benchmarks to measure server performance": "Lance les benchmarks système et/ou IA pour mesurer les performances du serveur"
+  "Run system and/or AI benchmarks to measure server performance": "Lance les benchmarks système et/ou IA pour mesurer les performances du serveur",
+  "Starting {0} benchmark...": "Lancement du test de performance {0}...",
+  "Running AI benchmark...": "Test de performance IA en cours...",
+  "=== Hardware Info ===": "=== Matériel ===",
+  "Cores: {0} physical, {1} threads": "Cœurs : {0} physiques, {1} threads",
+  "Disk Type: {0}": "Type de disque : {0}",
+  "=== Benchmark Scores ===": "=== Scores ===",
+  "CPU Score: {0}": "Score CPU : {0}",
+  "Memory Score: {0}": "Score mémoire : {0}",
+  "Disk Read Score: {0}": "Score lecture disque : {0}",
+  "Disk Write Score: {0}": "Score écriture disque : {0}",
+  "AI Tokens/sec: {0}": "IA, jetons/s : {0}",
+  "AI Model: {0}": "Modèle IA : {0}",
+  "NOMAD Score: {0} / 100": "Score NOMAD : {0} / 100",
+  "Benchmark ID: {0}": "Identifiant du test : {0}"
 }

@@ -1,3 +1,4 @@
 {
-  "[ContentAutoUpdate] {0} auto-disabled after {1} failures": "[ContentAutoUpdate] {0} désactivé automatiquement après {1} échecs"
+  "[ContentAutoUpdate] {0} auto-disabled after {1} failures": "[ContentAutoUpdate] {0} désactivé automatiquement après {1} échecs",
+  "[ContentAutoUpdate] {0} failure {1}/{2}: {3}": "[ContentAutoUpdate] {0} : échec {1}/{2} : {3}"
 }

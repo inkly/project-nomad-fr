@@ -1,5 +1,6 @@
 {
   "[ContentAutoUpdateJob] Evaluating content auto-updates...": "[ContentAutoUpdateJob] Évaluation des mises à jour automatiques du contenu...",
   "[ContentAutoUpdateJob] Content auto-update evaluation scheduled with cron: 0 * * * *": "[ContentAutoUpdateJob] Évaluation des mises à jour automatiques du contenu planifiée (cron : 0 * * * *)",
-  "[ContentAutoUpdateJob] Dispatched ad-hoc content auto-update evaluation job {0}": "[ContentAutoUpdateJob] Tâche ponctuelle d'évaluation des mises à jour automatiques du contenu lancée : {0}"
+  "[ContentAutoUpdateJob] Dispatched ad-hoc content auto-update evaluation job {0}": "[ContentAutoUpdateJob] Tâche ponctuelle d'évaluation des mises à jour automatiques du contenu lancée : {0}",
+  "[ContentAutoUpdateJob] {0} started: {1}": "[ContentAutoUpdateJob] {0} lancée(s) : {1}"
 }

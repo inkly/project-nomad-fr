@@ -32,5 +32,11 @@
   "within {0}s. The downloaded part is likely corrupt": "en {0}s. La partie téléchargée est probablement corrompue",
   "Failed to open zip: {0}": "Impossible d'ouvrir le zip : {0}",
   "Could not open zip entry {0}": "Impossible d'ouvrir l'entrée zip {0}",
-  "updateOrCreateMany timed out after {0}ms (batch of {1} rows) —": "updateOrCreateMany : délai dépassé après {0}ms (lot de {1} lignes) —"
+  "updateOrCreateMany timed out after {0}ms (batch of {1} rows) —": "updateOrCreateMany : délai dépassé après {0}ms (lot de {1} lignes) —",
+  "[IngestDrugDataJob] Part {0} done:": "[IngestDrugDataJob] Partie {0} terminée :",
+  "ingested={0} skipped={1} running_total={2}": "indexées={0} ignorées={1} total_en_cours={2}",
+  "total_ingested={0} total_skipped={1}": "total_indexées={0} total_ignorées={1}",
+  "export_date={0}": "date_export={0}",
+  "[IngestDrugDataJob] part {0}/{1}: batch {2} ok in {3}ms": "[IngestDrugDataJob] partie {0}/{1} : lot {2} écrit en {3}ms",
+  "ingested={0} skipped={1} batches={2}": "indexées={0} ignorées={1} lots={2}"
 }
