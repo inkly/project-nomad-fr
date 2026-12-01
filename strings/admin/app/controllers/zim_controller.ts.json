@@ -12,5 +12,8 @@
   "Custom library added": "Bibliothèque personnalisée ajoutée",
   "Custom library removed": "Bibliothèque personnalisée supprimée",
   "Could not fetch directory listing from the provided URL": "Impossible de récupérer la liste du dossier à l'URL fournie",
-  "[ZimController] Upload failed:": "[ZimController] Échec du téléversement :"
+  "[ZimController] Upload failed:": "[ZimController] Échec du téléversement :",
+  "@compare Maximum of 10 custom libraries allowed": "Dix bibliothèques personnalisées au maximum",
+  "@compare Custom library not found": "Bibliothèque personnalisée introuvable",
+  "loopback or link-local": "de bouclage ou de lien local"
 }

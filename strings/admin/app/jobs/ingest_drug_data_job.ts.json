@@ -31,5 +31,6 @@
   "Ingest stalled: no records parsed from part {0}/{1}": "Indexation bloquée : aucun enregistrement lu dans la partie {0}/{1}",
   "within {0}s. The downloaded part is likely corrupt": "en {0}s. La partie téléchargée est probablement corrompue",
   "Failed to open zip: {0}": "Impossible d'ouvrir le zip : {0}",
-  "Could not open zip entry {0}": "Impossible d'ouvrir l'entrée zip {0}"
+  "Could not open zip entry {0}": "Impossible d'ouvrir l'entrée zip {0}",
+  "updateOrCreateMany timed out after {0}ms (batch of {1} rows) —": "updateOrCreateMany : délai dépassé après {0}ms (lot de {1} lignes) —"
 }

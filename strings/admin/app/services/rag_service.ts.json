@@ -129,5 +129,6 @@
   "Qdrant vector database is offline. Restart the AI Assistant service in Settings to restore the Knowledge Base.": "La base vectorielle Qdrant est hors ligne. Redémarrez le service de l'Assistant IA dans les Réglages pour rétablir la Base de connaissances.",
   "Unknown error during model download": "Erreur inconnue pendant le téléchargement du modèle",
   "No text chunks generated for embedding.": "Aucun segment de texte produit pour la vectorisation.",
-  "Invalid EPUB: no rootfile found in container.xml": "EPUB invalide : aucun rootfile dans container.xml"
+  "Invalid EPUB: no rootfile found in container.xml": "EPUB invalide : aucun rootfile dans container.xml",
+  "Invalid EPUB: OPF file not found at {0}": "EPUB invalide : fichier OPF introuvable dans {0}"
 }

@@ -1,4 +1,5 @@
 {
   "URL must use http or https scheme: {0}": "L'adresse doit utiliser le schéma http ou https : {0}",
-  "URL must not point to the cloud instance metadata endpoint: {0}": "L'adresse ne doit pas viser le point d'accès de métadonnées d'instance cloud : {0}"
+  "URL must not point to the cloud instance metadata endpoint: {0}": "L'adresse ne doit pas viser le point d'accès de métadonnées d'instance cloud : {0}",
+  "Download URL must not point to a loopback or link-local address: {0}": "L'adresse de téléchargement ne doit pas viser une adresse de bouclage ou de lien local : {0}"
 }

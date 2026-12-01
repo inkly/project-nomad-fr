@@ -47,5 +47,6 @@
   "Ollama reported no error but the model is not installed. The download did not complete.": "Ollama n'a signalé aucune erreur, mais le modèle n'est pas installé. Le téléchargement ne s'est pas terminé.",
   "AI client is not initialized.": "Le client d'IA n'est pas initialisé.",
   "Invalid /api/embed response — missing embeddings array": "Réponse de /api/embed invalide — tableau embeddings manquant",
-  "Not an Ollama-compatible /api/tags response": "La réponse de /api/tags n'est pas compatible avec Ollama"
+  "Not an Ollama-compatible /api/tags response": "La réponse de /api/tags n'est pas compatible avec Ollama",
+  "Download cancelled": "Téléchargement annulé"
 }

@@ -57,5 +57,9 @@
   "Failed to fetch Wikipedia options": "Échec de la récupération des options Wikipédia",
   "Invalid Wikipedia option: {0}": "Option Wikipédia invalide : {0}",
   "Selected Wikipedia option has no download URL": "L'option Wikipédia choisie n'a pas d'adresse de téléchargement",
-  "Cannot remove a built-in mirror": "Impossible de retirer un miroir intégré"
+  "Cannot remove a built-in mirror": "Impossible de retirer un miroir intégré",
+  "Maximum of 10 custom libraries allowed": "Dix bibliothèques personnalisées au maximum",
+  "Custom library not found": "Bibliothèque personnalisée introuvable",
+  "Category not found: {0}": "Catégorie introuvable : {0}",
+  "Tier not found: {0}": "Niveau introuvable : {0}"
 }

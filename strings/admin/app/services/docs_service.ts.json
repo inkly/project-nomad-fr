@@ -6,5 +6,6 @@
   "Filename is required": "Le nom de fichier est obligatoire",
   "Invalid document slug": "Identifiant de document invalide",
   "Failed to read file stream: {0}": "Échec de la lecture du flux du fichier : {0}",
-  "Error parsing file: {0}": "Erreur pendant l'analyse du fichier : {0}"
+  "Error parsing file: {0}": "Erreur pendant l'analyse du fichier : {0}",
+  "File not found: {0}": "Fichier introuvable : {0}"
 }

@@ -38,5 +38,6 @@
   "pmtiles extract --dry-run failed: {0}. stderr: {1}": "échec de pmtiles extract --dry-run : {0}. stderr : {1}",
   "Failed to dispatch extract job": "Échec du lancement de la tâche d'extraction",
   "maxzoom must be an integer in [{0}, {1}]": "maxzoom doit être un entier dans [{0}, {1}]",
-  "The world basemap cannot be deleted": "Le fond de carte mondial ne peut pas être supprimé"
+  "The world basemap cannot be deleted": "Le fond de carte mondial ne peut pas être supprimé",
+  "Base styles file not found in storage/maps": "Fichier de styles de base introuvable dans storage/maps"
 }

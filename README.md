@@ -24,8 +24,8 @@ puis publie l'image et la branche `dist`. Il n'y a donc jamais de fusion à fair
   assistant IA qui répond en français, mises à jour tirées de ce dépôt (`replace.json`).
 
 Les journaux techniques, les messages d'erreur internes et les outils de développement en ligne de commande sont traduits aussi
-(`strings/`, `scripts.json`). Restent en anglais, volontairement, la quinzaine de messages d'erreur que le code compare entre eux
-(« not found », « timed out », « job already exists »…).
+(`strings/`, `scripts.json`). Quand le code compare un message d'erreur, le message et la comparaison sont traduits ensemble
+(clés `@compare`, et `replace.json` pour les expressions régulières) : si l'un des deux change en amont, la tâche le signale.
 
 ## Installer
 

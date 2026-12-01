@@ -228,5 +228,19 @@
     ],
     "from": "  DENTAL: ",
     "to": "  DENTAIRE: "
+  },
+  {
+    "files": [
+      "admin/app/jobs/ingest_drug_data_job.ts"
+    ],
+    "from": "/timed out/i.test(msg)",
+    "to": "/timed out|délai dépassé/i.test(msg)"
+  },
+  {
+    "files": [
+      "admin/util/drug_labels.ts"
+    ],
+    "from": "/timed out after \\d+ms[^\\n]{0,160}/",
+    "to": "/(?:timed out after|délai dépassé après) \\d+ms[^\\n]{0,160}/"
   }
 ]

@@ -9,5 +9,6 @@
   "[RunDownloadJob] Error reconciling knowledge base for replaced file {0}:": "[RunDownloadJob] Erreur pendant le rapprochement de la base de connaissances pour le fichier remplacé {0} :",
   "[RunDownloadJob] Error recording pending_decision state for {0}:": "[RunDownloadJob] Erreur à l'enregistrement de l'état pending_decision pour {0} :",
   "[RunDownloadJob] Error dispatching EmbedFileJob for URL {0}:": "[RunDownloadJob] Erreur au lancement de EmbedFileJob pour l'adresse {0} :",
-  "[RunDownloadJob] Error in download success callback for URL {0}:": "[RunDownloadJob] Erreur dans le traitement de fin de téléchargement pour l'adresse {0} :"
+  "[RunDownloadJob] Error in download success callback for URL {0}:": "[RunDownloadJob] Erreur dans le traitement de fin de téléchargement pour l'adresse {0} :",
+  "Download cancelled:": "Téléchargement annulé :"
 }

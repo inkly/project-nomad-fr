@@ -64,5 +64,6 @@
   "sysbench CPU benchmark produced no parseable events/sec — aborting (output may have changed or the test failed)": "le benchmark processeur de sysbench n'a produit aucune valeur d'événements par seconde lisible — abandon (la sortie a peut-être changé, ou le test a échoué)",
   "sysbench memory benchmark produced no parseable ops/sec — aborting": "le benchmark mémoire de sysbench n'a produit aucune valeur d'opérations par seconde lisible — abandon",
   "sysbench disk-read benchmark produced no parseable MiB/s — aborting": "le benchmark de lecture disque de sysbench n'a produit aucune valeur en Mio/s lisible — abandon",
-  "sysbench disk-write benchmark produced no parseable MiB/s — aborting": "le benchmark d'écriture disque de sysbench n'a produit aucune valeur en Mio/s lisible — abandon"
+  "sysbench disk-write benchmark produced no parseable MiB/s — aborting": "le benchmark d'écriture disque de sysbench n'a produit aucune valeur en Mio/s lisible — abandon",
+  "Model does not exist and failed to download: {0}": "Le modèle n'existe pas et son téléchargement a échoué : {0}"
 }

@@ -96,7 +96,7 @@
   "No container found for {0}": "Aucun conteneur trouvé pour {0}",
   "container did not stay running": "le conteneur ne reste pas démarré",
   "failed its health check": "échec du contrôle de santé",
-  "health check timed out": "délai du contrôle de santé dépassé",
+  "health check timed out": "contrôle de santé hors délai",
   "Service {0} reconfigured successfully": "Service {0} reconfiguré",
   "Reconfigure failed and was rolled back: {0}": "Échec de la reconfiguration, annulée : {0}",
   "[DockerService] Kiwix on legacy glob config — running migration instead of restart.": "[DockerService] Kiwix utilise l'ancienne configuration par motif — migration lancée au lieu d'un redémarrage.",
@@ -167,5 +167,7 @@
   "Error checking if image exists: {0}": "Erreur en vérifiant l'existence de l'image : {0}",
   "Failed to install service {0}: {1}": "Échec de l'installation du service {0} : {1}",
   "Pre-install action failed: {0}": "Échec de l'action de préinstallation : {0}",
-  "Invalid container configuration: {0}": "Configuration de conteneur invalide : {0}"
+  "Invalid container configuration: {0}": "Configuration de conteneur invalide : {0}",
+  "Kiwix service record not found in DB during migration": "Enregistrement du service Kiwix introuvable en base pendant la migration",
+  "recreated container {0}": "conteneur recréé : {0}"
 }
