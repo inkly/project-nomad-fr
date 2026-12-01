@@ -10,5 +10,19 @@
   "Could not connect to {0}. Make sure the server is running and reachable. For Ollama, start it with OLLAMA_HOST=0.0.0.0.": "Connexion impossible à {0}. Vérifiez que le serveur est démarré et joignable. Pour Ollama, lancez-le avec OLLAMA_HOST=0.0.0.0.",
   "Remote Ollama configured.": "Ollama distant configuré.",
   "Model deleted: {0}": "Modèle supprimé : {0}",
-  "Download job dispatched for model: {0}": "Tâche de téléchargement lancée pour le modèle : {0}"
+  "Download job dispatched for model: {0}": "Tâche de téléchargement lancée pour le modèle : {0}",
+  "[OllamaController] Initiating streaming response for model: \"{0}\" with think: {1}": "[OllamaController] Début de la réponse en flux pour le modèle : \"{0}\", réflexion : {1}",
+  "[OllamaController] Client disconnected; aborted upstream Ollama generation": "[OllamaController] Client déconnecté ; génération Ollama interrompue en amont",
+  "[OllamaController] Title generation failed: {0}": "[OllamaController] Échec de la génération du titre : {0}",
+  "[OllamaController] {0} stopped at the length limit:": "[OllamaController] {0} arrêté à la limite de longueur :",
+  "{0} tokens generated, num_predict={1}, num_ctx={2}": "{0} jetons générés, num_predict={1}, num_ctx={2}",
+  "[OllamaController] Token calibration failed: {0}": "[OllamaController] Échec de l'étalonnage des jetons : {0}",
+  "[OllamaController] Prefill: {0} tokens in {1}ms": "[OllamaController] Préremplissage : {0} jetons en {1}ms",
+  "({0} tok/ms; a high rate means the KV prefix was reused)": "({0} jetons/ms ; un débit élevé signifie que le préfixe KV a été réutilisé)",
+  "[OllamaController] Failed to start Qdrant preflight:": "[OllamaController] Échec du lancement de la vérification préalable de Qdrant :",
+  "[OllamaController] Failed to discover Nomad docs:": "[OllamaController] Échec de la recherche de la documentation de Nomad :",
+  "[OllamaController] Stopped local nomad_ollama (remote Ollama configured)": "[OllamaController] nomad_ollama local arrêté (Ollama distant configuré)",
+  "[OllamaController] Failed to stop local nomad_ollama; remote Ollama is still active": "[OllamaController] Impossible d'arrêter le nomad_ollama local ; l'Ollama distant reste actif",
+  "[OllamaController] Started local nomad_ollama (remote Ollama cleared)": "[OllamaController] nomad_ollama local démarré (Ollama distant retiré)",
+  "[OllamaController] Failed to start local nomad_ollama on remote clear": "[OllamaController] Impossible de démarrer le nomad_ollama local après le retrait de l'Ollama distant"
 }

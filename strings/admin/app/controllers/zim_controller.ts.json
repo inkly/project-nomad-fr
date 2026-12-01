@@ -11,5 +11,6 @@
   "Upload failed": "Échec du téléversement",
   "Custom library added": "Bibliothèque personnalisée ajoutée",
   "Custom library removed": "Bibliothèque personnalisée supprimée",
-  "Could not fetch directory listing from the provided URL": "Impossible de récupérer la liste du dossier à l'URL fournie"
+  "Could not fetch directory listing from the provided URL": "Impossible de récupérer la liste du dossier à l'URL fournie",
+  "[ZimController] Upload failed:": "[ZimController] Échec du téléversement :"
 }

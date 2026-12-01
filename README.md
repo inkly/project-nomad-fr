@@ -23,7 +23,8 @@ puis publie l'image et la branche `dist`. Il n'y a donc jamais de fusion à fair
 - les réglages par défaut : bibliothèque Kiwix filtrée sur le français, dates au format français,
   assistant IA qui répond en français, mises à jour tirées de ce dépôt (`replace.json`).
 
-Restent en anglais : les journaux techniques.
+Les journaux techniques du serveur et des scripts sont traduits aussi (`strings/`, `scripts.json`) ; restent en anglais les messages
+d'erreur internes que le code compare entre eux, les outils de développement (`commands/eval`, `commands/benchmark`) et la console du navigateur.
 
 ## Installer
 

@@ -1,0 +1,10 @@
+{
+  "Running auto-update dry run (no update will be triggered)...": "Simulation de la mise à jour automatique (aucune mise à jour ne sera déclenchée)...",
+  "Current version : {0}": "Version actuelle : {0}",
+  "Cool-off hours : {0}": "Délai de carence (heures) : {0}",
+  "Eligible target : {0}": "Cible éligible : {0}",
+  "Pre-flight : (not reached)": "Vérifications préalables : (non atteintes)",
+  "Eligibility scenarios:": "Scénarios d'éligibilité :",
+  "Window scenarios:": "Scénarios de plage horaire :",
+  "All {0} scenarios passed": "Les {0} scénarios sont passés"
+}

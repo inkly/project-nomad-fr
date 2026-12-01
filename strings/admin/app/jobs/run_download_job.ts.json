@@ -1,4 +1,13 @@
 {
   "Dispatched download job for URL {0}": "Tâche de téléchargement lancée pour l'URL {0}",
-  "Job already exists for URL {0}": "Une tâche existe déjà pour l'URL {0}"
+  "Job already exists for URL {0}": "Une tâche existe déjà pour l'URL {0}",
+  "[RunDownloadJob] Error clearing auto-update backoff for {0}:": "[RunDownloadJob] Erreur en levant l'espacement des mises à jour automatiques pour {0} :",
+  "[RunDownloadJob] Deleted old file: {0}": "[RunDownloadJob] Ancien fichier supprimé : {0}",
+  "[RunDownloadJob] Failed to delete old file {0}:": "[RunDownloadJob] Échec de la suppression de l'ancien fichier {0} :",
+  "[RunDownloadJob] Refusing to delete unexpected old file path for": "[RunDownloadJob] Refus de supprimer un ancien fichier au chemin inattendu pour",
+  "[RunDownloadJob] KB reconciliation for replaced {0}: {1}": "[RunDownloadJob] Rapprochement de la base de connaissances pour {0} remplacé : {1}",
+  "[RunDownloadJob] Error reconciling knowledge base for replaced file {0}:": "[RunDownloadJob] Erreur pendant le rapprochement de la base de connaissances pour le fichier remplacé {0} :",
+  "[RunDownloadJob] Error recording pending_decision state for {0}:": "[RunDownloadJob] Erreur à l'enregistrement de l'état pending_decision pour {0} :",
+  "[RunDownloadJob] Error dispatching EmbedFileJob for URL {0}:": "[RunDownloadJob] Erreur au lancement de EmbedFileJob pour l'adresse {0} :",
+  "[RunDownloadJob] Error in download success callback for URL {0}:": "[RunDownloadJob] Erreur dans le traitement de fin de téléchargement pour l'adresse {0} :"
 }

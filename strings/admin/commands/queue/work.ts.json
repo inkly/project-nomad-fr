@@ -1,0 +1,15 @@
+{
+  "You must specify either --queue=<name> or --all": "Vous devez préciser --queue=<nom> ou --all",
+  "Cannot specify both --queue and --all flags": "Impossible de préciser à la fois --queue et --all",
+  "Starting workers for queues: {0}": "Démarrage des exécutants pour les files : {0}",
+  "[{0}] Processing job: {1} of type: {2}": "[{0}] Traitement de la tâche : {1} de type : {2}",
+  "[{0}] Worker error: {1}": "[{0}] Erreur de l'exécutant : {1}",
+  "[{0}] Job failed: {1}, Error: {2}": "[{0}] Tâche échouée : {1}, erreur : {2}",
+  "[{0}] Failed to update Wikipedia status: {1}": "[{0}] Échec de la mise à jour de l'état de Wikipédia : {1}",
+  "[{0}] Failed to record content auto-update backoff: {1}": "[{0}] Échec de l'enregistrement de l'espacement des mises à jour automatiques du contenu : {1}",
+  "[{0}] Job completed: {1}": "[{0}] Tâche terminée : {1}",
+  "Worker started for queue: {0}": "Exécutant démarré pour la file : {0}",
+  "Unhandled promise rejection in worker process: {0}": "Rejet de promesse non géré dans le processus exécutant : {0}",
+  "SIGTERM received. Shutting down workers...": "SIGTERM reçu. Arrêt des exécutants...",
+  "All workers shut down gracefully.": "Tous les exécutants se sont arrêtés proprement."
+}

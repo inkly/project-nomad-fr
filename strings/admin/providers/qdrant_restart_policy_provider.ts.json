@@ -1,0 +1,8 @@
+{
+  "[QdrantRestartPolicyProvider] Qdrant not installed — skipping restart policy check.": "[QdrantRestartPolicyProvider] Qdrant n'est pas installé — vérification de la politique de redémarrage ignorée.",
+  "[QdrantRestartPolicyProvider] Qdrant container not found — skipping restart policy check.": "[QdrantRestartPolicyProvider] Conteneur Qdrant introuvable — vérification de la politique de redémarrage ignorée.",
+  "[QdrantRestartPolicyProvider] Qdrant already has unless-stopped restart policy — no update needed.": "[QdrantRestartPolicyProvider] Qdrant a déjà la politique de redémarrage unless-stopped — rien à changer.",
+  "[QdrantRestartPolicyProvider] Qdrant restart policy is \"{0}\" — updating to unless-stopped.": "[QdrantRestartPolicyProvider] La politique de redémarrage de Qdrant est \"{0}\" — passage à unless-stopped.",
+  "[QdrantRestartPolicyProvider] Qdrant restart policy updated successfully.": "[QdrantRestartPolicyProvider] Politique de redémarrage de Qdrant mise à jour.",
+  "[QdrantRestartPolicyProvider] Failed to update Qdrant restart policy: {0}": "[QdrantRestartPolicyProvider] Échec de la mise à jour de la politique de redémarrage de Qdrant : {0}"
+}

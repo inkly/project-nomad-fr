@@ -2,5 +2,11 @@
   "Extract cancelled by user (exit {0})": "Extraction annulée par l'utilisateur (code {0})",
   "Extract cancelled: {0}": "Extraction annulée : {0}",
   "Extract job already exists for these params": "Une tâche d'extraction existe déjà pour ces paramètres",
-  "Dispatched pmtiles extract job": "Tâche d'extraction pmtiles lancée"
+  "Dispatched pmtiles extract job": "Tâche d'extraction pmtiles lancée",
+  "[RunExtractPmtilesJob] Starting extract: source={0} region={1}": "[RunExtractPmtilesJob] Début de l'extraction : source={0} région={1}",
+  "[RunExtractPmtilesJob] Completed extract: out={0} size={1} bytes": "[RunExtractPmtilesJob] Extraction terminée : sortie={0} taille={1} octets",
+  "[RunExtractPmtilesJob] Failed to delete old file {0}: {1}": "[RunExtractPmtilesJob] Échec de la suppression de l'ancien fichier {0} : {1}",
+  "[RunExtractPmtilesJob] Pruned orphan pmtiles {0}": "[RunExtractPmtilesJob] Fichier pmtiles orphelin supprimé : {0}",
+  "[RunExtractPmtilesJob] Failed to prune orphan {0}: {1}": "[RunExtractPmtilesJob] Échec de la suppression de l'orphelin {0} : {1}",
+  "[RunExtractPmtilesJob] Directory scan for orphans failed: {0}": "[RunExtractPmtilesJob] Échec de l'analyse du dossier à la recherche d'orphelins : {0}"
 }

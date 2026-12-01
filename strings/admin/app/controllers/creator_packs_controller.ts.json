@@ -6,5 +6,6 @@
   "Creator pack not found: {0}": "Pack créateur introuvable : {0}",
   "Creator Packs are not configured on this server": "Les packs créateurs ne sont pas configurés sur ce serveur",
   "Pack uninstalled": "Pack désinstallé",
-  "Creator pack is not installed: {0}": "Le pack créateur n'est pas installé : {0}"
+  "Creator pack is not installed: {0}": "Le pack créateur n'est pas installé : {0}",
+  "[CreatorPacksController] Failed to list creator packs:": "[CreatorPacksController] Échec de la liste des packs créateurs :"
 }

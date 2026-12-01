@@ -2,5 +2,8 @@
   "Unknown error during update check": "Erreur inconnue pendant la recherche de mises à jour",
   "Failed to check for content updates. Please try again later.": "Impossible de vérifier les mises à jour de contenu. Réessayez plus tard.",
   "A download is already in progress for {0}": "Un téléchargement est déjà en cours pour {0}",
-  "Failed to dispatch download job": "Impossible de lancer la tâche de téléchargement"
+  "Failed to dispatch download job": "Impossible de lancer la tâche de téléchargement",
+  "[CollectionUpdateService] Local update check complete: {0} update(s) available": "[CollectionUpdateService] Recherche locale de mises à jour terminée : {0} mise(s) à jour disponible(s)",
+  "[CollectionUpdateService] Failed to check for updates: {0}": "[CollectionUpdateService] Échec de la recherche de mises à jour : {0}",
+  "[CollectionUpdateService] Dispatched update download for {0}: {1} → {2}": "[CollectionUpdateService] Téléchargement de mise à jour lancé pour {0} : {1} → {2}"
 }

@@ -1,0 +1,6 @@
+{
+  "[ContextWindow] Falling back to {0} for {1}: {2}": "[ContextWindow] Repli sur {0} pour {1} : {2}",
+  "[ContextWindow] {0}: no model metadata available, budgeting at {1}": "[ContextWindow] {0} : aucune métadonnée de modèle disponible, budget fixé à {1}",
+  "[ContextWindow] {0}: {1} tokens (limited by {2};": "[ContextWindow] {0} : {1} jetons (limité par {2} ;",
+  "[ContextWindow] GPU probe failed, assuming CPU inference: {0}": "[ContextWindow] Échec du test de la carte graphique, inférence sur processeur supposée : {0}"
+}

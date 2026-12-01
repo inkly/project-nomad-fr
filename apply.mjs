@@ -159,7 +159,7 @@ const readDict = (rel) => {
   return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {}
 }
 
-// Scripts shell : remplace les messages sur les seules lignes qui affichent (echo, printf, read), hors commentaires.
+// Scripts shell : remplace les messages sur les seules lignes qui affichent ou journalisent (echo, printf, read, log, write_status), hors commentaires.
 // Une traduction ne peut ajouter ni guillemet, ni $, ni \, ni ` : elle se retrouverait interprétée par le shell.
 function translateShell(src, messages, used) {
   const keys = Object.keys(messages).sort((a, b) => b.length - a.length)
@@ -169,7 +169,7 @@ function translateShell(src, messages, used) {
     if (count(messages[k], "'") > count(k, "'")) throw new Error(`scripts.json: « ${messages[k]} » ajoute une apostrophe droite (utiliser ’)`)
   }
   return src.split('\n').map((line) => {
-    if (/^\s*#/.test(line) || !/\b(echo|printf|read)\b/.test(line)) return line
+    if (/^\s*#/.test(line) || !/\b(echo|printf|read|log|write_status)\b/.test(line)) return line
     for (const k of keys) if (line.includes(k)) (line = line.replaceAll(k, messages[k])), used.add(k)
     return line
   }).join('\n')

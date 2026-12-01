@@ -5,5 +5,14 @@
   "Could not trigger download": "Impossible de lancer le téléchargement",
   "Could not trigger ingest": "Impossible de lancer l'indexation",
   "Could not reset ingest": "Impossible de réinitialiser l'indexation",
-  "Could not uninstall drug reference": "Impossible de désinstaller la référence médicaments"
+  "Could not uninstall drug reference": "Impossible de désinstaller la référence médicaments",
+  "[DrugReferenceController] index failed: {0}": "[DrugReferenceController] échec de index : {0}",
+  "[DrugReferenceController] search failed: {0}": "[DrugReferenceController] échec de la recherche : {0}",
+  "[DrugReferenceController] status failed: {0}": "[DrugReferenceController] échec de la lecture de l'état : {0}",
+  "[DrugReferenceController] interactions page failed: {0}": "[DrugReferenceController] échec de la page des interactions : {0}",
+  "[DrugReferenceController] interactionsApi failed: {0}": "[DrugReferenceController] échec de interactionsApi : {0}",
+  "[DrugReferenceController] download trigger failed: {0}": "[DrugReferenceController] échec du lancement du téléchargement : {0}",
+  "[DrugReferenceController] ingest trigger failed: {0}": "[DrugReferenceController] échec du lancement de l'indexation : {0}",
+  "[DrugReferenceController] reset-ingest failed: {0}": "[DrugReferenceController] échec de la réinitialisation de l'indexation : {0}",
+  "[DrugReferenceController] uninstall failed: {0}": "[DrugReferenceController] échec de la désinstallation : {0}"
 }

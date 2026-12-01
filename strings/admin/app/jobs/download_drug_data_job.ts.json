@@ -1,5 +1,13 @@
 {
   "Drug data download already running": "Téléchargement des données sur les médicaments déjà en cours",
   "Drug data download dispatched": "Téléchargement des données sur les médicaments lancé",
-  "No internet — connect to download FDA drug data. ({0})": "Pas de connexion — connectez-vous à Internet pour télécharger les notices de médicaments. ({0})"
+  "No internet — connect to download FDA drug data. ({0})": "Pas de connexion — connectez-vous à Internet pour télécharger les notices de médicaments. ({0})",
+  "[DownloadDrugDataJob] Starting pass partIndex={0}": "[DownloadDrugDataJob] Début de la passe partIndex={0}",
+  "[DownloadDrugDataJob] Fetching manifest from api.fda.gov/download.json": "[DownloadDrugDataJob] Récupération du manifeste (notices ANSM)",
+  "[DownloadDrugDataJob] partIndex {0} >= totalParts {1}, nothing to do": "[DownloadDrugDataJob] partIndex {0} >= totalParts {1}, rien à faire",
+  "[DownloadDrugDataJob] Downloading part {0}/{1}: {2}": "[DownloadDrugDataJob] Téléchargement de la partie {0}/{1} : {2}",
+  "[DownloadDrugDataJob] Download complete: {0} ({1} bytes)": "[DownloadDrugDataJob] Téléchargement terminé : {0} ({1} octets)",
+  "[DownloadDrugDataJob] Dispatched continuation for part {0}/{1}": "[DownloadDrugDataJob] Suite lancée pour la partie {0}/{1}",
+  "[DownloadDrugDataJob] All {0} parts downloaded.": "[DownloadDrugDataJob] Les {0} parties sont téléchargées.",
+  "[DownloadDrugDataJob] Auto-chained ingest phase": "[DownloadDrugDataJob] Phase d'indexation enchaînée automatiquement"
 }

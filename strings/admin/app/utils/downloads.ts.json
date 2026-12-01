@@ -1,0 +1,4 @@
+{
+  "[Download] Discarding stale partial for {0}: .tmp is {1}B but the server reports {2}B": "[Download] Fichier partiel périmé abandonné pour {0} : le .tmp fait {1} o alors que le serveur annonce {2} o",
+  "[Download] Resume of {0} got Content-Range \"{1}\" for a request from byte {2}; restarting from scratch": "[Download] La reprise de {0} a reçu Content-Range \"{1}\" pour une requête à partir de l'octet {2} ; redémarrage de zéro"
+}

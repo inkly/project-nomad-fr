@@ -1,0 +1,4 @@
+{
+  "[ImageDiskPreflight] Could not determine free disk space; skipping disk check": "[ImageDiskPreflight] Impossible de déterminer l'espace disque libre ; contrôle du disque ignoré",
+  "[ImageDiskPreflight] Disk space check failed: {0}": "[ImageDiskPreflight] Échec du contrôle de l'espace disque : {0}"
+}

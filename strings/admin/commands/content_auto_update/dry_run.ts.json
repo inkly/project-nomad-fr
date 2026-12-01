@@ -1,0 +1,10 @@
+{
+  "Running content auto-update dry run (no download will be dispatched)...": "Simulation de la mise à jour automatique du contenu (aucun téléchargement ne sera lancé)...",
+  "Cool-off hours : {0}": "Délai de carence (heures) : {0}",
+  "Data cap : {0}": "Plafond de données : {0}",
+  "Would start : {0}": "Serait lancé : {0}",
+  "Eligibility scenarios:": "Scénarios d'éligibilité :",
+  "Cap selection scenarios:": "Scénarios de choix sous plafond :",
+  "Window scenarios:": "Scénarios de plage horaire :",
+  "All {0} scenarios passed": "Les {0} scénarios sont passés"
+}

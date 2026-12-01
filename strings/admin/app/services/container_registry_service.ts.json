@@ -1,0 +1,7 @@
+{
+  "[ContainerRegistryService] Error checking arch for {0}: {1}": "[ContainerRegistryService] Erreur pendant la vérification de l'architecture de {0} : {1}",
+  "[ContainerRegistryService] Failed to get image size for {0}:{1}: {2}": "[ContainerRegistryService] Échec de la lecture de la taille de l'image {0}:{1} : {2}",
+  "[ContainerRegistryService] Failed to get source URL for {0}: {1}": "[ContainerRegistryService] Échec de la lecture de l'adresse source de {0} : {1}",
+  "[ContainerRegistryService] Cannot check updates for {0} — using :latest tag": "[ContainerRegistryService] Impossible de rechercher des mises à jour pour {0} — étiquette :latest utilisée",
+  "[ContainerRegistryService] Rate limited on {0}, retrying in {1}ms": "[ContainerRegistryService] Limite de débit atteinte sur {0}, nouvelle tentative dans {1}ms"
+}

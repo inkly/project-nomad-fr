@@ -29,5 +29,9 @@
   "Link not found": "Lien introuvable",
   "That app is not a link.": "Cette application n'est pas un lien.",
   "Only custom apps can be updated this way.": "Seules les applications personnalisées peuvent être mises à jour de cette façon.",
-  "This service cannot be edited.": "Ce service ne peut pas être modifié."
+  "This service cannot be edited.": "Ce service ne peut pas être modifié.",
+  "[SystemController] Failed to get auto-update status": "[SystemController] Échec de la lecture de l'état des mises à jour automatiques",
+  "[SystemController] Failed to get app auto-update status": "[SystemController] Échec de la lecture de l'état des mises à jour automatiques des applications",
+  "[SystemController] Failed to get content auto-update status": "[SystemController] Échec de la lecture de l'état des mises à jour automatiques du contenu",
+  "[SystemController] Failed to fetch versions for {0}": "[SystemController] Échec de la récupération des versions de {0}"
 }

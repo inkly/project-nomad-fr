@@ -1,0 +1,5 @@
+{
+  "[AutoUpdateJob] Evaluating auto-update...": "[AutoUpdateJob] Évaluation de la mise à jour automatique...",
+  "[AutoUpdateJob] Auto-update evaluation scheduled with cron: 0 * * * *": "[AutoUpdateJob] Évaluation de la mise à jour automatique planifiée (cron : 0 * * * *)",
+  "[AutoUpdateJob] Dispatched ad-hoc auto-update evaluation job {0}": "[AutoUpdateJob] Tâche ponctuelle d'évaluation de la mise à jour automatique lancée : {0}"
+}

@@ -1,0 +1,5 @@
+{
+  "{0} Failed to read ai.tasksModel: {1}": "{0} Échec de la lecture de ai.tasksModel : {1}",
+  "{0} Failed to list models while resolving the tasks model: {1}": "{0} Échec de la liste des modèles lors du choix du modèle de tâches : {1}",
+  "{0} Configured tasks model \"{1}\" is not installed; falling back to \"{2}\"": "{0} Le modèle de tâches configuré \"{1}\" n'est pas installé ; repli sur \"{2}\""
+}

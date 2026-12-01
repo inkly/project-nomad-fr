@@ -1,0 +1,8 @@
+{
+  "[KiwixMigrationProvider] Kiwix not installed — skipping migration check.": "[KiwixMigrationProvider] Kiwix n'est pas installé — vérification de migration ignorée.",
+  "[KiwixMigrationProvider] Rebuilt missing/invalid Kiwix library XML on startup.": "[KiwixMigrationProvider] Fichier XML de bibliothèque Kiwix manquant ou invalide reconstruit au démarrage.",
+  "[KiwixMigrationProvider] Kiwix is already in library mode — no migration needed.": "[KiwixMigrationProvider] Kiwix est déjà en mode bibliothèque — aucune migration nécessaire.",
+  "[KiwixMigrationProvider] Kiwix on legacy config — running automatic migration to library mode.": "[KiwixMigrationProvider] Kiwix utilise l'ancienne configuration — migration automatique vers le mode bibliothèque.",
+  "[KiwixMigrationProvider] Startup migration complete.": "[KiwixMigrationProvider] Migration au démarrage terminée.",
+  "[KiwixMigrationProvider] Startup migration failed: {0}": "[KiwixMigrationProvider] Échec de la migration au démarrage : {0}"
+}

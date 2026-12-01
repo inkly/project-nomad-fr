@@ -1,0 +1,13 @@
+{
+  "[RagPipeline] Injecting system prompt": "[RagPipeline] Injection du prompt système",
+  "[RagPipeline] Injecting NOMAD.md system prompt": "[RagPipeline] Injection du prompt système NOMAD.md",
+  "[RagPipeline] Retrieval disabled by setting, skipping": "[RagPipeline] Recherche documentaire désactivée par réglage, ignorée",
+  "[RAG] Retrieved {0} relevant documents for query: \"{1}\"": "[RAG] {0} documents pertinents récupérés pour la requête : \"{1}\"",
+  "({0} of {1} dropped below the {2} relevance floor)": "({0} sur {1} écartés sous le seuil de pertinence {2})",
+  "[RagPipeline] Budget for {0}: {1}/{2} tokens": "[RagPipeline] Budget pour {0} : {1}/{2} jetons",
+  ", truncated the question": ", question tronquée",
+  "[RAG] Model \"{0}\" broke the query grammar; falling back to the user message": "[RAG] Le modèle \"{0}\" n'a pas respecté la grammaire de la requête ; repli sur le message de l'utilisateur",
+  "[RAG] Model \"{0}\" produced no query text; falling back to the user message": "[RAG] Le modèle \"{0}\" n'a produit aucun texte de requête ; repli sur le message de l'utilisateur",
+  "[RAG] Query rewritten: \"{0}\"": "[RAG] Requête réécrite : \"{0}\"",
+  "[RAG] Query rewriting failed: {0}": "[RAG] Échec de la réécriture de la requête : {0}"
+}

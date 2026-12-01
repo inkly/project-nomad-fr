@@ -7,5 +7,8 @@
   "App auto-update is disabled": "La mise à jour automatique des applications est désactivée",
   "Outside update window ({0}-{1})": "Hors de la fenêtre de mise à jour ({0}-{1})",
   "No eligible app updates (all current, in cool-off, or major-only)": "Aucune mise à jour d'application éligible (toutes à jour, en délai d'attente ou version majeure uniquement)",
-  "Pre-flight blocked: {0}": "Bloqué par la vérification préalable : {0}"
+  "Pre-flight blocked: {0}": "Bloqué par la vérification préalable : {0}",
+  "[AppAutoUpdateService] Could not check active downloads: {0}": "[AppAutoUpdateService] Impossible de vérifier les téléchargements en cours : {0}",
+  "[AppAutoUpdateService] Run complete: {0}": "[AppAutoUpdateService] Passe terminée : {0}",
+  "[AppAutoUpdateService] {0} auto-disabled after {1} failures": "[AppAutoUpdateService] {0} désactivé automatiquement après {1} échecs"
 }

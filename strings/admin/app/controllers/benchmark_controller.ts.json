@@ -7,5 +7,7 @@
   "Benchmark result not found": "Résultat de benchmark introuvable",
   "You can only submit one benchmark per hour. Please wait a bit and try again.": "Vous ne pouvez envoyer qu'un benchmark par heure. Patientez un peu et réessayez.",
   "Failed to submit benchmark results.": "Impossible d'envoyer les résultats du benchmark.",
-  "Invalid builder tag format. Expected: Word-Word-0000": "Format de tag de constructeur invalide. Attendu : Mot-Mot-0000"
+  "Invalid builder tag format. Expected: Word-Word-0000": "Format de tag de constructeur invalide. Attendu : Mot-Mot-0000",
+  "[BenchmarkController] Benchmark run failed": "[BenchmarkController] Échec du lancement du benchmark",
+  "[BenchmarkController] Benchmark submit failed": "[BenchmarkController] Échec de l'envoi du benchmark"
 }

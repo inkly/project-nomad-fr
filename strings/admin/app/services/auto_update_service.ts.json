@@ -8,5 +8,10 @@
   "No eligible minor/patch update available (or still in cool-off)": "Aucune mise à jour mineure/corrective éligible (ou encore en délai d'attente)",
   "Pre-flight blocked: {0}": "Bloqué par la vérification préalable : {0}",
   "Ready to update to {0}": "Prêt à mettre à jour vers {0}",
-  "Update requested: {0}": "Mise à jour demandée : {0}"
+  "Update requested: {0}": "Mise à jour demandée : {0}",
+  "[AutoUpdateService] Could not check active downloads: {0}": "[AutoUpdateService] Impossible de vérifier les téléchargements en cours : {0}",
+  "[AutoUpdateService] Could not check app installations: {0}": "[AutoUpdateService] Impossible de vérifier les installations d'applications : {0}",
+  "[AutoUpdateService] Auto-update requested: {0}": "[AutoUpdateService] Mise à jour automatique demandée : {0}",
+  "[AutoUpdateService] Auto-update auto-disabled after {0} consecutive failures": "[AutoUpdateService] Mise à jour automatique désactivée après {0} échecs consécutifs",
+  "[AutoUpdateService] getStatus eligibility lookup failed: {0}": "[AutoUpdateService] échec de la recherche d'éligibilité de getStatus : {0}"
 }

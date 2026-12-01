@@ -1,0 +1,3 @@
+{
+  "[Ollama] Failed to read ai.responseStyle, using {0}: {1}": "[Ollama] Échec de la lecture de ai.responseStyle, {0} utilisé : {1}"
+}

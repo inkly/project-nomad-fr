@@ -1,0 +1,22 @@
+{
+  "[GpuPassthroughRemediationProvider] Auto-fix disabled via KV — skipping.": "[GpuPassthroughRemediationProvider] Réparation automatique désactivée par réglage KV — ignorée.",
+  "[GpuPassthroughRemediationProvider] nomad_ollama not running — skipping.": "[GpuPassthroughRemediationProvider] nomad_ollama ne tourne pas — ignoré.",
+  "[GpuPassthroughRemediationProvider] nomad_ollama is not configured for a GPU — skipping.": "[GpuPassthroughRemediationProvider] nomad_ollama n'est pas configuré pour une carte graphique — ignoré.",
+  "[GpuPassthroughRemediationProvider] Ollama is using a GPU backend — no action needed.": "[GpuPassthroughRemediationProvider] Ollama utilise un moteur sur carte graphique — rien à faire.",
+  "[GpuPassthroughRemediationProvider] No \"inference compute\" line found in nomad_ollama logs yet — skipping.": "[GpuPassthroughRemediationProvider] Pas encore de ligne \"inference compute\" dans les journaux de nomad_ollama — ignoré.",
+  "[GpuPassthroughRemediationProvider] Ollama is on CPU and AMD acceleration is disabled via ai.amdGpuAcceleration — skipping.": "[GpuPassthroughRemediationProvider] Ollama tourne sur le processeur et l'accélération AMD est désactivée par ai.amdGpuAcceleration — ignoré.",
+  "[GpuPassthroughRemediationProvider] AMD GPU configured but Ollama fell back to CPU.": "[GpuPassthroughRemediationProvider] Carte graphique AMD configurée, mais Ollama s'est rabattu sur le processeur.",
+  "A reinstall would change the container ({0}).": "Une réinstallation modifierait le conteneur ({0}).",
+  "Use \"Fix: Reinstall AI Assistant\" to apply it.": "Utilisez « Correctif : réinstaller l'Assistant IA » pour l'appliquer.",
+  "[GpuPassthroughRemediationProvider] AMD GPU configured but Ollama fell back to CPU, and a": "[GpuPassthroughRemediationProvider] Carte graphique AMD configurée, mais Ollama s'est rabattu sur le processeur, et une",
+  "reinstall would rebuild the same container. If this is an iGPU outside the ROCm": "réinstallation reconstruirait le même conteneur. S'il s'agit d'une puce intégrée hors de la liste ROCm",
+  "[GpuPassthroughRemediationProvider] nomad_ollama requests an NVIDIA GPU but no NVIDIA runtime": "[GpuPassthroughRemediationProvider] nomad_ollama demande une carte graphique NVIDIA, mais aucun runtime NVIDIA",
+  "is registered with Docker. Reinstall the NVIDIA Container Toolkit; skipping auto-reinstall.": "n'est enregistré auprès de Docker. Réinstallez NVIDIA Container Toolkit ; réinstallation automatique ignorée.",
+  "[GpuPassthroughRemediationProvider] Ollama is on CPU but auto-remediation already ran within the last {0}m (at {1}). Skipping to avoid a reinstall loop; the manual \"Fix: Reinstall AI Assistant\" banner remains available.": "[GpuPassthroughRemediationProvider] Ollama tourne sur le processeur, mais la réparation automatique a déjà eu lieu dans les {0} dernières minutes (à {1}). Ignoré pour éviter une boucle de réinstallation ; la bannière « Correctif : réinstaller l'Assistant IA » reste disponible.",
+  "[GpuPassthroughRemediationProvider] NVIDIA runtime registered but Ollama fell back to CPU.": "[GpuPassthroughRemediationProvider] Runtime NVIDIA enregistré, mais Ollama s'est rabattu sur le processeur.",
+  "Auto-reinstalling nomad_ollama; volumes and installed models are preserved.": "Réinstallation automatique de nomad_ollama ; les volumes et les modèles installés sont conservés.",
+  "[GpuPassthroughRemediationProvider] nomad_ollama force-reinstall completed successfully.": "[GpuPassthroughRemediationProvider] Réinstallation forcée de nomad_ollama terminée.",
+  "[GpuPassthroughRemediationProvider] Force-reinstall failed: {0}.": "[GpuPassthroughRemediationProvider] Échec de la réinstallation forcée : {0}.",
+  "User can still click the \"Fix: Reinstall AI Assistant\" banner manually.": "L'utilisateur peut toujours cliquer sur la bannière « Correctif : réinstaller l'Assistant IA ».",
+  "[GpuPassthroughRemediationProvider] Auto-remediation check failed: {0}": "[GpuPassthroughRemediationProvider] Échec de la vérification de réparation automatique : {0}"
+}

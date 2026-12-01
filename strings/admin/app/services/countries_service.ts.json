@@ -10,5 +10,6 @@
   "Asia": "Asie",
   "All countries in Asia.": "Tous les pays d'Asie.",
   "Oceania": "Océanie",
-  "Australia, New Zealand, and Pacific island nations.": "Australie, Nouvelle-Zélande et États insulaires du Pacifique."
+  "Australia, New Zealand, and Pacific island nations.": "Australie, Nouvelle-Zélande et États insulaires du Pacifique.",
+  "[CountriesService] Loaded {0} countries across {1} groups": "[CountriesService] {0} pays chargés, répartis en {1} groupes"
 }

@@ -1,0 +1,4 @@
+{
+  "[KiwixCatalogService] ZIM check failed for {0}: {1}": "[KiwixCatalogService] Échec de la vérification du ZIM {0} : {1}",
+  "[KiwixCatalogService] Map listing fetch failed: {0}": "[KiwixCatalogService] Échec de la récupération de la liste des cartes : {0}"
+}

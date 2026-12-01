@@ -10,5 +10,6 @@
   "Extract cancelled and partial file deleted": "Extraction annulée et fichier partiel supprimé",
   "Download cancelled and partial file deleted": "Téléchargement annulé et fichier partiel supprimé",
   "Model download cancelled": "Téléchargement du modèle annulé",
-  "FDA Drug Reference": "Référence médicaments"
+  "FDA Drug Reference": "Référence médicaments",
+  "[DownloadService] cancelJob: job {0} did not reach terminal state within timeout, removing anyway": "[DownloadService] cancelJob : la tâche {0} n'a pas atteint un état final dans le délai, suppression quand même"
 }

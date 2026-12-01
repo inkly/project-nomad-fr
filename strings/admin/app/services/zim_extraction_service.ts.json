@@ -1,0 +1,18 @@
+{
+  "[ZIMExtractionService]: Could not extract all metadata, using defaults": "[ZIMExtractionService]: Impossible d'extraire toutes les métadonnées, valeurs par défaut utilisées",
+  "[ZIMExtractionService]: Processing ZIM file at path: {0}": "[ZIMExtractionService]: Traitement du fichier ZIM : {0}",
+  "[ZIMExtractionService]: ZIM file not accessible: {0}": "[ZIMExtractionService]: Fichier ZIM inaccessible : {0}",
+  "[ZIMExtractionService]: Archive metadata - Title: {0}, Language: {1}": "[ZIMExtractionService]: Métadonnées de l'archive - Titre : {0}, Langue : {1}",
+  "[ZIMExtractionService]: Seeking to dirent offset {0}": "[ZIMExtractionService]: Positionnement sur l'entrée de répertoire {0}",
+  "[ZIMExtractionService]: Batch offset {0} has no dirent cursor; scanning from the start of the archive": "[ZIMExtractionService]: Le lot à la position {0} n'a pas de curseur d'entrée de répertoire ; lecture depuis le début de l'archive",
+  "[ZIMExtractionService]: Skipping non-article entry at path: {0}": "[ZIMExtractionService]: Entrée ignorée (pas un article) : {0}",
+  "[ZIMExtractionService]: Skipping duplicate entry at path: {0}": "[ZIMExtractionService]: Entrée en double ignorée : {0}",
+  "[ZIMExtractionService]: Chosen chunking strategy for path {0}: {1}": "[ZIMExtractionService]: Stratégie de découpage choisie pour {0} : {1}",
+  "Extracted {0} chunks from article at path: {1} using strategy: {2}": "{0} segments extraits de l'article {1} avec la stratégie : {2}",
+  "After filtering empty chunks, {0} chunks remain for article at path: {1}": "Après retrait des segments vides, il reste {0} segments pour l'article : {1}",
+  "[ZIMExtractionService]: Completed processing ZIM file. Total articles processed: {0}": "[ZIMExtractionService]: Traitement du fichier ZIM terminé. Articles traités au total : {0}",
+  "Final structured content sample:": "Échantillon du contenu structuré final :",
+  "Total structured sections extracted:": "Nombre total de sections structurées extraites :",
+  "Error processing ZIM file:": "Erreur pendant le traitement du fichier ZIM :",
+  "Error extracting text from HTML:": "Erreur pendant l'extraction du texte du HTML :"
+}

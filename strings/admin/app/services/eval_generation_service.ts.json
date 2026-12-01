@@ -1,0 +1,4 @@
+{
+  "[Eval] Could not evict resident models: {0}": "[Eval] Impossible de décharger les modèles en mémoire : {0}",
+  "[Eval] Warm-up generation failed: {0}": "[Eval] Échec de la génération de préchauffage : {0}"
+}

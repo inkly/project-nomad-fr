@@ -1,0 +1,3 @@
+{
+  "[RAG] Failed to read rag.minRelevance, using {0}: {1}": "[RAG] Échec de la lecture de rag.minRelevance, {0} utilisé : {1}"
+}

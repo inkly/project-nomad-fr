@@ -6,5 +6,11 @@
   "Failed to update session": "Impossible de mettre à jour la session",
   "Failed to delete session": "Impossible de supprimer la session",
   "Failed to add message": "Impossible d'ajouter le message",
-  "Failed to delete all sessions": "Impossible de supprimer toutes les sessions"
+  "Failed to delete all sessions": "Impossible de supprimer toutes les sessions",
+  "[ChatsController] Failed to create session": "[ChatsController] Échec de la création de la session",
+  "[ChatsController] Failed to get suggestions": "[ChatsController] Échec de la récupération des suggestions",
+  "[ChatsController] Failed to update session": "[ChatsController] Échec de la mise à jour de la session",
+  "[ChatsController] Failed to delete session": "[ChatsController] Échec de la suppression de la session",
+  "[ChatsController] Failed to add message": "[ChatsController] Échec de l'ajout du message",
+  "[ChatsController] Failed to delete all sessions": "[ChatsController] Échec de la suppression de toutes les sessions"
 }

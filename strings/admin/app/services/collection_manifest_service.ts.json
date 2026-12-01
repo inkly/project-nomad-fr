@@ -1,0 +1,14 @@
+{
+  "[CollectionManifestService] Failed to fetch spec for {0}:": "[CollectionManifestService] Échec de la récupération de la spécification de {0} :",
+  "[CollectionManifestService] Could not determine drug indexing state:": "[CollectionManifestService] Impossible de déterminer l'état d'indexation des médicaments :",
+  "[CollectionManifestService] Could not read download queue:": "[CollectionManifestService] Impossible de lire la file de téléchargement :",
+  "[CollectionManifestService] Could not read drug dataset queue:": "[CollectionManifestService] Impossible de lire la file du jeu de données médicaments :",
+  "[CollectionManifestService] Renamed resource {0} -> {1}": "[CollectionManifestService] Ressource renommée {0} -> {1}",
+  "[CollectionManifestService] Failed to migrate renamed resources:": "[CollectionManifestService] Échec de la migration des ressources renommées :",
+  "Found {0} ZIM files on disk. Reconciling with database...": "{0} fichiers ZIM trouvés sur le disque. Rapprochement avec la base de données...",
+  "Processing ZIM file: {0}": "Traitement du fichier ZIM : {0}",
+  "Parsed ZIM filename:": "Nom de fichier ZIM analysé :",
+  "[CollectionManifestService] Error reconciling ZIM files:": "[CollectionManifestService] Erreur pendant le rapprochement des fichiers ZIM :",
+  "[CollectionManifestService] Error reconciling map files:": "[CollectionManifestService] Erreur pendant le rapprochement des fichiers de carte :",
+  "[CollectionManifestService] Reconciled {0} ZIM files, {1} map files": "[CollectionManifestService] {0} fichiers ZIM et {1} fichiers de carte rapprochés"
+}

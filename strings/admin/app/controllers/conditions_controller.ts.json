@@ -1,4 +1,5 @@
 {
   "Condition not found": "Situation introuvable",
-  "Could not load condition": "Impossible de charger la situation"
+  "Could not load condition": "Impossible de charger la situation",
+  "[ConditionsController] drugsApi failed: {0}": "[ConditionsController] échec de drugsApi : {0}"
 }

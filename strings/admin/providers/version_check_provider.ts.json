@@ -1,0 +1,6 @@
+{
+  "[VersionCheckProvider] Skipping self-heal for version {0}. Appears to be a dev build without proper version set.": "[VersionCheckProvider] Auto-réparation ignorée pour la version {0}. Il semble s'agir d'une version de développement sans numéro de version correct.",
+  "[VersionCheckProvider] Checking for stale updateAvailable (current={0})": "[VersionCheckProvider] Recherche d'un updateAvailable périmé (actuelle={0})",
+  "[VersionCheckProvider] Cleared stale updateAvailable (cached={0}, current={1})": "[VersionCheckProvider] updateAvailable périmé effacé (en cache={0}, actuelle={1})",
+  "[VersionCheckProvider] Self-heal skipped: {0}": "[VersionCheckProvider] Auto-réparation ignorée : {0}"
+}

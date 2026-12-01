@@ -1,0 +1,8 @@
+{
+  "[CheckUpdateJob] Running update check...": "[CheckUpdateJob] Recherche de mises à jour...",
+  "[CheckUpdateJob] Update available: {0} → {1}": "[CheckUpdateJob] Mise à jour disponible : {0} → {1}",
+  "[CheckUpdateJob] System is up to date ({0})": "[CheckUpdateJob] Le système est à jour ({0})",
+  "[CheckUpdateJob] Update check failed: {0}": "[CheckUpdateJob] Échec de la recherche de mises à jour : {0}",
+  "[CheckUpdateJob] Update check scheduled with cron: 0 2,14 * * *": "[CheckUpdateJob] Recherche de mises à jour planifiée (cron : 0 2,14 * * *)",
+  "[CheckUpdateJob] Dispatched ad-hoc update check job {0}": "[CheckUpdateJob] Tâche ponctuelle de recherche de mises à jour lancée : {0}"
+}

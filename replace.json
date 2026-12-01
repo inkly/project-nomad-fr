@@ -133,13 +133,6 @@
   },
   {
     "files": [
-      "admin/app/jobs/download_drug_data_job.ts"
-    ],
-    "from": "manifest from api.fda.gov/download.json",
-    "to": "manifest (notices ANSM)"
-  },
-  {
-    "files": [
       "admin/util/drug_labels.ts"
     ],
     "from": "combined.toLowerCase().replace(/[^a-z0-9]+/g, ' ')",

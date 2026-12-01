@@ -4,5 +4,9 @@
   "Failed to request system update. Check server logs for details.": "Impossible de demander la mise à jour du système. Consultez les journaux du serveur pour plus de détails.",
   "No update in progress": "Aucune mise à jour en cours",
   "No update logs available": "Aucun journal de mise à jour disponible",
-  "Error reading logs: {0}": "Erreur de lecture des journaux : {0}"
+  "Error reading logs: {0}": "Erreur de lecture des journaux : {0}",
+  "[SystemUpdateService]: System update requested (target tag: {0}) - sidecar will process shortly": "[SystemUpdateService]: Mise à jour du système demandée (étiquette cible : {0}) - le conteneur annexe va la traiter sous peu",
+  "[SystemUpdateService] Failed to request system update": "[SystemUpdateService] Échec de la demande de mise à jour du système",
+  "[SystemUpdateService]: Failed to read update status:": "[SystemUpdateService]: Échec de la lecture de l'état de la mise à jour :",
+  "[SystemUpdateService]: Failed to read update logs:": "[SystemUpdateService]: Échec de la lecture des journaux de la mise à jour :"
 }

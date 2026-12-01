@@ -1,0 +1,9 @@
+{
+  "[CheckServiceUpdatesJob] Checking for service updates...": "[CheckServiceUpdatesJob] Recherche de mises à jour des services...",
+  "[CheckServiceUpdatesJob] Update available for {0}: {1} → {2}": "[CheckServiceUpdatesJob] Mise à jour disponible pour {0} : {1} → {2}",
+  "[CheckServiceUpdatesJob] Failed to check updates for {0}: {1}": "[CheckServiceUpdatesJob] Échec de la recherche de mises à jour pour {0} : {1}",
+  "[CheckServiceUpdatesJob] Completed. {0} update(s) found for {1} service(s).": "[CheckServiceUpdatesJob] Terminé. {0} mise(s) à jour trouvée(s) pour {1} service(s).",
+  "[CheckServiceUpdatesJob] Could not detect host architecture: {0}. Defaulting to amd64.": "[CheckServiceUpdatesJob] Architecture de l'hôte non détectée : {0}. amd64 utilisé par défaut.",
+  "[CheckServiceUpdatesJob] Service update check scheduled with cron: 0 3 * * *": "[CheckServiceUpdatesJob] Recherche de mises à jour des services planifiée (cron : 0 3 * * *)",
+  "[CheckServiceUpdatesJob] Dispatched ad-hoc service update check job {0}": "[CheckServiceUpdatesJob] Tâche ponctuelle de recherche de mises à jour des services lancée : {0}"
+}

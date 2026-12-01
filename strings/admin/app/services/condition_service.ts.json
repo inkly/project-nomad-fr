@@ -1,0 +1,3 @@
+{
+  "[ConditionService] FULLTEXT indication search failed, falling back to LIKE: {0}": "[ConditionService] Échec de la recherche FULLTEXT sur les indications, repli sur LIKE : {0}"
+}

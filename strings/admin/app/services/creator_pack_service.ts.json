@@ -1,0 +1,8 @@
+{
+  "[CreatorPackService] CREATOR_PACKS_APP_KEY is not set; cannot install packs": "[CreatorPackService] CREATOR_PACKS_APP_KEY n'est pas défini ; impossible d'installer des packs",
+  "[CreatorPackService] Dispatched download for pack {0} ({1})": "[CreatorPackService] Téléchargement lancé pour le pack {0} ({1})",
+  "[CreatorPackService] Uninstalled pack {0} ({1})": "[CreatorPackService] Pack {0} désinstallé ({1})",
+  "[CreatorPackService] Kiwix not installed; auto-installing before pack download": "[CreatorPackService] Kiwix n'est pas installé ; installation automatique avant le téléchargement du pack",
+  "[CreatorPackService] Kiwix preflight did not start: {0}": "[CreatorPackService] La vérification préalable de Kiwix n'a pas démarré : {0}",
+  "[CreatorPackService] Kiwix auto-install failed (continuing with pack download): {0}": "[CreatorPackService] Échec de l'installation automatique de Kiwix (le téléchargement du pack continue) : {0}"
+}

@@ -8,5 +8,10 @@
   "{0} skipped (exceeds cap)": "{0} ignoré(s) (dépasse le plafond)",
   "{0} deferred (over budget)": "{0} reporté(s) (budget dépassé)",
   "drug dataset check failed: {0}": "échec de la vérification du jeu de données médicaments : {0}",
-  "Exceeds data cap — update manually": "Dépasse le plafond de données — à mettre à jour manuellement"
+  "Exceeds data cap — update manually": "Dépasse le plafond de données — à mettre à jour manuellement",
+  "[ContentAutoUpdateService] Could not check active downloads: {0}": "[ContentAutoUpdateService] Impossible de vérifier les téléchargements en cours : {0}",
+  "[ContentAutoUpdateService] Run complete: {0}": "[ContentAutoUpdateService] Passe terminée : {0}",
+  "[ContentAutoUpdateService] Run failed: {0}": "[ContentAutoUpdateService] Échec de la passe : {0}",
+  "[ContentAutoUpdateService] Drug dataset freshness check failed: {0}": "[ContentAutoUpdateService] Échec de la vérification de fraîcheur du jeu de données médicaments : {0}",
+  "[ContentAutoUpdateService] Feature auto-disabled after {0} consecutive failures": "[ContentAutoUpdateService] Fonction désactivée automatiquement après {0} échecs consécutifs"
 }

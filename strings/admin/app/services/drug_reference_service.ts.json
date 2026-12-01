@@ -1,5 +1,20 @@
 {
   "Nothing downloaded — run Download FDA data first.": "Rien n'a été téléchargé — lancez d'abord « Télécharger les notices ».",
   "Uninstalled FDA drug reference ({0} labels removed).": "Référence médicaments désinstallée ({0} notices supprimées).",
-  "Uninstall completed with {0} issue(s): {1}": "Désinstallation terminée avec {0} problème(s) : {1}"
+  "Uninstall completed with {0} issue(s): {1}": "Désinstallation terminée avec {0} problème(s) : {1}",
+  "[DrugReferenceService] FULLTEXT indication search failed, falling back to LIKE: {0}": "[DrugReferenceService] Échec de la recherche FULLTEXT sur les indications, repli sur LIKE : {0}",
+  "[DrugReferenceService] FULLTEXT search failed, falling back to LIKE: {0}": "[DrugReferenceService] Échec de la recherche FULLTEXT, repli sur LIKE : {0}",
+  "[DrugReferenceService] Freshness check failed (will retry next run): {0}": "[DrugReferenceService] Échec de la vérification de fraîcheur (nouvelle tentative à la prochaine passe) : {0}",
+  "[DrugReferenceService] Newer export_date available": "[DrugReferenceService] Un export_date plus récent est disponible",
+  "triggering re-download.": "nouveau téléchargement lancé.",
+  "[DrugReferenceService] drug-ingest queue obliterated for restart": "[DrugReferenceService] file drug-ingest purgée pour le redémarrage",
+  "[DrugReferenceService] ingest queue obliterate failed (continuing to dispatch): {0}": "[DrugReferenceService] échec de la purge de la file d'indexation (le lancement continue) : {0}",
+  "[DrugReferenceService] obliterated {0} for uninstall": "[DrugReferenceService] {0} purgée pour la désinstallation",
+  "[DrugReferenceService] removed on-disk parts dir {0}": "[DrugReferenceService] dossier des parties {0} supprimé du disque",
+  "[DrugReferenceService] could not remove {0}: {1}": "[DrugReferenceService] impossible de supprimer {0} : {1}",
+  "[DrugReferenceService] truncated drug_labels": "[DrugReferenceService] table drug_labels vidée",
+  "[DrugReferenceService] TRUNCATE drug_labels failed: {0}": "[DrugReferenceService] échec de TRUNCATE drug_labels : {0}",
+  "[DrugReferenceService] clearing KV markers failed: {0}": "[DrugReferenceService] échec de l'effacement des marqueurs KV : {0}",
+  "[DrugReferenceService] deleted installed_resources dataset row": "[DrugReferenceService] ligne du jeu de données supprimée de installed_resources",
+  "[DrugReferenceService] deleting install row failed: {0}": "[DrugReferenceService] échec de la suppression de la ligne d'installation : {0}"
 }
