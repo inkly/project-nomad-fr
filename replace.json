@@ -249,5 +249,19 @@
     ],
     "from": "const DEFAULT_MAP_VIEW = { longitude: -101, latitude: 40, zoom: 3.5 }",
     "to": "const DEFAULT_MAP_VIEW = { longitude: 2.5, latitude: 46.5, zoom: 5 }"
+  },
+  {
+    "files": [
+      "admin/app/services/docker_service.ts"
+    ],
+    "from": "'https://github.com/Crosstalk-Solutions/project-nomad/raw/refs/heads/main/install/wikipedia_en_100_mini_2026-01.zim'",
+    "to": "'https://download.kiwix.org/zim/wikipedia/wikipedia_fr_top_mini_2026-10.zim'"
+  },
+  {
+    "files": [
+      "admin/app/services/docker_service.ts"
+    ],
+    "from": "const filename = 'wikipedia_en_100_mini_2026-01.zim'",
+    "to": "const filename = 'wikipedia_fr_top_mini_2026-10.zim'"
   }
 ]

@@ -22,6 +22,8 @@ puis publie l'image et la branche `dist`. Il n'y a donc jamais de fusion à fair
   par situation dans `strings/admin/app/data/conditions.ts.json`) ;
 - les messages des scripts d'installation, de mise à jour, de démarrage, d'arrêt et de désinstallation (`scripts.json`) ;
 - les notes de version, entrée par entrée (`notes.json`) : celles d'une nouvelle version restent en anglais tant qu'elles n'y sont pas ajoutées ;
+- le Wikipédia de démarrage de la Bibliothèque : « Le meilleur de Wikipédia » en français (146 Mo) à la place du Wikipedia 100 anglais
+  (`replace.json` ; à garder identique à l'entrée `top_mini` de `overlay/collections/wikipedia.json`) ;
 - les réglages par défaut : bibliothèque Kiwix filtrée sur le français, dates au format français,
   assistant IA qui répond en français, mises à jour tirées de ce dépôt (`replace.json`).
 
