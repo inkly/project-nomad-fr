@@ -175,6 +175,38 @@ function translateShell(src, messages, used) {
   }).join('\n')
 }
 
+// Notes de version : traduites entrée par entrée, pour qu'une nouvelle version d'origine apparaisse aussitôt
+// (ses entrées restent en anglais tant qu'elles ne sont pas dans notes.json) au lieu d'être masquée.
+const MONTHS = { January: 'janvier', February: 'février', March: 'mars', April: 'avril', May: 'mai', June: 'juin', July: 'juillet', August: 'août', September: 'septembre', October: 'octobre', November: 'novembre', December: 'décembre' }
+const THANKS = [[' and ', ' et '], ['for the contribution', 'pour la contribution'], ['for the fix', 'pour le correctif'], ['for the bug report', 'pour le signalement'], ['for the recommendation', 'pour la recommandation'], ['for the suggestion', 'pour la suggestion'], ['for the find', 'pour la trouvaille']]
+const BULLET = /^(\s*[-*] )(?:\*\*([^*]+)\*\*(:?) ?)?(.*?)((?: \(#[\d, #]+\))?)(\.?)((?: Thanks [^!]*!)?)\s*$/
+function translateNotes(src, { lines, headings, areas, texts }, used, missing) {
+  return src.split('\n').map((raw) => {
+    const line = raw.replace(/\r$/, '')
+    const cr = raw.length > line.length ? '\r' : ''
+    if (Object.hasOwn(lines, line.trim())) return lines[line.trim()] + cr
+    if (/^## Version /.test(line)) return line.replace(/([A-Z][a-z]+) (\d{1,2}), (\d{4})/g, (m, mo, d, y) => (MONTHS[mo] ? `${d === '1' ? '1er' : d} ${MONTHS[mo]} ${y}` : m)) + cr
+    const h = line.match(/^(### (?:[^A-Za-z]+ )?)([A-Za-z ]+?)\s*$/)
+    if (h) return (Object.hasOwn(headings, h[2]) ? h[1] + headings[h[2]] : line) + cr
+    const b = line.match(BULLET)
+    if (!b || !b[4]) return raw
+    const [, lead, area, colon, text, refs, dot, thanks] = b
+    if (!Object.hasOwn(texts, text)) {
+      if (/[A-Za-z]{3,} [a-z]{2,}/.test(text)) missing.push(text)
+      return raw
+    }
+    used.add(text)
+    let out = lead
+    if (area) {
+      const name = area.replace(/:$/, '')
+      out += `**${areas[name] ?? name}**${colon || area.endsWith(':') ? ' :' : ''} `
+    }
+    out += texts[text] + refs + dot
+    if (thanks) out += THANKS.reduce((t, [en, fr]) => t.replaceAll(en, fr), thanks.replace(' Thanks ', ' Merci à ').replace(/!$/, ' !'))
+    return out + cr
+  }).join('\n')
+}
+
 // node apply.mjs --selftest : vérifie le réécrivain sur des cas types.
 if (args.includes('--selftest')) {
   const t = (src, dict, want) => {
@@ -198,6 +230,12 @@ if (args.includes('--selftest')) {
     try { translateShell('echo "x"', { x: bad }, new Set()) } catch { ok = true }
     if (!ok) throw new Error('selftest shell: traduction dangereuse acceptée : ' + bad)
   }
+  const notesCfg = { lines: { '# Release Notes': '# Notes de version' }, headings: { 'Bug Fixes': 'Corrections' }, areas: { Maps: 'Cartes' }, texts: { 'fix the pin': 'corrige le repère', 'Added x': 'Ajout de x' } }
+  const notesIn = ['# Release Notes', '## Version 1.2.0 - March 1, 2026', '### 🐛 Bug Fixes', '- **Maps**: fix the pin (#12, #13). Thanks @a and @b for the contribution!', '- **Maps:** Added x. Thanks @c-d[bot]!', '- **Maps**: brand new entry (#14). Thanks @a for the fix!', '---']
+  const notesWant = ['# Notes de version', '## Version 1.2.0 - 1er mars 2026', '### 🐛 Corrections', '- **Cartes** : corrige le repère (#12, #13). Merci à @a et @b pour la contribution !', '- **Cartes** : Ajout de x. Merci à @c-d[bot] !', notesIn[5], '---']
+  const notesMissing = []
+  const notesOut = translateNotes(notesIn.join('\n'), notesCfg, new Set(), notesMissing)
+  if (notesOut !== notesWant.join('\n') || notesMissing.join() !== 'brand new entry') throw new Error('selftest notes:\n' + notesOut + '\n' + notesMissing)
   console.log('selftest OK')
   process.exit(0)
 }
@@ -276,6 +314,24 @@ if (fs.existsSync(scriptsFile)) {
   }
   for (const k of Object.keys(messages)) if (!used.has(k)) problem(`PÉRIMÉ    scripts.json: « ${k.slice(0, 90)} » introuvable (texte modifié en amont)`)
   translated += used.size
+}
+
+// 1 ter. Notes de version
+const notesFile = path.join(layer, 'notes.json')
+if (fs.existsSync(notesFile)) {
+  const notes = JSON.parse(fs.readFileSync(notesFile, 'utf8'))
+  const target = path.join(root, notes.file)
+  if (!fs.existsSync(target)) problem(`DISPARU   ${notes.file} (fichier supprimé ou déplacé en amont)`)
+  else {
+    const used = new Set()
+    const missing = []
+    const out = translateNotes(fs.readFileSync(target, 'utf8'), notes, used, missing)
+    for (const k of Object.keys(notes.texts)) if (!used.has(k)) problem(`PÉRIMÉ    notes.json: « ${k.slice(0, 90)} » introuvable (texte modifié en amont)`)
+    if (missing.length) console.log(`Notes de version : ${missing.length} entrée(s) pas encore traduite(s), laissée(s) en anglais`)
+    if (todo) for (const k of missing) console.log(`À TRADUIRE ${notes.file}: « ${k.slice(0, 110)} »`)
+    translated += used.size
+    if (!check) fs.writeFileSync(target, out)
+  }
 }
 
 if (todo) {
