@@ -3,6 +3,7 @@
  "lines": {
   "# Release Notes": "# Notes de version",
   "## Support": "## Assistance",
+  "## Unreleased": "## Version en préparation",
   "- **OpenStreetMap**:": "- **OpenStreetMap** :",
   "- **ZIM Manager**:": "- **Gestionnaire de ZIM** :",
   "- **Bug Reports:** [GitHub Issues](https://github.com/Crosstalk-Solutions/project-nomad/issues)": "- **Signaler un problème** : [tickets GitHub](https://github.com/Crosstalk-Solutions/project-nomad/issues) du projet d'origine",
