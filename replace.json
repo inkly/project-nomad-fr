@@ -242,5 +242,12 @@
     ],
     "from": "/timed out after \\d+ms[^\\n]{0,160}/",
     "to": "/(?:timed out after|délai dépassé après) \\d+ms[^\\n]{0,160}/"
+  },
+  {
+    "files": [
+      "admin/inertia/components/maps/MapComponent.tsx"
+    ],
+    "from": "const DEFAULT_MAP_VIEW = { longitude: -101, latitude: 40, zoom: 3.5 }",
+    "to": "const DEFAULT_MAP_VIEW = { longitude: 2.5, latitude: 46.5, zoom: 5 }"
   }
 ]
