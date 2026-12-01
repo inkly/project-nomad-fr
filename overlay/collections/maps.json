@@ -336,6 +336,290 @@
       ]
     },
     {
+      "name": "France d’outre-mer",
+      "slug": "france-outre-mer",
+      "description": "Guadeloupe, Martinique, Guyane, La Réunion, Mayotte et six collectivités, au niveau de détail des rues.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "guadeloupe",
+          "version": "2026-11",
+          "title": "Guadeloupe",
+          "description": "Carte détaillée de la Guadeloupe.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/guadeloupe_2026-11.pmtiles",
+          "size_mb": 19
+        },
+        {
+          "id": "martinique",
+          "version": "2026-11",
+          "title": "Martinique",
+          "description": "Carte détaillée de la Martinique.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/martinique_2026-11.pmtiles",
+          "size_mb": 14
+        },
+        {
+          "id": "guyane",
+          "version": "2026-11",
+          "title": "Guyane",
+          "description": "Carte détaillée de la Guyane.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/guyane_2026-11.pmtiles",
+          "size_mb": 39
+        },
+        {
+          "id": "la-reunion",
+          "version": "2026-11",
+          "title": "La Réunion",
+          "description": "Carte détaillée de La Réunion.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/la-reunion_2026-11.pmtiles",
+          "size_mb": 23
+        },
+        {
+          "id": "mayotte",
+          "version": "2026-11",
+          "title": "Mayotte",
+          "description": "Carte détaillée de Mayotte.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/mayotte_2026-11.pmtiles",
+          "size_mb": 9
+        },
+        {
+          "id": "saint-pierre-et-miquelon",
+          "version": "2026-11",
+          "title": "Saint-Pierre-et-Miquelon",
+          "description": "Carte détaillée de Saint-Pierre-et-Miquelon.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/saint-pierre-et-miquelon_2026-11.pmtiles",
+          "size_mb": 3
+        },
+        {
+          "id": "saint-barthelemy",
+          "version": "2026-11",
+          "title": "Saint-Barthélemy",
+          "description": "Carte détaillée de Saint-Barthélemy.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/saint-barthelemy_2026-11.pmtiles",
+          "size_mb": 1
+        },
+        {
+          "id": "saint-martin",
+          "version": "2026-11",
+          "title": "Saint-Martin",
+          "description": "Carte détaillée de Saint-Martin.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/saint-martin_2026-11.pmtiles",
+          "size_mb": 3
+        },
+        {
+          "id": "wallis-et-futuna",
+          "version": "2026-11",
+          "title": "Wallis-et-Futuna",
+          "description": "Carte détaillée de Wallis-et-Futuna.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/wallis-et-futuna_2026-11.pmtiles",
+          "size_mb": 1
+        },
+        {
+          "id": "polynesie-francaise",
+          "version": "2026-11",
+          "title": "Polynésie française",
+          "description": "Carte détaillée de la Polynésie française.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/polynesie-francaise_2026-11.pmtiles",
+          "size_mb": 27
+        },
+        {
+          "id": "nouvelle-caledonie",
+          "version": "2026-11",
+          "title": "Nouvelle-Calédonie",
+          "description": "Carte détaillée de la Nouvelle-Calédonie.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/nouvelle-caledonie_2026-11.pmtiles",
+          "size_mb": 23
+        }
+      ]
+    },
+    {
+      "name": "Guadeloupe",
+      "slug": "om-guadeloupe",
+      "description": "Carte détaillée de la Guadeloupe uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "guadeloupe",
+          "version": "2026-11",
+          "title": "Guadeloupe",
+          "description": "Carte détaillée de la Guadeloupe.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/guadeloupe_2026-11.pmtiles",
+          "size_mb": 19
+        }
+      ]
+    },
+    {
+      "name": "Martinique",
+      "slug": "om-martinique",
+      "description": "Carte détaillée de la Martinique uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "martinique",
+          "version": "2026-11",
+          "title": "Martinique",
+          "description": "Carte détaillée de la Martinique.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/martinique_2026-11.pmtiles",
+          "size_mb": 14
+        }
+      ]
+    },
+    {
+      "name": "Guyane",
+      "slug": "om-guyane",
+      "description": "Carte détaillée de la Guyane uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "guyane",
+          "version": "2026-11",
+          "title": "Guyane",
+          "description": "Carte détaillée de la Guyane.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/guyane_2026-11.pmtiles",
+          "size_mb": 39
+        }
+      ]
+    },
+    {
+      "name": "La Réunion",
+      "slug": "om-la-reunion",
+      "description": "Carte détaillée de La Réunion uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "la-reunion",
+          "version": "2026-11",
+          "title": "La Réunion",
+          "description": "Carte détaillée de La Réunion.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/la-reunion_2026-11.pmtiles",
+          "size_mb": 23
+        }
+      ]
+    },
+    {
+      "name": "Mayotte",
+      "slug": "om-mayotte",
+      "description": "Carte détaillée de Mayotte uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "mayotte",
+          "version": "2026-11",
+          "title": "Mayotte",
+          "description": "Carte détaillée de Mayotte.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/mayotte_2026-11.pmtiles",
+          "size_mb": 9
+        }
+      ]
+    },
+    {
+      "name": "Saint-Pierre-et-Miquelon",
+      "slug": "om-saint-pierre-et-miquelon",
+      "description": "Carte détaillée de Saint-Pierre-et-Miquelon uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "saint-pierre-et-miquelon",
+          "version": "2026-11",
+          "title": "Saint-Pierre-et-Miquelon",
+          "description": "Carte détaillée de Saint-Pierre-et-Miquelon.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/saint-pierre-et-miquelon_2026-11.pmtiles",
+          "size_mb": 3
+        }
+      ]
+    },
+    {
+      "name": "Saint-Barthélemy",
+      "slug": "om-saint-barthelemy",
+      "description": "Carte détaillée de Saint-Barthélemy uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "saint-barthelemy",
+          "version": "2026-11",
+          "title": "Saint-Barthélemy",
+          "description": "Carte détaillée de Saint-Barthélemy.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/saint-barthelemy_2026-11.pmtiles",
+          "size_mb": 1
+        }
+      ]
+    },
+    {
+      "name": "Saint-Martin",
+      "slug": "om-saint-martin",
+      "description": "Carte détaillée de Saint-Martin uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "saint-martin",
+          "version": "2026-11",
+          "title": "Saint-Martin",
+          "description": "Carte détaillée de Saint-Martin.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/saint-martin_2026-11.pmtiles",
+          "size_mb": 3
+        }
+      ]
+    },
+    {
+      "name": "Wallis-et-Futuna",
+      "slug": "om-wallis-et-futuna",
+      "description": "Carte détaillée de Wallis-et-Futuna uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "wallis-et-futuna",
+          "version": "2026-11",
+          "title": "Wallis-et-Futuna",
+          "description": "Carte détaillée de Wallis-et-Futuna.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/wallis-et-futuna_2026-11.pmtiles",
+          "size_mb": 1
+        }
+      ]
+    },
+    {
+      "name": "Polynésie française",
+      "slug": "om-polynesie-francaise",
+      "description": "Carte détaillée de la Polynésie française uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "polynesie-francaise",
+          "version": "2026-11",
+          "title": "Polynésie française",
+          "description": "Carte détaillée de la Polynésie française.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/polynesie-francaise_2026-11.pmtiles",
+          "size_mb": 27
+        }
+      ]
+    },
+    {
+      "name": "Nouvelle-Calédonie",
+      "slug": "om-nouvelle-caledonie",
+      "description": "Carte détaillée de la Nouvelle-Calédonie uniquement.",
+      "icon": "IconMap",
+      "language": "fr",
+      "resources": [
+        {
+          "id": "nouvelle-caledonie",
+          "version": "2026-11",
+          "title": "Nouvelle-Calédonie",
+          "description": "Carte détaillée de la Nouvelle-Calédonie.",
+          "url": "https://github.com/inkly/project-nomad-fr-cartes/releases/download/cartes-2026-11/nouvelle-caledonie_2026-11.pmtiles",
+          "size_mb": 23
+        }
+      ]
+    },
+    {
       "name": "Belgique",
       "slug": "belgique",
       "description": "Carte détaillée de la Belgique.",
