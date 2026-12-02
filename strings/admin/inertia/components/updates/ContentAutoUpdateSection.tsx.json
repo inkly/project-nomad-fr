@@ -24,5 +24,14 @@
   "Last run:": "Dernière exécution :",
   "Last error:": "Dernière erreur :",
   "All installed content is up to date. New versions will appear here when detected.": "Tout le contenu installé est à jour. Les nouvelles versions apparaîtront ici dès qu'elles seront détectées.",
-  "Skipped — exceeds data cap, update manually": "Ignoré — dépasse le plafond de données, à mettre à jour manuellement"
+  "Skipped — exceeds data cap, update manually": "Ignoré — dépasse le plafond de données, à mettre à jour manuellement",
+  "24 hours (1 day)": "24 heures (1 jour)",
+  "48 hours (2 days)": "48 heures (2 jours)",
+  "72 hours (3 days)": "72 heures (3 jours)",
+  "7 days": "7 jours",
+  "@jsxexpr currently inside": "actuellement dedans",
+  "@jsxexpr currently outside": "actuellement dehors",
+  "@jsxexpr (up to date)": "(à jour)",
+  "@jsxexpr unlimited": "illimité",
+  "Automatically download newer versions of your installed Information Library content (ZIM files) and maps during your chosen window. Content downloads can be very large, so set a per-window data cap to limit how much is pulled at once. We recommend allowing at least 0.5 GB per update window to ensure most updates can be pulled in a timely manner, but you can set a lower cap if you have very limited bandwidth and don't mind some updates being skipped (they will still appear in the UI and can be updated manually). If an update repeatedly fails to download within the window, it will be automatically disabled and require manual intervention to re-enable.": "Télécharge automatiquement les nouvelles éditions des contenus installés de la Bibliothèque d'information (fichiers ZIM) et des cartes pendant la fenêtre choisie. Ces téléchargements peuvent être très volumineux : fixez un plafond de données par fenêtre pour limiter ce qui est récupéré en une fois. Nous conseillons d'autoriser au moins 0,5 Go par fenêtre pour que la plupart des mises à jour passent dans un délai raisonnable, mais vous pouvez fixer un plafond plus bas si votre débit est très limité et que vous acceptez que certaines mises à jour soient ignorées (elles restent visibles dans l'interface et peuvent être lancées à la main). Si une mise à jour échoue plusieurs fois à se télécharger dans la fenêtre, elle est désactivée automatiquement et doit être réactivée à la main."
 }

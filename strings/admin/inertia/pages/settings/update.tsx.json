@@ -56,5 +56,6 @@
   "No logs available yet...": "Aucun journal disponible pour l'instant...",
   "Close": "Fermer",
   "Polling update status (container may be restarting)...": "Interrogation de l'état de la mise à jour (le conteneur est peut-être en train de redémarrer)...",
-  "Error updating setting:": "Erreur pendant la mise à jour du réglage :"
+  "Error updating setting:": "Erreur pendant la mise à jour du réglage :",
+  "Receive release candidate (RC) versions before they are officially released. Note: RC versions may contain bugs and are not recommended for environments where stability and data integrity are critical.": "Recevez les préversions (RC) avant leur sortie officielle. À noter : les préversions peuvent contenir des bogues et sont déconseillées là où la stabilité et l'intégrité des données sont essentielles."
 }

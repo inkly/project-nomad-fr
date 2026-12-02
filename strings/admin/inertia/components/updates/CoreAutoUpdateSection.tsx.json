@@ -21,5 +21,10 @@
   "Currently inside the window": "Actuellement dans la fenêtre",
   "Currently outside the window": "Actuellement hors de la fenêtre",
   "Last check:": "Dernière vérification :",
-  "Last error:": "Dernière erreur :"
+  "Last error:": "Dernière erreur :",
+  "24 hours (1 day)": "24 heures (1 jour)",
+  "48 hours (2 days)": "48 heures (2 jours)",
+  "72 hours (3 days)": "72 heures (3 jours)",
+  "7 days": "7 jours",
+  "Automatically install minor and patch updates during your chosen window. Major versions always require a manual update due to their potentially breaking nature.": "Installe automatiquement les mises à jour mineures et correctives pendant la fenêtre choisie. Les versions majeures demandent toujours une mise à jour manuelle, car elles peuvent introduire des changements incompatibles."
 }

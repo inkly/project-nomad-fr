@@ -7,5 +7,9 @@
   "Update window:": "Fenêtre de mise à jour :",
   "); cool-off": ") ; délai d'attente",
   "Last run:": "Dernière exécution :",
-  "No apps are opted in yet. Enable auto-update on individual apps from the Supply Depot.": "Aucune application n'est encore inscrite. Activez la mise à jour automatique application par application depuis le Dépôt de ravitaillement."
+  "No apps are opted in yet. Enable auto-update on individual apps from the Supply Depot.": "Aucune application n'est encore inscrite. Activez la mise à jour automatique application par application depuis le Dépôt de ravitaillement.",
+  "@jsxexpr currently inside": "actuellement dedans",
+  "@jsxexpr currently outside": "actuellement dehors",
+  "@jsxexpr (up to date)": "(à jour)",
+  "Automatically install minor and patch updates for apps you've opted in (toggle each app in Supply Depot). Major versions always require a manual update. Uses the same update window and cool-off period as the core schedule above.": "Installe automatiquement les mises à jour mineures et correctives des applications que vous avez inscrites (à activer pour chaque application dans le Dépôt de ravitaillement). Les versions majeures demandent toujours une mise à jour manuelle. Utilise la même fenêtre et le même délai d'attente que la planification du système ci-dessus."
 }
