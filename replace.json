@@ -277,5 +277,33 @@
     ],
     "from": "const rawStyles = JSON.parse(baseStyle.toString()) as BaseStylesFile",
     "to": "const rawStyles = JSON.parse(\n      baseStyle.toString().replace(/\\[\\s*\"get\"\\s*,\\s*\"name:en\"\\s*\\]/g, '[\"coalesce\",[\"get\",\"name:fr\"],[\"get\",\"name:en\"]]')\n    ) as BaseStylesFile"
+  },
+  {
+    "files": [
+      "admin/app/services/download_service.ts"
+    ],
+    "from": "const modelDownloads = modelTagged.map(({ job }) => ({",
+    "to": "const modelDownloads = modelTagged.map(({ job, state }) => ({"
+  },
+  {
+    "files": [
+      "admin/app/services/download_service.ts"
+    ],
+    "from": "status: (job.failedReason ? 'failed' : 'active') as 'active' | 'failed',",
+    "to": "status: state,"
+  },
+  {
+    "files": [
+      "admin/app/jobs/download_model_job.ts"
+    ],
+    "from": "attempts: 40, // Many attempts since services may take considerable time to install",
+    "to": "attempts: 160, // Many attempts since services may take considerable time to install"
+  },
+  {
+    "files": [
+      "admin/app/jobs/download_model_job.ts"
+    ],
+    "from": "delay: 60000, // Check every 60 seconds",
+    "to": "delay: 15000, // Check every 15 seconds"
   }
 ]
