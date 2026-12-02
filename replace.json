@@ -326,5 +326,12 @@
     ],
     "from": "const models = await this.retrieveAndRefreshModels(sort, force)",
     "to": "// Description française quand la couche en fournit une (constants/ollama_descriptions_fr.ts), anglaise sinon.\n      const models =\n        (await this.retrieveAndRefreshModels(sort, force))?.map((m) => ({\n          ...m,\n          description: OLLAMA_DESCRIPTIONS_FR[m.name] ?? m.description,\n        })) ?? null"
+  },
+  {
+    "files": [
+      "install/update_nomad.sh"
+    ],
+    "from": "${nomad_dir}/start_nomad.sh",
+    "to": "/opt/project-nomad/start_nomad.sh"
   }
 ]
