@@ -368,6 +368,18 @@ for (const rel of overlays) {
   if (!check && current !== null) fs.copyFileSync(path.join(overlayDir, rel), path.join(root, rel))
 }
 
+// 2 bis. Fichiers ajoutés : ceux de ajouts/ n'existent pas dans le projet d'origine (ex. un dictionnaire français).
+const addDir = path.join(layer, 'ajouts')
+const additions = fs.existsSync(addDir) ? walk(addDir, () => true).map((f) => posix(path.relative(addDir, f))) : []
+for (const rel of additions) {
+  // Si le projet d'origine crée un jour un fichier du même nom, il n'est pas écrasé en silence.
+  if (fs.existsSync(path.join(root, rel))) problem(`CONFLIT   ${rel}: ce fichier ajouté par la couche existe maintenant en amont`, true)
+  else if (!check) {
+    fs.mkdirSync(path.dirname(path.join(root, rel)), { recursive: true })
+    fs.copyFileSync(path.join(addDir, rel), path.join(root, rel))
+  }
+}
+
 // 3. Remplacements littéraux
 const replaceFile = path.join(layer, 'replace.json')
 for (const { files, from, to } of fs.existsSync(replaceFile) ? JSON.parse(fs.readFileSync(replaceFile, 'utf8')) : []) {

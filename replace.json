@@ -312,5 +312,19 @@
     ],
     "from": "tags: model.tags && model.tags.length > 0 ? [model.tags[0]] : [],",
     "to": "tags:\n            model.tags && model.tags.length > 0\n              ? [model.tags.find((t) => t.name === `${model.name}:latest`) ?? model.tags[0]]\n              : [],"
+  },
+  {
+    "files": [
+      "admin/app/services/ollama_service.ts"
+    ],
+    "from": "import { EMBEDDING_MODEL_NAME, FALLBACK_RECOMMENDED_OLLAMA_MODELS } from '../../constants/ollama.js'",
+    "to": "import { EMBEDDING_MODEL_NAME, FALLBACK_RECOMMENDED_OLLAMA_MODELS } from '../../constants/ollama.js'\nimport { OLLAMA_DESCRIPTIONS_FR } from '../../constants/ollama_descriptions_fr.js'"
+  },
+  {
+    "files": [
+      "admin/app/services/ollama_service.ts"
+    ],
+    "from": "const models = await this.retrieveAndRefreshModels(sort, force)",
+    "to": "// Description française quand la couche en fournit une (constants/ollama_descriptions_fr.ts), anglaise sinon.\n      const models =\n        (await this.retrieveAndRefreshModels(sort, force))?.map((m) => ({\n          ...m,\n          description: OLLAMA_DESCRIPTIONS_FR[m.name] ?? m.description,\n        })) ?? null"
   }
 ]

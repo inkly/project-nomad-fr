@@ -26,6 +26,8 @@ puis publie l'image et la branche `dist`. Il n'y a donc jamais de fusion à fair
   (`replace.json`) ;
 - les liens Kiwix : chaque semaine, `kiwix.py` fait suivre aux catalogues et au Wikipédia de démarrage la dernière édition
   de chaque fichier, Kiwix retirant les anciennes (tâche « Mettre à jour les liens Kiwix ») ;
+- les descriptions des modèles d'IA du catalogue (`ajouts/admin/constants/ollama_descriptions_fr.ts`, un fichier que la couche
+  ajoute au lieu de le traduire ; un modèle qui n'y figure pas garde sa description anglaise) ;
 - les réglages par défaut : bibliothèque Kiwix filtrée sur le français, dates au format français,
   assistant IA qui répond en français, mises à jour tirées de ce dépôt (`replace.json`).
 
