@@ -270,5 +270,12 @@
     ],
     "from": "const SEMVER_TAG = /^\\d+\\.\\d+\\.\\d+$/",
     "to": "const SEMVER_TAG = /^\\d+\\.\\d+\\.\\d+(\\.\\d+)?$/"
+  },
+  {
+    "files": [
+      "admin/app/services/map_service.ts"
+    ],
+    "from": "const rawStyles = JSON.parse(baseStyle.toString()) as BaseStylesFile",
+    "to": "const rawStyles = JSON.parse(\n      baseStyle.toString().replace(/\\[\\s*\"get\"\\s*,\\s*\"name:en\"\\s*\\]/g, '[\"coalesce\",[\"get\",\"name:fr\"],[\"get\",\"name:en\"]]')\n    ) as BaseStylesFile"
   }
 ]

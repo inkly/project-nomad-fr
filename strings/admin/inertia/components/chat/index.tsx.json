@@ -27,5 +27,6 @@
   "Error sending message:": "Erreur pendant l'envoi du message :",
   "Failed to normalize loaded models on chat-page mount:": "Échec de la normalisation des modèles chargés à l'ouverture de la page de discussion :",
   "Failed to unload previous chat model:": "Échec du déchargement du modèle de discussion précédent :",
-  "Failed to unload non-target chat models on session switch:": "Échec du déchargement des autres modèles de discussion au changement de session :"
+  "Failed to unload non-target chat models on session switch:": "Échec du déchargement des autres modèles de discussion au changement de session :",
+  "New Chat": "Nouveau chat"
 }
