@@ -333,5 +333,61 @@
     ],
     "from": "${nomad_dir}/start_nomad.sh",
     "to": "/opt/project-nomad/start_nomad.sh"
+  },
+  {
+    "files": [
+      "admin/app/services/ollama_service.ts"
+    ],
+    "from": "const parsePulls = (pulls: string) => {",
+    "to": "const parsePulls = (pulls: string | null) => {\n          if (!pulls) return 0"
+  },
+  {
+    "files": [
+      "admin/app/services/ollama_service.ts"
+    ],
+    "from": "const firstThree = sortedByPulls.slice(0, 3)",
+    "to": "const firstThree = models.some((m) => m.estimated_pulls)\n        ? sortedByPulls.slice(0, 3)\n        : FALLBACK_RECOMMENDED_OLLAMA_MODELS.flatMap((f) => models.filter((m) => m.name === f.name))"
+  },
+  {
+    "files": [
+      "admin/constants/ollama.ts"
+    ],
+    "from": "name: 'llama3.1:8b-text-q4_1',",
+    "to": "name: 'llama3.1:latest',"
+  },
+  {
+    "files": [
+      "admin/constants/ollama.ts"
+    ],
+    "from": "size: '5.1 GB',",
+    "to": "size: '4.9 GB',"
+  },
+  {
+    "files": [
+      "admin/constants/ollama.ts"
+    ],
+    "from": "name: 'deepseek-r1:1.5b',",
+    "to": "name: 'deepseek-r1:latest',"
+  },
+  {
+    "files": [
+      "admin/constants/ollama.ts"
+    ],
+    "from": "size: '1.1 GB',",
+    "to": "size: '5.2 GB',"
+  },
+  {
+    "files": [
+      "admin/constants/ollama.ts"
+    ],
+    "from": "name: 'llama3.2:1b-text-q2_K',",
+    "to": "name: 'llama3.2:latest',"
+  },
+  {
+    "files": [
+      "admin/constants/ollama.ts"
+    ],
+    "from": "size: '581 MB',",
+    "to": "size: '2.0 GB',"
   }
 ]
