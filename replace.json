@@ -305,5 +305,12 @@
     ],
     "from": "delay: 60000, // Check every 60 seconds",
     "to": "delay: 15000, // Check every 15 seconds"
+  },
+  {
+    "files": [
+      "admin/app/services/ollama_service.ts"
+    ],
+    "from": "tags: model.tags && model.tags.length > 0 ? [model.tags[0]] : [],",
+    "to": "tags:\n            model.tags && model.tags.length > 0\n              ? [model.tags.find((t) => t.name === `${model.name}:latest`) ?? model.tags[0]]\n              : [],"
   }
 ]
