@@ -446,11 +446,11 @@
             },
             {
               "id": "learnaianywhere_fr_all",
-              "version": "2026-11",
+              "version": "2026-12",
               "title": "Learn AI Anywhere",
               "description": "Initiation à l'intelligence artificielle",
-              "url": "https://download.kiwix.org/zim/community/learnaianywhere_fr_all_2026-11.zim",
-              "size_mb": 94
+              "url": "https://download.kiwix.org/zim/community/learnaianywhere_fr_all_2026-12.zim",
+              "size_mb": 88
             }
           ]
         },
