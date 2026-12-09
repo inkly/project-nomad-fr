@@ -1,0 +1,476 @@
+{
+  "spec_version": "2026-03-15",
+  "categories": [
+    {
+      "name": "Médecine",
+      "slug": "medicine",
+      "icon": "IconStethoscope",
+      "description": "Références médicales, guides et encyclopédies pour s'informer sur la santé et se préparer aux urgences.",
+      "language": "fr",
+      "tiers": [
+        {
+          "name": "Essentiel",
+          "slug": "medicine-essential",
+          "description": "Les bases : l'encyclopédie médicale de Wikipédia, sans images, et les notices officielles des médicaments. Commencez ici.",
+          "recommended": true,
+          "resources": [
+            {
+              "id": "wikipedia_fr_medicine_nopic",
+              "version": "2026-10",
+              "title": "Wikipédia Médecine (sans images)",
+              "description": "Les articles de médecine de Wikipédia en français",
+              "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_fr_medicine_nopic_2026-10.zim",
+              "size_mb": 306
+            },
+            {
+              "id": "openfda-drug-labels",
+              "type": "dataset",
+              "version": "2026-11",
+              "title": "Référence médicaments",
+              "description": "Notices officielles françaises (ANSM) hors ligne : recherche par nom ou par symptôme",
+              "url": "https://github.com/inkly/project-nomad-fr-medicaments/releases/latest/download/download.json",
+              "size_mb": 40
+            }
+          ]
+        },
+        {
+          "name": "Standard",
+          "slug": "medicine-standard",
+          "description": "Ajoute des émissions de vulgarisation sur la médecine et le corps humain.",
+          "includesTier": "medicine-essential",
+          "resources": [
+            {
+              "id": "cest-pas-sorcier_fr_medecine",
+              "version": "2026-11",
+              "title": "C'est pas sorcier — Médecine",
+              "description": "Émissions de vulgarisation scientifique sur la médecine",
+              "url": "https://download.kiwix.org/zim/videos/cest-pas-sorcier_fr_medecine_2026-11.zim",
+              "size_mb": 2992
+            },
+            {
+              "id": "cest-pas-sorcier_fr_corps-humain",
+              "version": "2026-11",
+              "title": "C'est pas sorcier — Corps humain",
+              "description": "Émissions de vulgarisation sur le fonctionnement du corps",
+              "url": "https://download.kiwix.org/zim/videos/cest-pas-sorcier_fr_corps-humain_2026-11.zim",
+              "size_mb": 2946
+            }
+          ]
+        },
+        {
+          "name": "Complet",
+          "slug": "medicine-comprehensive",
+          "description": "La version illustrée de l'encyclopédie médicale et des cours de biologie en vidéo.",
+          "includesTier": "medicine-standard",
+          "resources": [
+            {
+              "id": "wikipedia_fr_medicine_maxi",
+              "version": "2026-10",
+              "title": "Wikipédia Médecine (illustré)",
+              "description": "Les articles de médecine de Wikipédia, avec les images",
+              "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_fr_medicine_maxi_2026-10.zim",
+              "size_mb": 824
+            },
+            {
+              "id": "biologie-tout-compris_fr_all",
+              "version": "2026-09",
+              "title": "Biologie tout compris",
+              "description": "Cours de biologie en vidéo",
+              "url": "https://download.kiwix.org/zim/videos/biologie-tout-compris_fr_all_2026-09.zim",
+              "size_mb": 3913
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Survie et préparation",
+      "slug": "survival",
+      "icon": "IconShieldCheck",
+      "description": "Autonomie, préparation aux situations d'urgence et connaissances pratiques.",
+      "language": "fr",
+      "tiers": [
+        {
+          "name": "Essentiel",
+          "slug": "survival-essential",
+          "description": "Savoirs pratiques d'autonomie et de résilience. Commencez ici.",
+          "recommended": true,
+          "resources": [
+            {
+              "id": "lastcodex.org_fr_all",
+              "version": "2026-11",
+              "title": "Last Codex",
+              "description": "Base de connaissances francophone du site lastcodex.org",
+              "url": "https://download.kiwix.org/zim/community/lastcodex.org_fr_all_2026-11.zim",
+              "size_mb": 268
+            },
+            {
+              "id": "ekopedia_fr_all_maxi",
+              "version": "2021-03",
+              "title": "Ékopédia",
+              "description": "Encyclopédie pratique des techniques alternatives de vie",
+              "url": "https://download.kiwix.org/zim/other/ekopedia_fr_all_maxi_2021-03.zim",
+              "size_mb": 16
+            }
+          ]
+        },
+        {
+          "name": "Standard",
+          "slug": "survival-standard",
+          "description": "Ajoute un guide de voyage mondial et des émissions sur l'énergie.",
+          "includesTier": "survival-essential",
+          "resources": [
+            {
+              "id": "wikivoyage_fr_all_maxi",
+              "version": "2026-10",
+              "title": "Wikivoyage",
+              "description": "Guide de voyage libre : pays, régions, conseils pratiques",
+              "url": "https://download.kiwix.org/zim/wikivoyage/wikivoyage_fr_all_maxi_2026-10.zim",
+              "size_mb": 237
+            },
+            {
+              "id": "cest-pas-sorcier_fr_energie",
+              "version": "2026-11",
+              "title": "C'est pas sorcier — Énergie",
+              "description": "Émissions de vulgarisation sur les énergies",
+              "url": "https://download.kiwix.org/zim/videos/cest-pas-sorcier_fr_energie_2026-11.zim",
+              "size_mb": 1142
+            }
+          ]
+        },
+        {
+          "name": "Complet",
+          "slug": "survival-comprehensive",
+          "description": "Géographie et défense en vidéo.",
+          "includesTier": "survival-standard",
+          "resources": [
+            {
+              "id": "cest-pas-sorcier_fr_geographie",
+              "version": "2026-11",
+              "title": "C'est pas sorcier — Géographie",
+              "description": "Émissions de vulgarisation sur la géographie",
+              "url": "https://download.kiwix.org/zim/videos/cest-pas-sorcier_fr_geographie_2026-11.zim",
+              "size_mb": 5819
+            },
+            {
+              "id": "cest-pas-sorcier_fr_defense",
+              "version": "2026-11",
+              "title": "C'est pas sorcier — Défense",
+              "description": "Émissions de vulgarisation sur la défense",
+              "url": "https://download.kiwix.org/zim/videos/cest-pas-sorcier_fr_defense_2026-11.zim",
+              "size_mb": 2101
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Éducation et références",
+      "slug": "education",
+      "icon": "IconSchool",
+      "description": "Encyclopédies, manuels, cours et vidéos pédagogiques.",
+      "language": "fr",
+      "tiers": [
+        {
+          "name": "Essentiel",
+          "slug": "education-essential",
+          "description": "Encyclopédie junior, manuels libres et vidéos pour l'école primaire. Commencez ici.",
+          "recommended": true,
+          "resources": [
+            {
+              "id": "vikidia_fr_all_nopic",
+              "version": "2026-09",
+              "title": "Vikidia (sans images)",
+              "description": "Encyclopédie pour les 8-13 ans",
+              "url": "https://download.kiwix.org/zim/vikidia/vikidia_fr_all_nopic_2026-09.zim",
+              "size_mb": 98
+            },
+            {
+              "id": "wikibooks_fr_all_nopic",
+              "version": "2026-10",
+              "title": "Wikilivres (sans images)",
+              "description": "Manuels et livres pédagogiques libres",
+              "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_fr_all_nopic_2026-10.zim",
+              "size_mb": 317
+            },
+            {
+              "id": "les-fondamentaux_fr_all",
+              "version": "2026-05",
+              "title": "Les Fondamentaux",
+              "description": "Films d'animation pour les notions de l'école primaire",
+              "url": "https://download.kiwix.org/zim/other/les-fondamentaux_fr_all_2026-05.zim",
+              "size_mb": 91
+            }
+          ]
+        },
+        {
+          "name": "Standard",
+          "slug": "education-standard",
+          "description": "Ajoute des cours universitaires, des simulations de sciences et Vikidia illustré.",
+          "includesTier": "education-essential",
+          "resources": [
+            {
+              "id": "wikiversity_fr_all_maxi",
+              "version": "2026-11",
+              "title": "Wikiversité",
+              "description": "Cours et exercices, du collège à l'université",
+              "url": "https://download.kiwix.org/zim/wikiversity/wikiversity_fr_all_maxi_2026-11.zim",
+              "size_mb": 291
+            },
+            {
+              "id": "phet_fr_all",
+              "version": "2026-11",
+              "title": "Simulations PhET",
+              "description": "Simulations interactives de sciences et de maths",
+              "url": "https://download.kiwix.org/zim/phet/phet_fr_all_2026-11.zim",
+              "size_mb": 106
+            },
+            {
+              "id": "vikidia_fr_all_maxi",
+              "version": "2026-09",
+              "title": "Vikidia (illustré)",
+              "description": "Encyclopédie pour les 8-13 ans, avec les images",
+              "url": "https://download.kiwix.org/zim/vikidia/vikidia_fr_all_maxi_2026-09.zim",
+              "size_mb": 1369
+            }
+          ]
+        },
+        {
+          "name": "Complet",
+          "slug": "education-comprehensive",
+          "description": "Manuels illustrés, bibliothèque de classiques et cours de maths en vidéo.",
+          "includesTier": "education-standard",
+          "resources": [
+            {
+              "id": "wikibooks_fr_all_maxi",
+              "version": "2026-10",
+              "title": "Wikilivres (illustré)",
+              "description": "Manuels et livres pédagogiques libres, avec les images",
+              "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_fr_all_maxi_2026-10.zim",
+              "size_mb": 1099
+            },
+            {
+              "id": "gutenberg_fr_all",
+              "version": "2026-01",
+              "title": "Projet Gutenberg (français)",
+              "description": "Livres du domaine public en français",
+              "url": "https://download.kiwix.org/zim/gutenberg/gutenberg_fr_all_2026-01.zim",
+              "size_mb": 10047
+            },
+            {
+              "id": "la-chaine-de-maths-et-tiques_fr_all",
+              "version": "2026-10",
+              "title": "Maths et tiques",
+              "description": "Cours de mathématiques en vidéo, du collège au lycée",
+              "url": "https://download.kiwix.org/zim/videos/la-chaine-de-maths-et-tiques_fr_all_2026-10.zim",
+              "size_mb": 14204
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bricolage et réparation",
+      "slug": "diy",
+      "icon": "IconTool",
+      "description": "Réparez vous-même : guides de réparation, couture et technologie.",
+      "language": "fr",
+      "tiers": [
+        {
+          "name": "Essentiel",
+          "slug": "diy-essential",
+          "description": "Les guides de réparation pas à pas d'iFixit. Commencez ici.",
+          "recommended": true,
+          "resources": [
+            {
+              "id": "ifixit_fr_all",
+              "version": "2026-03",
+              "title": "iFixit",
+              "description": "Guides de réparation pour appareils électroniques et objets du quotidien",
+              "url": "https://download.kiwix.org/zim/ifixit/ifixit_fr_all_2026-03.zim",
+              "size_mb": 3483
+            }
+          ]
+        },
+        {
+          "name": "Standard",
+          "slug": "diy-standard",
+          "description": "Ajoute des tutoriels vidéo de couture.",
+          "includesTier": "diy-essential",
+          "resources": [
+            {
+              "id": "mondial-tissus_fr_all",
+              "version": "2026-10",
+              "title": "Mondial Tissus",
+              "description": "Tutoriels vidéo de couture",
+              "url": "https://download.kiwix.org/zim/videos/mondial-tissus_fr_all_2026-10.zim",
+              "size_mb": 3794
+            }
+          ]
+        },
+        {
+          "name": "Complet",
+          "slug": "diy-comprehensive",
+          "description": "Émissions sur les techniques et les technologies.",
+          "includesTier": "diy-standard",
+          "resources": [
+            {
+              "id": "cest-pas-sorcier_fr_technologie",
+              "version": "2026-11",
+              "title": "C'est pas sorcier — Technologie",
+              "description": "Émissions de vulgarisation sur les techniques et les machines",
+              "url": "https://download.kiwix.org/zim/videos/cest-pas-sorcier_fr_technologie_2026-11.zim",
+              "size_mb": 5721
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Agriculture et alimentation",
+      "slug": "agriculture",
+      "icon": "IconPlant",
+      "description": "Cultiver et préparer sa nourriture : recettes, agronomie, plantes et animaux.",
+      "language": "fr",
+      "tiers": [
+        {
+          "name": "Essentiel",
+          "slug": "agriculture-essential",
+          "description": "Des recettes de cuisine libres. Commencez ici.",
+          "recommended": true,
+          "resources": [
+            {
+              "id": "cuisinelibre.org_fr_all",
+              "version": "2026-08",
+              "title": "Cuisine libre",
+              "description": "Recettes de cuisine sous licence libre",
+              "url": "https://download.kiwix.org/zim/other/cuisinelibre.org_fr_all_2026-08.zim",
+              "size_mb": 244
+            }
+          ]
+        },
+        {
+          "name": "Standard",
+          "slug": "agriculture-standard",
+          "description": "Ajoute des émissions sur l'agriculture et l'alimentation.",
+          "includesTier": "agriculture-essential",
+          "resources": [
+            {
+              "id": "cest-pas-sorcier_fr_agronomie",
+              "version": "2026-11",
+              "title": "C'est pas sorcier — Agronomie",
+              "description": "Émissions de vulgarisation sur l'agriculture et l'alimentation",
+              "url": "https://download.kiwix.org/zim/videos/cest-pas-sorcier_fr_agronomie_2026-11.zim",
+              "size_mb": 5030
+            }
+          ]
+        },
+        {
+          "name": "Complet",
+          "slug": "agriculture-comprehensive",
+          "description": "Botanique et faune en vidéo.",
+          "includesTier": "agriculture-standard",
+          "resources": [
+            {
+              "id": "cest-pas-sorcier_fr_botanique",
+              "version": "2026-11",
+              "title": "C'est pas sorcier — Botanique",
+              "description": "Émissions de vulgarisation sur les plantes",
+              "url": "https://download.kiwix.org/zim/videos/cest-pas-sorcier_fr_botanique_2026-11.zim",
+              "size_mb": 2479
+            },
+            {
+              "id": "cest-pas-sorcier_fr_faune",
+              "version": "2026-11",
+              "title": "C'est pas sorcier — Faune",
+              "description": "Émissions de vulgarisation sur les animaux",
+              "url": "https://download.kiwix.org/zim/videos/cest-pas-sorcier_fr_faune_2026-11.zim",
+              "size_mb": 4727
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Informatique et technologie",
+      "slug": "computing",
+      "icon": "IconCode",
+      "description": "Documentation, initiation à la programmation et culture numérique.",
+      "language": "fr",
+      "tiers": [
+        {
+          "name": "Essentiel",
+          "slug": "computing-essential",
+          "description": "Documentation Linux et premiers pas en Python. Commencez ici.",
+          "recommended": true,
+          "resources": [
+            {
+              "id": "doc.ubuntu-fr.org_fr_all",
+              "version": "2026-05",
+              "title": "Documentation Ubuntu-fr",
+              "description": "La documentation francophone d'Ubuntu",
+              "url": "https://download.kiwix.org/zim/other/doc.ubuntu-fr.org_fr_all_2026-05.zim",
+              "size_mb": 1281
+            },
+            {
+              "id": "unine.ch_fr_premiers-pas-avec-python",
+              "version": "2026-10",
+              "title": "Premiers pas avec Python",
+              "description": "Cours vidéo d'initiation à Python (Université de Neuchâtel)",
+              "url": "https://download.kiwix.org/zim/videos/unine.ch_fr_premiers-pas-avec-python_2026-10.zim",
+              "size_mb": 22
+            }
+          ]
+        },
+        {
+          "name": "Standard",
+          "slug": "computing-standard",
+          "description": "Ajoute les articles d'informatique de Wikipédia et des guides d'aide au numérique.",
+          "includesTier": "computing-essential",
+          "resources": [
+            {
+              "id": "wikipedia_fr_computer_maxi",
+              "version": "2026-10",
+              "title": "Wikipédia Informatique",
+              "description": "Les articles d'informatique de Wikipédia en français",
+              "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_fr_computer_maxi_2026-10.zim",
+              "size_mb": 207
+            },
+            {
+              "id": "www.solidarite-numerique.fr_fr_all",
+              "version": "2025-11",
+              "title": "Solidarité Numérique",
+              "description": "Guides pratiques pour les démarches et usages numériques",
+              "url": "https://download.kiwix.org/zim/zimit/www.solidarite-numerique.fr_fr_all_2025-11.zim",
+              "size_mb": 210
+            },
+            {
+              "id": "learnaianywhere_fr_all",
+              "version": "2026-12",
+              "title": "Learn AI Anywhere",
+              "description": "Initiation à l'intelligence artificielle",
+              "url": "https://download.kiwix.org/zim/community/learnaianywhere_fr_all_2026-12.zim",
+              "size_mb": 88
+            }
+          ]
+        },
+        {
+          "name": "Complet",
+          "slug": "computing-comprehensive",
+          "description": "Électronique en vidéo.",
+          "includesTier": "computing-standard",
+          "resources": [
+            {
+              "id": "deus-ex-silicium_fr_all",
+              "version": "2026-10",
+              "title": "Deus Ex Silicium",
+              "description": "Vidéos d'électronique et de rétro-ingénierie",
+              "url": "https://download.kiwix.org/zim/videos/deus-ex-silicium_fr_all_2026-10.zim",
+              "size_mb": 3319
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
