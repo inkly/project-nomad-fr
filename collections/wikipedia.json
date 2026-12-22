@@ -1,0 +1,53 @@
+{
+  "spec_version": "2026-08-02",
+  "options": [
+    {
+      "id": "none",
+      "name": "Sans Wikipédia",
+      "description": "Ne pas installer Wikipédia",
+      "size_mb": 0,
+      "url": null,
+      "version": null
+    },
+    {
+      "id": "top-mini",
+      "name": "Référence rapide",
+      "description": "Les articles les plus consultés, avec un minimum d'images. Idéal pour des recherches rapides.",
+      "size_mb": 146,
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_fr_top_mini_2026-10.zim",
+      "version": "2026-10"
+    },
+    {
+      "id": "top-nopic",
+      "name": "Articles populaires",
+      "description": "Les articles les plus consultés, sans images. Bon équilibre entre contenu et taille.",
+      "size_mb": 1413,
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_fr_top_nopic_2026-10.zim",
+      "version": "2026-10"
+    },
+    {
+      "id": "all-mini",
+      "name": "Wikipédia complet (compact)",
+      "description": "Tous les articles (plus de 2,6 millions) en format condensé.",
+      "size_mb": 5407,
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_fr_all_mini_2026-11.zim",
+      "version": "2026-11"
+    },
+    {
+      "id": "all-nopic",
+      "name": "Wikipédia complet (sans images)",
+      "description": "Tous les articles, sans images. Une référence hors ligne complète.",
+      "size_mb": 12315,
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_fr_all_nopic_2026-05.zim",
+      "version": "2026-05"
+    },
+    {
+      "id": "all-maxi",
+      "name": "Wikipédia complet (intégral)",
+      "description": "L'expérience complète, avec toutes les images et les médias.",
+      "size_mb": 52871,
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_fr_all_maxi_2026-05.zim",
+      "version": "2026-05"
+    }
+  ]
+}
