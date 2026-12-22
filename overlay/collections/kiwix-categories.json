@@ -195,11 +195,11 @@
             },
             {
               "id": "les-fondamentaux_fr_all",
-              "version": "2026-05",
+              "version": "2026-12",
               "title": "Les Fondamentaux",
               "description": "Films d'animation pour les notions de l'école primaire",
-              "url": "https://download.kiwix.org/zim/other/les-fondamentaux_fr_all_2026-05.zim",
-              "size_mb": 91
+              "url": "https://download.kiwix.org/zim/other/les-fondamentaux_fr_all_2026-12.zim",
+              "size_mb": 100
             }
           ]
         },
